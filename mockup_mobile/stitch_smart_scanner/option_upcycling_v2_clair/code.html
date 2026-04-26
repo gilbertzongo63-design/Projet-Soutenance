@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoSort AI - Réinventez le banal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#88d982",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb2bd",
+                    "tertiary-fixed": "#ffd9dd",
+                    "on-tertiary-fixed-variant": "#71333f",
+                    "surface-variant": "#e1e3e1",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#99d4a4",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#8fca9b",
+                    "tertiary-container": "#773844",
+                    "inverse-surface": "#2e3130",
+                    "on-primary-fixed": "#00210c",
+                    "surface-tint": "#326942",
+                    "secondary-fixed": "#a3f69c",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f2f4f2",
+                    "surface-bright": "#f8faf8",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#1b6d24",
+                    "inverse-on-surface": "#eff1ef",
+                    "surface-dim": "#d8dad9",
+                    "on-secondary-fixed": "#002204",
+                    "secondary-container": "#a0f399",
+                    "on-surface": "#191c1b",
+                    "tertiary": "#5b222e",
+                    "on-surface-variant": "#414941",
+                    "surface-container-high": "#e6e9e7",
+                    "background": "#f8faf8",
+                    "outline": "#717970",
+                    "primary-container": "#1e5631",
+                    "surface-container": "#eceeec",
+                    "surface": "#f8faf8",
+                    "on-error-container": "#93000a",
+                    "on-background": "#191c1b",
+                    "surface-container-highest": "#e1e3e1",
+                    "on-secondary-container": "#217128",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#005312",
+                    "on-secondary": "#ffffff",
+                    "primary": "#003e1c",
+                    "on-tertiary-fixed": "#3a0815",
+                    "primary-fixed": "#b5f1bf",
+                    "on-tertiary-container": "#faa5b2",
+                    "inverse-primary": "#99d4a4",
+                    "on-primary-fixed-variant": "#18512c",
+                    "outline-variant": "#c0c9be"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 12px 32px rgba(25, 28, 27, 0.06);
+        }
+        .glass-header {
+            background: rgba(248, 250, 248, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-header shadow-sm flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#003e1c] text-2xl" data-icon="eco">eco</span>
+<h1 class="font-headline font-extrabold text-xl tracking-tight text-[#003e1c]">EcoSort AI</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="h-10 w-10 rounded-full overflow-hidden border-2 border-primary-fixed">
+<img alt="User Profile" class="h-full w-full object-cover" data-alt="Close-up portrait of a smiling woman with a natural look in soft outdoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCt7PGQGlDUhIgnr0Xgnvy16vaDiPFPpecZJFF8hMaZExjjlDRaw1xOCUcbKTIPk7fwunD0dD_HNGqJyzJSdr7Pr1WM7BMJmGrn0zaRAtD2kH16zLOMyUl_4Id1QsGOMOk1M8eR8-HEYlFjGuub_PvNcVUZlqzW7jhJXc767xblZQPoYgn0Oz0PBzG3UE48HtOcbOdoHNjpwZQgdtbAZ1HMkHILqlyHUkf2kv0e7SqlPOzCYn_caHJre8JDMpa-ibQlcTkoF_3HDU0"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Hero Section: Editorial Layout -->
+<section class="relative mb-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+<div class="md:col-span-7">
+<span class="inline-block px-4 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-xs font-bold uppercase tracking-widest mb-4">
+                        Tutoriel Upcycling
+                    </span>
+<h2 class="font-headline font-extrabold text-4xl md:text-6xl text-primary leading-tight mb-6">
+                        Réinventez le banal
+                    </h2>
+<p class="text-on-surface-variant text-lg max-w-md leading-relaxed">
+                        Transformez vos déchets quotidiens en pièces de design uniques. Ce bocal en verre attend sa seconde vie.
+                    </p>
+</div>
+<div class="md:col-span-5 relative">
+<div class="rounded-3xl overflow-hidden editorial-shadow transform md:rotate-2 hover:rotate-0 transition-transform duration-500">
+<img alt="Industrial lamp made from a glass jar" class="w-full aspect-[4/5] object-cover" data-alt="A stylish industrial desk lamp made from an amber glass jar with a vintage filament bulb inside, set on a rustic wooden desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaVJ4lUETVXI0ZwkSfvl2CNNn406GLR6BBwVpkyg19lv-cKAqWFoj7E0EX4DxUz9W2YH9TSRVizh-RIlbnsU11ezwJ7qalSCKjiyLI1upSwBkHbBqb8Aj5nCkcWrpTHFITeR_YBly0_YZZXITpdpPXNEALN98_0XzFD04M0mnqjFqnFrN1IcgDRRNmHRKGmMIVE_E9gg3tZ1ScJSYWYuAOpjvL-wPg3uvEt7fTBnGeS0b5HNnQd5Mi__e6_ejotUfPQJNO2ak4rT0"/>
+</div>
+<!-- Impact Chips Overlay -->
+<div class="absolute -bottom-6 -left-6 flex flex-col gap-2">
+<div class="bg-surface-container-low border-l-4 border-secondary p-4 rounded-r-xl editorial-shadow">
+<p class="text-[10px] uppercase font-bold text-on-surface-variant tracking-wider">CO2 Évité</p>
+<p class="text-xl font-headline font-bold text-primary">2.4 kg</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcycling Steps: Bento Grid Style -->
+<section class="mb-16">
+<h3 class="font-headline font-bold text-2xl mb-8 text-primary">Les étapes de création</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Step 1 -->
+<div class="bg-surface-container-low p-8 rounded-3xl flex flex-col gap-4">
+<div class="h-12 w-12 bg-primary-fixed rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-xl mb-2">Nettoyer</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Retirez les étiquettes avec de l'eau chaude savonneuse. Laissez sécher complètement pour une adhérence parfaite.
+                        </p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container p-8 rounded-3xl flex flex-col gap-4 border-t-4 border-primary">
+<div class="h-12 w-12 bg-primary-container rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-2xl" data-icon="brush">brush</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-xl mb-2">Personnaliser</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Ajoutez une douille E27 et un câble textile. Peignez le couvercle en noir mat pour un look industriel chic.
+                        </p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-highest p-8 rounded-3xl flex flex-col gap-4">
+<div class="h-12 w-12 bg-secondary-fixed rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-container text-2xl" data-icon="lightbulb">lightbulb</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-xl mb-2">Utiliser</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                            Vissez une ampoule LED à filament. Votre nouvelle lampe est prête à éclairer votre espace de travail.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Main CTA & Stats -->
+<section class="bg-primary rounded-[2.5rem] p-10 text-white relative overflow-hidden mb-16">
+<!-- Subtle background gradient -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-primary-container opacity-50"></div>
+<div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="flex-1">
+<h3 class="font-headline font-bold text-3xl mb-4">Prêt à agir ?</h3>
+<p class="text-primary-fixed-dim text-lg mb-0">Rejoignez le mouvement de l'économie circulaire et gagnez des récompenses.</p>
+</div>
+<button class="w-full md:w-auto px-8 py-5 bg-gradient-to-br from-[#99d4a4] to-[#88d982] text-[#003e1c] font-headline font-extrabold text-lg rounded-2xl shadow-xl hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-3">
+                    J'opte pour l'upcycling (+20 pts)
+                    <span class="material-symbols-outlined" data-icon="add_circle" data-weight="fill" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+</button>
+</div>
+</section>
+<!-- Community Teaser -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1">
+<div class="flex -space-x-4 mb-6">
+<img alt="User" class="h-12 w-12 rounded-full border-4 border-background object-cover" data-alt="Profile of a young man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC09_cuj2IXuj5E5qLFhyznBnofhXow1ECV6GWUQrScF_iqXPNqaE7AVXYAVaLS9Af0UMnhme9-0omHNa-NlDy6LksI8jusvVnv2saZWZGi3VghJSr9XOxJCcmzMKoAFbg0rEBKawFQvwK3dbZgm2H0R3ETke5E7ZcoNhOgpY6k7Wgov6rBS-MbHks7x2uHyVCO_LyeV3TfpALf4-z1GwTuaPK3PmdJyZg6ZJ34xuVdP3NyBw-AO48TtDA9xYa7UT2YcvCDnRI_s0w"/>
+<img alt="User" class="h-12 w-12 rounded-full border-4 border-background object-cover" data-alt="Profile of a woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZVY1urCUQaByAeWJCq4My1KtqPWHUe1Eo5jSH9HiIgvOju5ppKVBpjTnIRJ6oj1bczXuKjYc9MqCSET8FKpfg-MmnDsQWeUsCAH_4Kwdiy2HUZPwhSLAMVFr-yWE_uWpTlcksRCPPMfCLz2_Z6t_zSGgcsBymjK7afCsUAczD7erm89zOcETfz7K3CHImkMIB-qBpjv39Ub4ZE6Ywsy62pHSiWRL7WKLZzaD9-hf2aUxlR-02hkby8veTFxYeWXhfEVrcrza8i24"/>
+<img alt="User" class="h-12 w-12 rounded-full border-4 border-background object-cover" data-alt="Profile of a bearded man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV1LPWdB5aUqg03tnzMoc8mS7Rv6v1gIs8V3py919qw40I4wvBoGXl-nOcbHiHXqrApOm4Jl5Mo9vq_ol3Fej1TWyGdXKcxH68RrXoJJ7gLBydoFmJmhyKPFKGwxAs0IKmmZGTI5P2EwOht5nM83aOsMUEFuQ2BY68uCHR8EXT3vBaPOhl3rllf65KlzNeQc4ZVayOsgKBS202ZhDWHOa-Y1Xb6tKzMHBbz1k7w6IadollwSGik-iiplIQ5uy3DUBjLfrF2Uxg9N0"/>
+<div class="h-12 w-12 rounded-full border-4 border-background bg-surface-container-highest flex items-center justify-center text-xs font-bold text-primary">
+                        +852
+                    </div>
+</div>
+<h3 class="font-headline font-bold text-2xl text-primary mb-4">Inspiré par la Communauté</h3>
+<p class="text-on-surface-variant mb-6 leading-relaxed">Découvrez les créations de plus de 800 membres qui, comme vous, réinventent le quotidien avec style et conscience.</p>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:underline" href="#">
+                    Voir la galerie communautaire
+                    <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="order-1 md:order-2 grid grid-cols-2 gap-4">
+<div class="space-y-4">
+<img alt="Upcycling project" class="rounded-2xl w-full aspect-square object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Macrame plant hanger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnH7e4i6tdTHVnXDjL8YbwLmcPPCrlPc86Rr018IqGx2JvSoOQ0Ql1V3EYaLwXnSa_On90Gn1lcWnmdzjg-XPSSlBGFeVc88O9aWddlCQ26MrP29_k2tcElFxHfYQhTcWs1XF4NBZKGEeRIVl2XNH3dqf5TVFB6f0VXMUUgMpDMVLIISIo8y8wR48SMlDi-EvcAmCxRRw-8Xz7LY1ShwU70-Hme-BFOMj9xMc6lwfdWITBhbsLEU9wDExfAji1jn00adGD209MZYE"/>
+<img alt="Upcycling project" class="rounded-2xl w-full aspect-video object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Tote bag made from old fabric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMg39FdnmOvOd6IdCYVPzh6V50tuJf6Udz0tzqibYoJU3rBMMpH3OcX0RpfuRmsP_pO1jd9JMDrP8cvid_GJhZYdP3DcWWPK8NlDHzcFFTMfyS9ftJw9um3OV7EmuNFMJKr_BWt53pcM0vVhdU6q0yZ0SxzYKlwuBDJHQFXSHjp4FnKid-DN9AIr1B3Gzk6paj6qm6beOMqCiASG5eP2ZZlIMke3M8cHV_v2cNq8QJS0qYFqJNyKXaoIRHHQtJ8Mxe8dMh9Tp-C6c"/>
+</div>
+<div class="pt-8">
+<img alt="Upcycling project" class="rounded-2xl w-full aspect-[2/3] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Wall art from metal scrap" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL1pPpQ-UN2WWUVUNEzc7yC588JiLyPvxgpI4FfQXKEJskXybZmC2o9T5qIQV7QKUyxJG_0lexZFKFSW_kBWaeRbQ5EIBCaJLNvbffas4-cm5QA9m2IpDz0LqfTdzrAqydrzNupXqQc_cp7zM2Y-9wvs4dvTHp4uba0FWGki7Iwn_T4uqs23D3Nc8wCTRroCfq-a3WlWI9iSsFMxt1jUvq_gpIVrg_3IFKQ4MFod7aLaaGdOuTdnxP9Ix-ZR1PfgFxxzAlC6gfTgo"/>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#f8faf8]/80 backdrop-blur-md z-50 rounded-t-[2rem] shadow-[0px_-4px_20px_rgba(25,28,27,0.04)]">
+<a class="flex flex-col items-center justify-center text-[#414941] p-2 hover:bg-[#eceeec] rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-4 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="document_scanner">document_scanner</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] p-2 hover:bg-[#eceeec] rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Historique</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] p-2 hover:bg-[#eceeec] rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Communauté</span>
+</a>
+</nav>
+</body></html>

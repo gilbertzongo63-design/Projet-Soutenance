@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoSort AI - Tableau de bord</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed-dim": "#88d982",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb2bd",
+                        "tertiary-fixed": "#ffd9dd",
+                        "on-tertiary-fixed-variant": "#71333f",
+                        "surface-variant": "#e1e3e1",
+                        "on-tertiary": "#ffffff",
+                        "primary-fixed-dim": "#99d4a4",
+                        "on-error": "#ffffff",
+                        "on-primary-container": "#8fca9b",
+                        "tertiary-container": "#773844",
+                        "inverse-surface": "#2e3130",
+                        "on-primary-fixed": "#00210c",
+                        "surface-tint": "#326942",
+                        "secondary-fixed": "#a3f69c",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f2f4f2",
+                        "surface-bright": "#f8faf8",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#1b6d24",
+                        "inverse-on-surface": "#eff1ef",
+                        "surface-dim": "#d8dad9",
+                        "on-secondary-fixed": "#002204",
+                        "secondary-container": "#a0f399",
+                        "on-surface": "#191c1b",
+                        "tertiary": "#5b222e",
+                        "on-surface-variant": "#414941",
+                        "surface-container-high": "#e6e9e7",
+                        "background": "#f8faf8",
+                        "outline": "#717970",
+                        "primary-container": "#1e5631",
+                        "surface-container": "#eceeec",
+                        "surface": "#f8faf8",
+                        "on-error-container": "#93000a",
+                        "on-background": "#191c1b",
+                        "surface-container-highest": "#e1e3e1",
+                        "on-secondary-container": "#217128",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#005312",
+                        "on-secondary": "#ffffff",
+                        "primary": "#003e1c",
+                        "on-tertiary-fixed": "#3a0815",
+                        "primary-fixed": "#b5f1bf",
+                        "on-tertiary-container": "#faa5b2",
+                        "inverse-primary": "#99d4a4",
+                        "on-primary-fixed-variant": "#18512c",
+                        "outline-variant": "#c0c9be"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-manrope { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .eco-glass {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f8faf8]/80 dark:bg-zinc-900/80 backdrop-blur-md shadow-sm dark:shadow-none flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#003e1c] dark:text-[#99d4a4]">eco</span>
+<h1 class="font-manrope font-extrabold text-xl tracking-tight text-[#003e1c] dark:text-[#99d4a4]">EcoSort AI</h1>
+</div>
+<div class="active:scale-95 transition-transform hover:opacity-80 transition-opacity">
+<img alt="User" class="w-10 h-10 rounded-full border-2 border-primary-fixed" data-alt="Portrait of a smiling environmentally conscious young professional in a minimalist setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVtPwgWwzDxIgmm7dMRtX9f11nLN7T3dUUL_m1rPLnwYAcqFJ6vPv3wLmBV1VzFdUgl_5o3m3O3UZOYIzmKH--cXloYnFsuT7QuteASHM8memx4LIDYvSLdZ62CdRWxQI6BWlOH2qFgmLI2mHu7WDGzpLZYK1U4NqMKEGM3ev1ebbj7NiYNlA0ePEHgfYM5-zULfJcJKFT6Jpo_spFP2_UnAxeZPRJTzahbPJVe9cBJmcncAkg3x4tf2ftxqf1W1EkN6hGZFu8gb0"/>
+</div>
+</header>
+<main class="mt-24 px-6 max-w-5xl mx-auto space-y-12">
+<!-- Hero Editorial Header -->
+<section class="space-y-2">
+<p class="text-secondary font-semibold uppercase tracking-widest text-[10px] font-label">Votre Impact Digital</p>
+<h2 class="text-4xl md:text-5xl font-headline font-extrabold text-primary leading-tight max-w-2xl">
+                La nature vous remercie, <span class="text-secondary">Alex</span>.
+            </h2>
+</section>
+<!-- Bento Grid: Impact Metrics -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- CO2 Saved -->
+<div class="bg-surface-container-low p-8 rounded-[2rem] flex flex-col justify-between relative overflow-hidden group">
+<div class="z-10">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">co2</span>
+<p class="text-on-surface-variant font-label text-sm uppercase tracking-wide">CO2 Économisés</p>
+<p class="text-3xl font-headline font-bold text-primary mt-1">12.4 kg</p>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5 group-hover:scale-110 transition-transform duration-700">
+<span class="material-symbols-outlined text-9xl">cloud</span>
+</div>
+</div>
+<!-- Objects Sorted -->
+<div class="bg-primary-container p-8 rounded-[2rem] flex flex-col justify-between text-white relative overflow-hidden shadow-xl">
+<div class="z-10">
+<span class="material-symbols-outlined text-primary-fixed-dim text-4xl mb-4">analytics</span>
+<p class="text-primary-fixed-dim font-label text-sm uppercase tracking-wide">Objets Triés</p>
+<p class="text-3xl font-headline font-bold mt-1">452</p>
+</div>
+<div class="absolute -right-2 -bottom-2 opacity-10">
+<span class="material-symbols-outlined text-[10rem]">recycling</span>
+</div>
+</div>
+<!-- Trees Saved -->
+<div class="bg-surface-container-high p-8 rounded-[2rem] flex flex-col justify-between relative overflow-hidden">
+<div>
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">park</span>
+<p class="text-on-surface-variant font-label text-sm uppercase tracking-wide">Arbres Sauvés</p>
+<p class="text-3xl font-headline font-bold text-primary mt-1">12</p>
+</div>
+<!-- Mini Visual Indicator -->
+<div class="mt-6 flex gap-1">
+<div class="h-1 w-full bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-3/4"></div>
+</div>
+</div>
+<p class="text-[10px] text-on-surface-variant mt-2">75% vers le prochain arbre</p>
+</div>
+</div>
+<!-- Activity Graph Section -->
+<section class="bg-surface-container-low rounded-[2.5rem] p-8 md:p-12 overflow-hidden">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h3 class="text-2xl font-headline font-bold text-primary">Activité Hebdomadaire</h3>
+<p class="text-on-surface-variant font-body">Progression de vos scans sur 7 jours</p>
+</div>
+<div class="text-right hidden md:block">
+<p class="text-3xl font-headline font-bold text-secondary">+18%</p>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest">vs semaine dernière</p>
+</div>
+</div>
+<!-- Custom Styled Chart (No axes as per DS) -->
+<div class="flex items-end justify-between h-48 gap-4">
+<div class="flex flex-col items-center flex-1 gap-4">
+<div class="w-full bg-surface-container-highest rounded-full h-12"></div>
+<span class="text-[10px] font-label font-bold text-on-surface-variant uppercase">Lun</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-4">
+<div class="w-full bg-surface-container-highest rounded-full h-24"></div>
+<span class="text-[10px] font-label font-bold text-on-surface-variant uppercase">Mar</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-4">
+<div class="w-full bg-primary rounded-full h-40 shadow-lg shadow-primary/20"></div>
+<span class="text-[10px] font-label font-bold text-primary uppercase">Mer</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-4">
+<div class="w-full bg-surface-container-highest rounded-full h-20"></div>
+<span class="text-[10px] font-label font-bold text-on-surface-variant uppercase">Jeu</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-4">
+<div class="w-full bg-surface-container-highest rounded-full h-32"></div>
+<span class="text-[10px] font-label font-bold text-on-surface-variant uppercase">Ven</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-4">
+<div class="w-full bg-surface-container-highest rounded-full h-16"></div>
+<span class="text-[10px] font-label font-bold text-on-surface-variant uppercase">Sam</span>
+</div>
+<div class="flex flex-col items-center flex-1 gap-4">
+<div class="w-full bg-surface-container-highest rounded-full h-8"></div>
+<span class="text-[10px] font-label font-bold text-on-surface-variant uppercase">Dim</span>
+</div>
+</div>
+</section>
+<!-- Last Action & Details -->
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+<section class="lg:col-span-3 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-headline font-bold text-primary">Dernière action</h3>
+<button class="text-primary font-semibold text-sm hover:opacity-70 transition-opacity flex items-center gap-1">
+                        Tout voir <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<!-- Last Action Card -->
+<div class="bg-white rounded-[2rem] p-6 flex items-center gap-6 shadow-sm border border-outline-variant/10">
+<div class="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0 bg-surface-container">
+<img alt="PET Bottle" class="w-full h-full object-cover" data-alt="Close-up of a clear plastic PET water bottle with a blue cap on a clean white surface, minimalist and bright lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMTnTfksn0_kmN2JuwU1MLZgIZKc7oZsXLu61PFhJSaJWN3pn5p8ILgoCwwAm1TnT802gSW1LZk4fe8i445O7niU2YI-MvadbDMPmqnV4sVI9R6gkYLmCgEPqpG5m0ffYX5noGqZbZ7eRlVSkW8ZkT260Z6hxNGzwgt9smPe16XwYliYPnigVHrJlHrJ_7pRp317tiqL-0YOwV29egy-1tAI0GfBY3D9F9RG3DinXP3hQ9oIiMZCkup5noATUoIWygsNKUN73vF60"/>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-2 mb-1">
+<span class="inline-block px-2 py-0.5 bg-secondary-container text-on-secondary-container text-[10px] font-bold rounded uppercase">Plastique PET</span>
+<span class="text-on-surface-variant text-[10px] font-medium uppercase tracking-tight">Il y a 2h</span>
+</div>
+<h4 class="font-headline font-bold text-lg text-primary">Bouteille d'eau 1.5L</h4>
+<div class="flex items-center gap-4 mt-2">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-secondary text-sm">eco</span>
+<span class="text-xs font-semibold text-secondary">+25 pts</span>
+</div>
+<div class="flex items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs">Bac Jaune</span>
+</div>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+</section>
+<!-- Tip of the Day - Editorial Asymmetry -->
+<section class="lg:col-span-2">
+<div class="bg-gradient-to-br from-primary to-primary-container rounded-[2rem] p-8 text-white h-full relative overflow-hidden flex flex-col justify-center">
+<span class="material-symbols-outlined text-primary-fixed-dim mb-4 text-3xl">lightbulb</span>
+<h4 class="font-headline font-bold text-xl mb-3">Le saviez-vous ?</h4>
+<p class="font-body text-primary-fixed-dim text-sm leading-relaxed mb-6">
+                        Recycler une tonne de bouteilles en PET permet d'économiser 1,2 tonne de pétrole brut. Chaque geste compte.
+                    </p>
+<button class="bg-primary-fixed-dim text-on-primary-fixed-variant px-6 py-3 rounded-full font-bold text-sm w-fit active:scale-95 transition-transform">
+                        En savoir plus
+                    </button>
+<!-- Background texture/icon -->
+<span class="material-symbols-outlined absolute -bottom-8 -right-8 text-[12rem] opacity-5 pointer-events-none">eco</span>
+</div>
+</section>
+</div>
+</main>
+<!-- Prominent Floating Action Button -->
+<div class="fixed bottom-28 left-1/2 -translate-x-1/2 z-[60]">
+<button class="bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white flex items-center gap-3 px-8 py-4 rounded-full shadow-[0_20px_40px_rgba(0,62,28,0.3)] active:scale-95 transition-all group">
+<span class="material-symbols-outlined text-2xl group-hover:rotate-12 transition-transform">document_scanner</span>
+<span class="font-headline font-extrabold tracking-wide uppercase text-sm">Scanner un objet</span>
+</button>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#f8faf8]/80 dark:bg-zinc-900/80 backdrop-blur-md shadow-[0px_-4px_20px_rgba(25,28,27,0.04)] z-50 rounded-t-[2rem]">
+<!-- Accueil (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-4 py-2 transition-transform active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Accueil</span>
+</a>
+<!-- Scanner -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">document_scanner</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Scanner</span>
+</a>
+<!-- Historique -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Historique</span>
+</a>
+<!-- Communauté -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Communauté</span>
+</a>
+</nav>
+</body></html>

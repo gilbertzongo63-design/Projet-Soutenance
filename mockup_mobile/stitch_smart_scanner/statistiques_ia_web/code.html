@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Forest Trace - Statistiques de l'Intelligence Artificielle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "error-container": "#ffdad6",
+                "on-tertiary-fixed-variant": "#71333f",
+                "surface-variant": "#e1e3e1",
+                "surface-bright": "#f8faf8",
+                "on-secondary-fixed-variant": "#005312",
+                "on-surface": "#191c1b",
+                "on-background": "#191c1b",
+                "surface-container-low": "#f2f4f2",
+                "primary": "#003e1c",
+                "secondary-fixed-dim": "#88d982",
+                "surface-container-high": "#e6e9e7",
+                "surface-tint": "#326942",
+                "surface-dim": "#d8dad9",
+                "primary-container": "#1e5631",
+                "error": "#ba1a1a",
+                "tertiary-container": "#773844",
+                "primary-fixed-dim": "#99d4a4",
+                "on-tertiary-fixed": "#3a0815",
+                "surface": "#f8faf8",
+                "on-error-container": "#93000a",
+                "inverse-on-surface": "#eff1ef",
+                "secondary-container": "#a0f399",
+                "tertiary": "#5b222e",
+                "surface-container-lowest": "#ffffff",
+                "surface-container": "#eceeec",
+                "on-tertiary": "#ffffff",
+                "on-secondary": "#ffffff",
+                "tertiary-fixed-dim": "#ffb2bd",
+                "on-primary": "#ffffff",
+                "on-tertiary-container": "#faa5b2",
+                "surface-container-highest": "#e1e3e1",
+                "on-secondary-container": "#217128",
+                "on-primary-fixed": "#00210c",
+                "secondary": "#1b6d24",
+                "outline-variant": "#c0c9be",
+                "on-primary-fixed-variant": "#18512c",
+                "secondary-fixed": "#a3f69c",
+                "on-error": "#ffffff",
+                "on-secondary-fixed": "#002204",
+                "background": "#f8faf8",
+                "on-surface-variant": "#414941",
+                "tertiary-fixed": "#ffd9dd",
+                "outline": "#717970",
+                "primary-fixed": "#b5f1bf",
+                "inverse-surface": "#2e3130",
+                "inverse-primary": "#99d4a4",
+                "on-primary-container": "#8fca9b"
+              },
+              fontFamily: {
+                "headline": ["Manrope"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+            },
+          },
+        }
+      </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(248, 250, 248, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #c0c9be; border-radius: 10px; }
+      </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-64 z-40 overflow-y-auto bg-[#f8faf8] dark:bg-zinc-950 font-manrope">
+<div class="p-8">
+<div class="text-2xl font-bold tracking-tight text-[#003e1c] dark:text-[#99d4a4] mb-1">Forest Trace</div>
+<div class="text-xs font-medium text-on-surface-variant opacity-70 uppercase tracking-widest">Admin Console</div>
+</div>
+<nav class="mt-4 flex flex-col">
+<a class="flex items-center gap-3 px-8 py-4 text-[#414941] dark:text-zinc-400 hover:bg-[#eceeec] dark:hover:bg-zinc-800 transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-medium">Overview</span>
+</a>
+<a class="flex items-center gap-3 px-8 py-4 text-[#414941] dark:text-zinc-400 hover:bg-[#eceeec] dark:hover:bg-zinc-800 transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-sm font-medium">Users</span>
+</a>
+<a class="flex items-center gap-3 px-8 py-4 text-[#003e1c] dark:text-[#99d4a4] font-bold border-l-4 border-[#1b6d24] bg-[#eceeec] dark:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="text-sm">AI Statistics</span>
+</a>
+<a class="flex items-center gap-3 px-8 py-4 text-[#414941] dark:text-zinc-400 hover:bg-[#eceeec] dark:hover:bg-zinc-800 transition-colors" href="#">
+<span class="material-symbols-outlined">delete</span>
+<span class="text-sm font-medium">Waste Management</span>
+</a>
+<a class="flex items-center gap-3 px-8 py-4 text-[#414941] dark:text-zinc-400 hover:bg-[#eceeec] dark:hover:bg-zinc-800 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-sm font-medium">Settings</span>
+</a>
+</nav>
+</aside>
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-64 h-16 px-8 flex items-center justify-between z-30 glass-header">
+<div class="flex items-center bg-surface-container-highest px-4 py-2 rounded-xl w-96">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-full font-body placeholder:text-on-surface-variant" placeholder="Rechercher des logs..." type="text"/>
+</div>
+<div class="flex items-center gap-6">
+<button class="text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined">help</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-primary overflow-hidden">
+<img alt="Admin User Profile" data-alt="Photo de profil d'un utilisateur masculin professionnel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4gHjacfG9KDdxkJnl4HtoxyecrMZS6qVuVXuExzziYmNLbz-hWol81a6enW6kGr6ZnY_ij6dB23ddjCJPmeEcw_r-AUxIoRGhSGOfBSFUSm5e2jNrza_2eAnIzNQDWQOQ9XdZFGho2XDDhAHPLI3YRa2pfvI3jlbsv4j2idPNRBGb08VZhXZrDuRDaZl2k7vJAK2ReRmIsv3LhT8NsKL6ybsbDUS4vsCo5ENW_ZPAtZ8BCCyd9gWSYcUB_r0p8niNJMH0y2dX4cU"/>
+</div>
+</div>
+</header>
+<!-- Main Canvas -->
+<main class="ml-64 pt-24 px-12 pb-12 min-h-screen">
+<!-- Header Section -->
+<div class="mb-12">
+<h1 class="font-headline font-extrabold text-4xl text-primary tracking-tight mb-2">Statistiques de l'Intelligence Artificielle</h1>
+<p class="text-on-surface-variant text-lg max-w-2xl">Surveillance en temps réel des performances de tri automatisé et analyse de l'apprentissage machine.</p>
+</div>
+<!-- KPI Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+<div class="bg-surface-container rounded-xl p-6 relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-sm font-medium text-on-surface-variant mb-4 uppercase tracking-wider">Taux de Précision Global</p>
+<div class="flex items-end gap-2">
+<span class="text-4xl font-headline font-extrabold text-primary">98.4</span>
+<span class="text-xl font-headline font-bold text-primary mb-1">%</span>
+</div>
+<div class="mt-4 flex items-center gap-1 text-secondary font-semibold text-xs">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+1.2% ce mois</span>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl">verified</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-6 relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-sm font-medium text-on-surface-variant mb-4 uppercase tracking-wider">Traitement Moyen</p>
+<div class="flex items-end gap-2">
+<span class="text-4xl font-headline font-extrabold text-primary">145</span>
+<span class="text-xl font-headline font-bold text-primary mb-1">ms</span>
+</div>
+<div class="mt-4 flex items-center gap-1 text-secondary font-semibold text-xs">
+<span class="material-symbols-outlined text-sm">bolt</span>
+<span>Optimisé (-12ms)</span>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl">timer</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-6 relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-sm font-medium text-on-surface-variant mb-4 uppercase tracking-wider">Données Entraînées</p>
+<div class="flex items-end gap-2">
+<span class="text-4xl font-headline font-extrabold text-primary">2.4</span>
+<span class="text-xl font-headline font-bold text-primary mb-1">M</span>
+</div>
+<div class="mt-4 text-on-surface-variant font-medium text-xs">
+                        Images de classification
+                    </div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl">database</span>
+</div>
+</div>
+<div class="bg-surface-container-highest rounded-xl p-6 border-l-4 border-error relative overflow-hidden group">
+<div class="relative z-10">
+<p class="text-sm font-medium text-on-surface-variant mb-4 uppercase tracking-wider">Erreurs Signalées</p>
+<div class="flex items-end gap-2">
+<span class="text-4xl font-headline font-extrabold text-error">24</span>
+</div>
+<div class="mt-4 flex items-center gap-1 text-error font-semibold text-xs">
+<span class="material-symbols-outlined text-sm">warning</span>
+<span>Action requise</span>
+</div>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-5 group-hover:scale-110 transition-transform duration-500">
+<span class="material-symbols-outlined text-9xl">report</span>
+</div>
+</div>
+</div>
+<!-- Charts Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+<!-- Line Chart Container -->
+<div class="lg:col-span-2 bg-surface-container-low rounded-xl p-8">
+<div class="flex justify-between items-center mb-10">
+<div>
+<h3 class="font-headline font-bold text-xl text-primary">Précision IA (6 mois)</h3>
+<p class="text-sm text-on-surface-variant">Évolution de la fiabilité du modèle</p>
+</div>
+<div class="flex gap-2">
+<button class="bg-primary text-white px-4 py-1 rounded-full text-xs font-semibold">Tendance</button>
+<button class="bg-surface-container px-4 py-1 rounded-full text-xs font-semibold text-on-surface-variant">Export</button>
+</div>
+</div>
+<!-- Mock Graph -->
+<div class="h-64 flex items-end justify-between gap-4 px-2">
+<div class="w-full flex flex-col items-center gap-3">
+<div class="w-full bg-surface-variant rounded-full h-40 relative flex items-end overflow-hidden">
+<div class="w-full bg-primary h-[70%] rounded-t-full transition-all duration-500"></div>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Jan</span>
+</div>
+<div class="w-full flex flex-col items-center gap-3">
+<div class="w-full bg-surface-variant rounded-full h-40 relative flex items-end overflow-hidden">
+<div class="w-full bg-primary h-[75%] rounded-t-full"></div>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Fév</span>
+</div>
+<div class="w-full flex flex-col items-center gap-3">
+<div class="w-full bg-surface-variant rounded-full h-40 relative flex items-end overflow-hidden">
+<div class="w-full bg-primary h-[82%] rounded-t-full"></div>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Mar</span>
+</div>
+<div class="w-full flex flex-col items-center gap-3">
+<div class="w-full bg-surface-variant rounded-full h-40 relative flex items-end overflow-hidden">
+<div class="w-full bg-primary h-[80%] rounded-t-full"></div>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Avr</span>
+</div>
+<div class="w-full flex flex-col items-center gap-3">
+<div class="w-full bg-surface-variant rounded-full h-40 relative flex items-end overflow-hidden">
+<div class="w-full bg-primary h-[90%] rounded-t-full"></div>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Mai</span>
+</div>
+<div class="w-full flex flex-col items-center gap-3">
+<div class="w-full bg-surface-variant rounded-full h-40 relative flex items-end overflow-hidden">
+<div class="w-full bg-primary h-[98%] rounded-t-full"></div>
+</div>
+<span class="text-[10px] font-bold text-on-surface-variant uppercase">Juin</span>
+</div>
+</div>
+</div>
+<!-- Pie Chart Container -->
+<div class="bg-primary text-white rounded-xl p-8 flex flex-col justify-between">
+<div>
+<h3 class="font-headline font-bold text-xl mb-1">Répartition Classification</h3>
+<p class="text-sm opacity-80 mb-8">Part des matériaux identifiés</p>
+</div>
+<div class="flex justify-center mb-8">
+<!-- Custom Pie Visualization -->
+<div class="relative h-48 w-48 rounded-full border-[16px] border-white/10 flex items-center justify-center">
+<div class="absolute inset-0 rounded-full border-[16px] border-secondary-fixed border-t-transparent border-l-transparent transform -rotate-45"></div>
+<div class="text-center">
+<span class="block text-3xl font-bold font-headline">12.4k</span>
+<span class="text-[10px] uppercase font-bold tracking-widest opacity-60">Total Scan</span>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-secondary-fixed"></div>
+<span class="text-sm font-medium">Plastique</span>
+</div>
+<span class="font-bold">45%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary-fixed-dim"></div>
+<span class="text-sm font-medium">Verre</span>
+</div>
+<span class="font-bold">30%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-surface-variant"></div>
+<span class="text-sm font-medium">Papier</span>
+</div>
+<span class="font-bold">25%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Grid: Bar Chart and Logs -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- OCR Bar Chart -->
+<div class="bg-surface-container rounded-xl p-8">
+<h3 class="font-headline font-bold text-xl text-primary mb-2">Taux Succès OCR</h3>
+<p class="text-sm text-on-surface-variant mb-8">Lecture de labels par type de matériau</p>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between text-xs font-bold mb-2 uppercase text-on-surface">
+<span>Plastique</span>
+<span>92%</span>
+</div>
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[92%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-xs font-bold mb-2 uppercase text-on-surface">
+<span>Verre</span>
+<span>88%</span>
+</div>
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[88%]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-xs font-bold mb-2 uppercase text-on-surface">
+<span>Papier</span>
+<span>96%</span>
+</div>
+<div class="w-full h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[96%]"></div>
+</div>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/30">
+<button class="w-full py-3 bg-primary-fixed-dim text-on-primary-fixed-variant font-bold rounded-xl text-sm transition-transform active:scale-95">
+                        Rapport OCR complet
+                    </button>
+</div>
+</div>
+<!-- Recent AI Logic Logs -->
+<div class="lg:col-span-2 bg-surface-container-low rounded-xl overflow-hidden">
+<div class="px-8 py-6 border-b border-outline-variant/20 flex justify-between items-center">
+<h3 class="font-headline font-bold text-xl text-primary">Logs Récents de l'IA</h3>
+<div class="flex items-center gap-2 text-xs font-bold text-secondary">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+                        EN DIRECT
+                    </div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">
+<th class="px-8 py-4">Image Scannée</th>
+<th class="px-8 py-4">Label Détecté</th>
+<th class="px-8 py-4">Score Confiance</th>
+<th class="px-8 py-4">Statut</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<tr class="hover:bg-surface-container transition-colors">
+<td class="px-8 py-4">
+<div class="w-12 h-12 rounded-lg bg-surface-variant overflow-hidden">
+<img alt="Scanned PET Bottle" data-alt="Bouteille d'eau en plastique transparent scannée" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrAUuH05JWNlcD18oYbADR8r80vBaEBOlhMxmEeNSlg5llhaXg1eZIAF8YS1vKY_Uv4U_D4JDWuFLKDsovf6YW7zL-QI6sCBqCms38aaxaxU1CPjtP3tUB3Fhilmv83wehKdmZk-K1QO7kGfNc8wM5UylxoGirtU_DaBJoRMpBzVwA3gmx1i67KvxCnY95h3CtS00CyVtxM07bz1Nw4Y7vsGpkhM5SyPeFT8WiV6UhufBc8Joxma2dLJkTgMTAB88gKDirjQSmvlw"/>
+</div>
+</td>
+<td class="px-8 py-4">
+<span class="text-sm font-bold text-primary">PET_HDPE_01</span>
+<p class="text-[10px] text-on-surface-variant uppercase">Plastique</p>
+</td>
+<td class="px-8 py-4 font-headline font-bold text-primary">0.998</td>
+<td class="px-8 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-secondary-container text-on-secondary-container text-xs font-bold rounded-full">
+<span class="material-symbols-outlined text-xs">check_circle</span>
+                                        Validé
+                                    </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors">
+<td class="px-8 py-4">
+<div class="w-12 h-12 rounded-lg bg-surface-variant overflow-hidden">
+<img alt="Scanned Cardboard" data-alt="Boîte en carton marron recyclée scannée" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfPxXthtwOq6ayLIeVDbrnv5NrDCQQNJMQ2m2UJADQ-vqhFGCa46jbVtYRua-6LP5UD1Ytp1YTB5KDJBExN52KsTzsaZdsybAnkhBiRQ5avRSd5wrOcYYf-aKyOVaOLyUI83xpjYf4ObK2D7TC2BA56DPvCbEv5lXGrOZAJqGRQJWcBSOxkWI6X9kcoGQYDLgng7ULyfPxKwz6zCfHZRjZ5iuoBH52RRTNCoPSCFfvBSWVrktar1SRNERiWVLqCkdsTp-rezr9oE0"/>
+</div>
+</td>
+<td class="px-8 py-4">
+<span class="text-sm font-bold text-primary">CARTON_CORR_L</span>
+<p class="text-[10px] text-on-surface-variant uppercase">Papier/Carton</p>
+</td>
+<td class="px-8 py-4 font-headline font-bold text-primary">0.942</td>
+<td class="px-8 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-secondary-container text-on-secondary-container text-xs font-bold rounded-full">
+<span class="material-symbols-outlined text-xs">check_circle</span>
+                                        Validé
+                                    </span>
+</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors">
+<td class="px-8 py-4">
+<div class="w-12 h-12 rounded-lg bg-surface-variant overflow-hidden">
+<img alt="Unknown Metal" data-alt="Objet métallique non identifié ou sale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9ZXlMBYD6tGVTC7mXEgcM5_qc2y6okMEP6Y941uYNrdlUJnderfJlvZpOF9zKPYXg4bUWlQMBzlaecufein01SWwZEmNGlVYjxnniDp4SFRQPtU2tbed_uj0gCOcQ59NO0oKH_rTBlOuNgHwnhPN5av09xSJQ2AEXRsYcrfKFgApHuWd67GojUHUOZ7qSLswKBp1VBtos3HImFjMAiM9AKyR2JJsTDBwR4L3UMRd-x8G1dD_MxfqajYVnnkSZOfBnbFBYNjCwTEw"/>
+</div>
+</td>
+<td class="px-8 py-4">
+<span class="text-sm font-bold text-error">UNKNOWN_OBJ</span>
+<p class="text-[10px] text-on-surface-variant uppercase">Indéterminé</p>
+</td>
+<td class="px-8 py-4 font-headline font-bold text-error">0.412</td>
+<td class="px-8 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-error-container text-on-error-container text-xs font-bold rounded-full">
+<span class="material-symbols-outlined text-xs">pending</span>
+                                        Manuel
+                                    </span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</main>
+</body></html>

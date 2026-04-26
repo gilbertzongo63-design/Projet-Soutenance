@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoSort AI - Résultat de tri</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#88d982",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb2bd",
+                    "tertiary-fixed": "#ffd9dd",
+                    "on-tertiary-fixed-variant": "#71333f",
+                    "surface-variant": "#e1e3e1",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#99d4a4",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#8fca9b",
+                    "tertiary-container": "#773844",
+                    "inverse-surface": "#2e3130",
+                    "on-primary-fixed": "#00210c",
+                    "surface-tint": "#326942",
+                    "secondary-fixed": "#a3f69c",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f2f4f2",
+                    "surface-bright": "#f8faf8",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#1b6d24",
+                    "inverse-on-surface": "#eff1ef",
+                    "surface-dim": "#d8dad9",
+                    "on-secondary-fixed": "#002204",
+                    "secondary-container": "#a0f399",
+                    "on-surface": "#191c1b",
+                    "tertiary": "#5b222e",
+                    "on-surface-variant": "#414941",
+                    "surface-container-high": "#e6e9e7",
+                    "background": "#f8faf8",
+                    "outline": "#717970",
+                    "primary-container": "#1e5631",
+                    "surface-container": "#eceeec",
+                    "surface": "#f8faf8",
+                    "on-error-container": "#93000a",
+                    "on-background": "#191c1b",
+                    "surface-container-highest": "#e1e3e1",
+                    "on-secondary-container": "#217128",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#005312",
+                    "on-secondary": "#ffffff",
+                    "primary": "#003e1c",
+                    "on-tertiary-fixed": "#3a0815",
+                    "primary-fixed": "#b5f1bf",
+                    "on-tertiary-container": "#faa5b2",
+                    "inverse-primary": "#99d4a4",
+                    "on-primary-fixed-variant": "#18512c",
+                    "outline-variant": "#c0c9be"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8faf8; }
+        .font-manrope { font-family: 'Manrope', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .eco-glass { background: rgba(248, 250, 248, 0.8); backdrop-filter: blur(20px); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-surface antialiased pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 w-full bg-[#f8faf8]/80 dark:bg-zinc-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#003e1c] dark:text-[#99d4a4]" data-icon="eco">eco</span>
+<h1 class="font-manrope font-extrabold text-xl tracking-tight text-[#003e1c] dark:text-[#99d4a4]">EcoSort AI</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-fixed-dim">
+<img alt="User profile photo" data-alt="close-up portrait of a smiling young professional man with a clean beard in soft natural studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArsSJYQM1hphmZfUQHmHbvICK86caD_dP8fewtIVqDH1ive0nSx1QkczI30aBuzbEKuLkuvHkzyqDJiQjSE63EIKe-z7e2s1YO9GaU-RBBXEWhFNyJRreCkJ25qz4P2_SixRbyfA_2wL0mLBxHbiYCZSFELU2Xa104PMfhcdIyGndtSPLtm4xklAyyyop26aqSpW5rDq1r3MIcEw1ez2hQ2TYYB9smr-nQcjtEfu20AO0oQMu9bO4AYrpbJ048Aaz_m3JxkgtYdEI"/>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- 1. Headline: RECYCLABLE -->
+<section class="mb-8">
+<span class="text-secondary font-bold tracking-widest text-xs uppercase mb-2 block">Statut du tri</span>
+<h2 class="font-manrope font-extrabold text-5xl md:text-6xl text-primary tracking-tighter">RECYCLABLE</h2>
+</section>
+<!-- 2. Main Action Block: BENTO STYLE -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<div class="col-span-1 md:col-span-2 bg-gradient-to-br from-primary to-primary-container rounded-[2rem] p-8 text-white shadow-xl flex flex-col items-center text-center">
+<div class="bg-white/20 p-4 rounded-full mb-4">
+<span class="material-symbols-outlined text-5xl" data-icon="delete" style="font-variation-settings: 'FILL' 1;">delete</span>
+</div>
+<h3 class="font-manrope font-extrabold text-2xl mb-2">DÉPOSEZ DANS LE BAC JAUNE</h3>
+<p class="text-primary-fixed-dim font-medium opacity-90">Plastique, métal et cartonnettes sont acceptés.</p>
+</div>
+<!-- 3. Impact Section -->
+<div class="bg-surface-container-low rounded-[2rem] p-6 flex flex-col justify-between border-l-4 border-secondary">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4" data-icon="energy_savings_leaf">energy_savings_leaf</span>
+<div>
+<h4 class="text-on-surface-variant font-semibold text-sm mb-1 uppercase tracking-wider">Impact Environnemental</h4>
+<p class="font-manrope font-extrabold text-3xl text-primary">0.5kg CO2 <span class="text-lg font-bold opacity-60">économisés</span></p>
+</div>
+</div>
+<div class="bg-secondary-container rounded-[2rem] p-6 flex flex-col justify-center items-center text-on-secondary-container">
+<span class="material-symbols-outlined text-4xl mb-2" data-icon="eco">eco</span>
+<p class="font-bold text-center">Action Positive</p>
+<p class="text-xs opacity-80">Cycle de vie prolongé</p>
+</div>
+</div>
+<!-- 4. Transformation Section -->
+<section class="bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-sm mb-10">
+<div class="relative h-64 w-full">
+<img alt="Transformation image" class="w-full h-full object-cover" data-alt="high-quality studio photograph of a folded minimalist cream-colored wool sweater on a clean white background with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2dUAr2CqlMi54ftp_opt8cYMPP1WcWlzFx6120W_ZB6cOeoI7SADQn2yc_G-g27lOjCbVIHDHu9wvCjQ83o-GejzsPQWXhyUzjRlKZdSjOiPLtPv8M1OXhYVOBW18wwRD0unLuGLCbRo49oXKwnrktpGZdN-FSV_Bhe-InOGhAbRa1bVWQYkrxDU_THmS7RO6B5SAZxSl6sS047LNWKJEzOSxOkFmcTY-v4jQR8nrDYQliDhHbT1y08zyEJb6AZqJ6fnCt4qRHq4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-8">
+<div class="text-white">
+<h4 class="font-manrope font-extrabold text-2xl">Sa seconde vie</h4>
+</div>
+</div>
+</div>
+<div class="p-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary-fixed-dim bg-primary p-2 rounded-lg" data-icon="autorenew">autorenew</span>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                        Saviez-vous que <span class="text-primary font-bold">cette bouteille devient un pull</span> ? Grâce à votre geste, les fibres plastiques sont transformées en textile durable.
+                    </p>
+</div>
+</div>
+</section>
+<!-- CTA: Valider l'action -->
+<div class="flex justify-center mb-12">
+<button class="w-full py-5 bg-gradient-to-br from-primary to-primary-container text-white font-manrope font-extrabold text-xl rounded-full shadow-lg active:scale-95 transition-transform flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+                Valider l'action
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-[#f8faf8]/80 dark:bg-zinc-900/80 backdrop-blur-md rounded-t-[2rem] shadow-[0px_-4px_20px_rgba(25,28,27,0.04)] z-50">
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-4 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="document_scanner">document_scanner</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Historique</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest mt-1">Communauté</span>
+</a>
+</nav>
+</body></html>

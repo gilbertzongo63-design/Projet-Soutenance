@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecognize AI Scanner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#faa5b2",
+              "error": "#ba1a1a",
+              "surface-container-high": "#e6e9e7",
+              "on-surface": "#191c1b",
+              "primary-container": "#1e5631",
+              "on-primary-fixed": "#00210c",
+              "on-background": "#191c1b",
+              "surface": "#f8faf8",
+              "primary-fixed-dim": "#99d4a4",
+              "surface-container-highest": "#e1e3e1",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#3a0815",
+              "surface-dim": "#d8dad9",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error": "#ffffff",
+              "surface-bright": "#f8faf8",
+              "on-tertiary": "#ffffff",
+              "surface-container": "#eceeec",
+              "inverse-primary": "#99d4a4",
+              "inverse-surface": "#2e3130",
+              "inverse-on-surface": "#eff1ef",
+              "secondary": "#1b6d24",
+              "outline-variant": "#c0c9be",
+              "on-primary-container": "#8fca9b",
+              "primary-fixed": "#b5f1bf",
+              "primary": "#003e1c",
+              "outline": "#717970",
+              "secondary-fixed-dim": "#88d982",
+              "secondary-fixed": "#a3f69c",
+              "on-error-container": "#93000a",
+              "surface-variant": "#e1e3e1",
+              "surface-tint": "#326942",
+              "surface-container-low": "#f2f4f2",
+              "on-surface-variant": "#414941",
+              "on-primary-fixed-variant": "#18512c",
+              "background": "#f8faf8",
+              "secondary-container": "#a0f399",
+              "on-secondary-fixed": "#002204",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#5b222e",
+              "on-secondary-container": "#217128",
+              "on-secondary": "#ffffff",
+              "tertiary-container": "#773844",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#ffd9dd"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scanner-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #99d4a4, transparent);
+            box-shadow: 0 0 15px #99d4a4;
+            width: 100%;
+            position: absolute;
+            top: 20%;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background overflow-hidden h-screen w-screen">
+<!-- Top Navigation Anchor -->
+<header class="bg-[#f8faf8]/80 dark:bg-[#191c1b]/80 backdrop-blur-md fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full no-border tonal-shift bg-[#f2f4f2] dark:bg-[#222623] flat no shadows">
+<div class="flex items-center gap-3">
+<button class="material-symbols-outlined text-[#003e1c] dark:text-[#99d4a4] hover:bg-[#eceeec]/50 dark:hover:bg-[#2d312e]/50 transition-colors p-2 rounded-full">menu_open</button>
+<span class="font-['Manrope'] font-bold text-lg tracking-tight text-[#003e1c] dark:text-[#99d4a4] text-xl font-extrabold tracking-tighter">EcoRecognize</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="User" data-alt="User profile portrait in circular frame" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6MjBw7xJ-UMPnhEQVjkJQWKhvP-PdF8xKXdp6BxP2_ZGbd1AGchdNTh_LgSidCD2RQEiEsIyEHgWvbEtJGzPoYnDEu7t0gPaMOcXchxN9l1RXStdD3SA6TzFvZcgaUR5Ljg64xfZkHwThpTqVaL5zgHQskIKziHYkBWIS_uZ4foskFnblB9R12dLwQgDIigvrvXbgCxd3AibUfZJhV-yXoR1G1u6VZqvBCceU6Yy5x-HZ4WhhpuBkZ_lVzHoF17zIDEuBezBWVFY"/>
+</div>
+</header>
+<!-- Main Viewport (Camera Simulator) -->
+<main class="relative h-screen w-full flex items-center justify-center bg-black">
+<!-- Mock Camera Stream -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-80" data-alt="Recyclable plastic bottle on a clean surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfsUaMZBXYFMvNC7kk0dylJd7qbKM_w6uTvM5TlDnEzkggPu_qRmeyEuGO1cKWd2QCx1ngS3bE4sXE5VRp8_Pp6UIBvC5RK2i74Th2tewYWeF_zr4KeVoDQahsQxmVQygFmnz7sgTYnbAVtPcIKlEoLBqToJHquHoM9LaV5eYPGFLgOwp-NHB7etvVTLLLzRRiya-LB6lhA56FXN9eHAmnPnDs8dwhaE6L-t2WxJQaVuHfWIzd8uSWMnM05TZhYtqntkpga-IjwBQ"/>
+</div>
+<!-- Computer Vision Overlay Grid -->
+<div class="absolute inset-0 z-10 pointer-events-none opacity-20 bg-[radial-gradient(#99d4a4_1px,transparent_1px)] [background-size:32px_32px]"></div>
+<!-- Viewfinder UI -->
+<div class="relative z-20 w-4/5 aspect-[3/4] max-w-sm border-2 border-primary-fixed-dim/30 rounded-[2.5rem] flex items-center justify-center">
+<!-- Corners -->
+<div class="absolute -top-1 -left-1 w-12 h-12 border-t-4 border-l-4 border-primary-fixed-dim rounded-tl-3xl"></div>
+<div class="absolute -top-1 -right-1 w-12 h-12 border-t-4 border-r-4 border-primary-fixed-dim rounded-tr-3xl"></div>
+<div class="absolute -bottom-1 -left-1 w-12 h-12 border-b-4 border-l-4 border-primary-fixed-dim rounded-bl-3xl"></div>
+<div class="absolute -bottom-1 -right-1 w-12 h-12 border-b-4 border-r-4 border-primary-fixed-dim rounded-br-3xl"></div>
+<!-- OCR Scanner Line -->
+<div class="scanner-line"></div>
+<!-- Real-time Labels (Thesis Chapter 2: OCR & IA) -->
+<div class="absolute top-12 left-1/2 -translate-x-1/2 flex flex-col gap-2 items-center w-full">
+<div class="bg-primary/80 backdrop-blur-md px-4 py-1.5 rounded-full flex items-center gap-2 border border-primary-fixed-dim/20">
+<span class="material-symbols-outlined text-primary-fixed text-sm" style="font-variation-settings: 'FILL' 1;">scan</span>
+<span class="text-white text-[10px] font-bold tracking-[0.1em] uppercase">Computer Vision Active</span>
+</div>
+<div class="bg-black/60 backdrop-blur-sm px-3 py-1 rounded-lg border border-white/10">
+<span class="text-primary-fixed-dim text-[11px] font-mono">CONFIDENCE: 98.4%</span>
+</div>
+</div>
+<!-- Detected Object Anchor -->
+<div class="absolute top-1/3 right-10 flex items-center gap-3">
+<div class="w-4 h-4 rounded-full bg-primary-fixed shadow-[0_0_15px_#99d4a4] animate-pulse"></div>
+<div class="bg-surface-container-lowest/90 backdrop-blur-lg p-3 rounded-xl shadow-xl">
+<span class="text-primary font-headline font-extrabold text-xs block">PET_POLYMER</span>
+<span class="text-on-surface-variant text-[10px] font-medium">Recyclable Material Detected</span>
+</div>
+</div>
+</div>
+<!-- Processing Status (Editorial Style) -->
+<div class="absolute bottom-40 left-8 right-8 z-30">
+<div class="flex flex-col gap-1">
+<h2 class="font-headline font-extrabold text-white text-3xl tracking-tight leading-none drop-shadow-md">
+                    OCR Processing
+                </h2>
+<div class="flex items-center gap-4 mt-2">
+<div class="h-[1px] flex-grow bg-white/30"></div>
+<span class="text-white/60 text-[10px] uppercase tracking-widest font-bold">Thesis Ref: CH.2 IA FLOW</span>
+<div class="h-[1px] flex-grow bg-white/30"></div>
+</div>
+</div>
+</div>
+<!-- Action Area -->
+<div class="absolute bottom-24 z-40 w-full flex justify-center items-center gap-8 px-10">
+<button class="w-12 h-12 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined">image</span>
+</button>
+<button class="group relative p-2 rounded-full transition-all duration-300 active:scale-90">
+<div class="absolute inset-0 bg-white/20 rounded-full blur-xl group-hover:bg-primary-fixed-dim/40 transition-colors"></div>
+<div class="relative w-20 h-20 rounded-full border-[3px] border-white flex items-center justify-center bg-white/10 backdrop-blur-md">
+<div class="w-16 h-16 rounded-full bg-white shadow-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">center_focus_strong</span>
+</div>
+</div>
+</button>
+<button class="w-12 h-12 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-all">
+<span class="material-symbols-outlined">flash_on</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end pb-6 pt-3 px-4 bg-[#f8faf8]/80 dark:bg-[#191c1b]/80 backdrop-blur-md rounded-t-[2rem] z-50 shadow-[0px_-12px_32px_rgba(25,28,27,0.06)] no-border tonal-shift">
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-[#c0c9be] px-4 py-2 hover:text-[#003e1c] dark:hover:text-[#99d4a4] transition-all" href="#">
+<span class="material-symbols-outlined">home_max</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-5 py-2.5 mb-1 scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">center_focus_strong</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-[#c0c9be] px-4 py-2 hover:text-[#003e1c] dark:hover:text-[#99d4a4] transition-all" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Community</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-[#c0c9be] px-4 py-2 hover:text-[#003e1c] dark:hover:text-[#99d4a4] transition-all" href="#">
+<span class="material-symbols-outlined">person_pin</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

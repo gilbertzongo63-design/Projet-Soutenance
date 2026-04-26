@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#3a0815",
+                    "tertiary-container": "#773844",
+                    "on-error-container": "#93000a",
+                    "surface": "#f8faf8",
+                    "primary-fixed": "#b5f1bf",
+                    "inverse-surface": "#2e3130",
+                    "outline-variant": "#c0c9be",
+                    "on-secondary-container": "#217128",
+                    "on-surface-variant": "#414941",
+                    "background": "#f8faf8",
+                    "surface-dim": "#d8dad9",
+                    "surface-variant": "#e1e3e1",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "outline": "#717970",
+                    "on-tertiary-container": "#faa5b2",
+                    "on-primary-fixed-variant": "#18512c",
+                    "secondary": "#1b6d24",
+                    "surface-container": "#eceeec",
+                    "primary": "#003e1c",
+                    "on-secondary-fixed-variant": "#005312",
+                    "secondary-fixed": "#a3f69c",
+                    "surface-bright": "#f8faf8",
+                    "on-primary-fixed": "#00210c",
+                    "on-background": "#191c1b",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f2f4f2",
+                    "on-secondary-fixed": "#002204",
+                    "tertiary": "#5b222e",
+                    "on-surface": "#191c1b",
+                    "surface-tint": "#326942",
+                    "inverse-primary": "#99d4a4",
+                    "inverse-on-surface": "#eff1ef",
+                    "tertiary-fixed-dim": "#ffb2bd",
+                    "error": "#ba1a1a",
+                    "primary-container": "#1e5631",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffd9dd",
+                    "on-tertiary-fixed-variant": "#71333f",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#e6e9e7",
+                    "primary-fixed-dim": "#99d4a4",
+                    "surface-container-highest": "#e1e3e1",
+                    "on-primary-container": "#8fca9b",
+                    "secondary-fixed-dim": "#88d982",
+                    "secondary-container": "#a0f399"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(248, 250, 248, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .no-border { border: none !important; }
+        .tonal-shift { background-color: #f2f4f2; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 h-16 w-full bg-white/80 dark:bg-stone-900/80 backdrop-blur-md shadow-[0px_12px_32px_rgba(25,28,27,0.06)]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="user profile picture" class="w-full h-full object-cover" data-alt="close-up portrait of a friendly man with a warm smile, soft natural lighting, professional photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChZDAL7SawG44-Q9GCd6m856goayWhd5z892NU_Tm4EGqy6n_GftuailWAXrLiIdT1XuV8FqtxBGFMCGU40g7a2sbyeniT8oHwlUpigFjjlNM118O812hfQadpIHuCU1U1fZ1er2XVZHLs4lOJ-aXk4W104rzHTWvCI4bt8rTitVOMZz4QdowrZPDs_wSDz1rWDAvdB8eQtiSQWonsXmx3Hv2zcFRAW9IVyAm4jB2Izxw3Q3R9qLEmiGNBSXrbpTHmztJKFdZyno0"/>
+</div>
+<h1 class="font-manrope font-extrabold text-emerald-950 dark:text-emerald-50 text-xl tracking-tight">Forest Trace</h1>
+</div>
+<button class="material-symbols-outlined text-stone-500 dark:text-stone-400 p-2 hover:bg-emerald-50 dark:hover:bg-emerald-900/20 transition-colors active:scale-95 duration-200">
+            notifications
+        </button>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto">
+<!-- Result Header: Editorial Style -->
+<section class="mb-12">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-tertiary-container text-on-tertiary-container mb-4">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">error</span>
+<span class="font-label font-semibold text-xs tracking-wider uppercase">Analyse terminée</span>
+</div>
+<h2 class="font-headline font-extrabold text-4xl text-tertiary mb-2 leading-tight">NON-RECYCLABLE</h2>
+<p class="text-on-surface-variant text-lg max-w-md">Cet objet ne peut pas rejoindre la filière de recyclage standard pour le moment.</p>
+</section>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 gap-8">
+<!-- Hero Instruction Card: Glassmorphism/Asymmetric -->
+<div class="relative overflow-hidden rounded-[2rem] bg-surface-container-high p-8 shadow-sm">
+<div class="absolute top-0 right-0 w-32 h-32 bg-tertiary opacity-5 rounded-bl-full -mr-12 -mt-12"></div>
+<div class="flex flex-col md:flex-row gap-8 items-start relative z-10">
+<div class="w-full md:w-1/3 aspect-square rounded-2xl overflow-hidden bg-white">
+<img alt="Trash bin" class="w-full h-full object-cover" data-alt="Modern dark grey minimalist household waste bin against a neutral wall with soft side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXSiAsDNcuco2v3KZoF8tBgyBhaSrgpnA5i3_yTLleG7LtuFYPoppKejW_OKlfIvPr2IWTC3nSE6hxOoQ8abzi253WLZYW1jFOp8D5mrt2aPmoGImwgjdjgmeq8qLOvsEQbxbGj5QY2Dj59osVPLPi9-mD4luHW0OqPlNfyRAb4S7BnXIlmhhvUwQRKXvcfyIdlF0201PsxDnnBeGBQbnNaZOO7EQsZe6yD5VNpyiH9AHJO5SVooEilceqsuIhe73WxQHrll_-r20"/>
+</div>
+<div class="flex-1">
+<h3 class="font-headline font-bold text-xl text-on-surface mb-3">Action requise</h3>
+<p class="text-on-surface-variant mb-6 leading-relaxed">
+                            Déposez cet objet dans les <span class="font-bold text-on-surface">DÉCHETS MÉNAGERS</span>. 
+                            Utilisez le <span class="px-2 py-0.5 rounded bg-inverse-surface text-inverse-on-surface font-medium">Bac Noir ou Gris</span> de votre point de collecte habituel.
+                        </p>
+<button class="w-full md:w-auto px-8 py-4 bg-gradient-to-r from-primary to-primary-container text-white rounded-xl font-headline font-bold text-lg shadow-lg active:scale-95 transition-transform">
+                            Valider le dépôt
+                        </button>
+</div>
+</div>
+</div>
+<!-- Bento-style Info Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Why Section -->
+<div class="bg-surface-container-low p-6 rounded-[1.5rem]">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-tertiary">info</span>
+<h4 class="font-headline font-bold text-lg text-on-surface">Pourquoi ?</h4>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                        Cet emballage (ex: carton) est <span class="text-tertiary font-semibold">souillé par de la graisse</span> ou des résidus alimentaires. Ces contaminants perturbent le processus de transformation en nouvelle pâte à papier.
+                    </p>
+</div>
+<!-- Alternative/Compost Section -->
+<div class="bg-secondary-container/30 p-6 rounded-[1.5rem] relative overflow-hidden">
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-8xl">eco</span>
+</div>
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary">potted_plant</span>
+<h4 class="font-headline font-bold text-lg text-on-surface">Une alternative ?</h4>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">
+                        S'il s'agit de déchets organiques, ils peuvent être transformés en ressources pour votre jardin.
+                    </p>
+<a class="inline-flex items-center gap-2 text-secondary font-bold text-sm hover:underline" href="#">
+                        En savoir plus sur le compostage
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Impact Note -->
+<div class="border-l-4 border-secondary p-4 bg-surface-container">
+<p class="text-xs text-on-surface-variant italic">
+                    "Trier correctement, c'est préserver l'efficacité de toute la chaîne de valorisation. Merci pour votre geste."
+                </p>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md shadow-[0px_-8px_24px_rgba(25,28,27,0.04)] z-50 rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-2 hover:text-emerald-700 dark:hover:text-emerald-300 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-manrope font-semibold text-[10px] tracking-wide uppercase mt-1">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/40 text-emerald-950 dark:text-emerald-100 rounded-2xl px-5 py-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">center_focus_strong</span>
+<span class="font-manrope font-semibold text-[10px] tracking-wide uppercase mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-2 hover:text-emerald-700 dark:hover:text-emerald-300 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-manrope font-semibold text-[10px] tracking-wide uppercase mt-1">Historique</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-2 hover:text-emerald-700 dark:hover:text-emerald-300 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-manrope font-semibold text-[10px] tracking-wide uppercase mt-1">Communauté</span>
+</a>
+</nav>
+</body></html>

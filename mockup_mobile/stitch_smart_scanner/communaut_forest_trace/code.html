@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              stone: {
+                50: "#fafaf9",
+                100: "#f5f5f4",
+                200: "#e7e5e4",
+                400: "#a8a29e",
+                500: "#78716c",
+                800: "#292524",
+                900: "#1c1917",
+                950: "#0c0a09",
+              },
+              emerald: {
+                50: "#ecfdf5",
+                100: "#d1fae5",
+                300: "#6ee7b7",
+                400: "#34d399",
+                600: "#059669",
+                700: "#047857",
+                800: "#065f46",
+                900: "#064e3b",
+              }
+            },
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            fontFamily: {
+              headline: ["Public Sans"],
+              body: ["Public Sans"],
+              label: ["Public Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-stone-50 text-stone-900 min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-6 h-16 bg-stone-50 dark:bg-stone-950 border-b border-stone-200 dark:border-stone-800 sticky top-0 z-40">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-800 dark:text-emerald-400" data-icon="eco">eco</span>
+<h1 class="text-xl font-bold text-emerald-900 dark:text-emerald-50 tracking-tight">TriIntelligent</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-emerald-100">
+<img alt="Profile" data-alt="Close-up portrait of a smiling young man in a green linen shirt with soft outdoor lighting and greenery background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByzjy_acMfXpXJsmZPJuBFBNjc_6y5iQoACRaw2o55PIQ8R90M9vwomYf0o8EbKixUXgwHzOqQsSMdHHtK_6v2UXDdDl9wTp0bEASHGP5BCiyboOUE7i3pwnEy79jbI-W2alkW5lPMa7C-8aKDR7u19P9RqUSKRJ96Q7w5aHgOR71vOziufw6bsqbFaKke4-6v044US6UVRp90alLsdo2oQUiz3P-GRq5hGqxKTN6zFNrnTDyZjHHsOEDTX_fW2tstQiaSMh9Ylhk"/>
+</div>
+</header>
+<main class="max-w-md mx-auto px-4 pt-6 space-y-8">
+<!-- Community Leaderboard Section -->
+<section>
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-xl font-extrabold text-emerald-900">Éco-Guerriers</h2>
+<span class="text-sm font-medium text-emerald-700">Voir tout</span>
+</div>
+<div class="relative flex items-end justify-center gap-4 pt-8 pb-4">
+<!-- Rank 2 -->
+<div class="flex flex-col items-center">
+<div class="relative mb-2">
+<div class="w-16 h-16 rounded-full border-4 border-stone-200 overflow-hidden">
+<img alt="User" data-alt="Portrait of a woman with braided hair smiling in a sunlit garden, vibrant natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWJ-IICYpgoDM6f6-r5GoCzOa8n4mhNJhK-DEDsK7jHc25HoTs6W9hz-QyDLTNiPvjxPgwMgPpPPPgfj-YP1iLsHlCohMYTj-MAO-HwYq9Van4nP-R6MxSRobwgSgsDWqxykWAqBo0I836AAizDxc4zPT0sRXYKBTJ6FUOusO0B1WZFl3YUPjGxNUd1sJSEyrBC0mrwOG8VzzKxIfD7lq4RmWuvJrWnp2MBQeVyjomqR11lBFetzW2zPUme3aOJ8f6YbrVSBe8ka8"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-stone-200 text-stone-700 text-xs font-bold w-6 h-6 flex items-center justify-center rounded-full">2</div>
+</div>
+<span class="text-xs font-bold text-stone-600">Léa G.</span>
+<span class="text-[10px] text-emerald-600 font-bold">2.4k pts</span>
+</div>
+<!-- Rank 1 (Winner) -->
+<div class="flex flex-col items-center -mt-6">
+<div class="relative mb-2 scale-110">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2">
+<span class="material-symbols-outlined text-yellow-500" data-icon="workspace_premium" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div class="w-20 h-20 rounded-full border-4 border-emerald-400 overflow-hidden shadow-lg shadow-emerald-100">
+<img alt="User" data-alt="Professional portrait of a man with a beard wearing a forest green t-shirt, clean studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6fX7YMiLI4zXE27ub_WFJkuvy-MChY5FzM5VKgOSGYBpQNpbNLc64KHvwSPmOhvCqU4znD94Np_hiyXEtwdIsEjYCT4YdruyngvF1EyPtQ7Yj4RLbDMY6kzkXaTJcXwPATQXJaKHp4pca2EvlPjcRj2Ej4sCCtDs__jyikO9jJOHLHz8MealWFFTmT3y_HwkpzittYf1j7TbUhUYMxYH7sj4Q0FED-yrQwPsZNrZRnlpUqYekyOfU3dkU1GummAQSS1RhtchbiL8"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-emerald-500 text-white text-xs font-bold w-7 h-7 flex items-center justify-center rounded-full shadow-md">1</div>
+</div>
+<span class="text-sm font-extrabold text-emerald-900">Thomas R.</span>
+<span class="text-xs text-emerald-600 font-bold">3.1k pts</span>
+</div>
+<!-- Rank 3 -->
+<div class="flex flex-col items-center">
+<div class="relative mb-2">
+<div class="w-16 h-16 rounded-full border-4 border-emerald-100 overflow-hidden">
+<img alt="User" data-alt="A woman in professional attire smiling in a bright modern office with plants in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjMQo90NximPaidLhDJ9yjTekThiVdJCGNyGExxrs7PN_4BqWroLzsXSZsblMNhU7Dw3-YcMoBmfFbrY4gFtCT0ZbIAS_aYzBjbZHEGamh-QyBFC9a_L3FH6X91QeSVjz3nF5MTXo8tisRDzUCY1T-bGSgCSYcVR9gvD4QI0aJQhRcAn8frjO06Mf1ln2s2lPjn049GZFWW7_Ym35rbiQ8XmSfx9EpH8x_G1uZHHo4h_z3biQpIonofwL_aVu2q9jZIfsqvFnfn-U"/>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-emerald-100 text-emerald-800 text-xs font-bold w-6 h-6 flex items-center justify-center rounded-full">3</div>
+</div>
+<span class="text-xs font-bold text-stone-600">Sarah M.</span>
+<span class="text-[10px] text-emerald-600 font-bold">2.1k pts</span>
+</div>
+</div>
+</section>
+<!-- Upcycling Challenges Bento Grid -->
+<section>
+<h2 class="text-xl font-extrabold text-emerald-900 mb-4">Défis d'Upcycling</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 relative h-48 rounded-3xl overflow-hidden group">
+<img alt="Challenge" class="absolute inset-0 w-full h-full object-cover" data-alt="Artistic close-up of plastic bottles cut and repurposed into stylish indoor herb planters hanging on a wooden wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgCkaqzCNFCcRbDbTNOQXq7oUN2Ux8Wz88W7dk-Cx3e9tZ2PJQm-APKTzVTKW79Hb29wczZ_vuB-mxdq2i8HfU6YcyQH_QA68rmMj3OP9kAEVerpyU_j-7g_-M6kQRI6f2DtP5AF9AXlkN87sdIJY34Iuln_5EFufxceok7sqqbL49yHQyRVLuf0F4H0sbG664PIMjteuqXsH7942DOmpDmYIkB7sY-iqflFjzUN8sm9UVLu7p0dNbbNPrrYYy50-Wl3RAHhl4fNY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-emerald-950/80 via-emerald-900/20 to-transparent"></div>
+<div class="absolute bottom-4 left-5 right-5 flex justify-between items-end">
+<div>
+<span class="bg-emerald-500 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider mb-2 inline-block">Populaire</span>
+<h3 class="text-white font-bold text-lg leading-tight">Bouteille à Jardinière</h3>
+</div>
+<button class="bg-white text-emerald-900 text-xs font-extrabold px-4 py-2 rounded-xl active:scale-95 transition-transform">Participer</button>
+</div>
+</div>
+<div class="relative aspect-square rounded-3xl overflow-hidden">
+<img alt="Challenge" class="absolute inset-0 w-full h-full object-cover" data-alt="Glass jars painted in pastel colors used as stylish desk organizers for pencils and brushes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLjeV0kcVInIub3ZzYj3dLUzYNPRCaS7CXOtFgLZxVfqEqEXAZp2SZkDgBl6DuF91ypdp6XDbykdn_p1u5vmy_imOwpt6dnDrxAC1hlqgnCR7QNipcMiQUykdsYyGrBSyVdNBkMDA165r9eC08G1EjFoy2SwOqdJ2fQG9ez4rbvdBxuBrJt9ye71xbJHbrIUK4P4gK5rt10x6SXSGrlhdZT26izznrns6Ak1yTG_BZyK5EyCut0Ls7_SjWp9DPJCuYpKmvBZuz9RI"/>
+<div class="absolute inset-0 bg-emerald-900/40"></div>
+<div class="absolute inset-0 p-4 flex flex-col justify-between">
+<span class="material-symbols-outlined text-white self-end" data-icon="eco">eco</span>
+<h3 class="text-white font-bold text-sm leading-tight">Vases en Verre</h3>
+</div>
+</div>
+<div class="relative aspect-square rounded-3xl overflow-hidden">
+<img alt="Challenge" class="absolute inset-0 w-full h-full object-cover" data-alt="Old denim fabric being sewn into a reusable shopping bag, rustic workshop setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA80S-EnIYrx5mFGKFwPvvdxO84qu5hzWY740MkDBKP6jaUob7-P3QFuT7DMYHL0V-c_GbznhfSvjPJY-ZhN57eOYBZ1Tib2JAehKRpwseO4-DNQLpzc8eqR1fQW-Cuh8QJ2IUzglIwPQR2AlPBsxQwMIBjMavwVw8VM2aGy-WYBAzRhGF9E20RMTlSvbpQlA9poYhmeoMBwy9PQ0gAbWfL_FyAN1lbfVH3nHKnKgEPt4aLAWO85o6yDC9gvpU5s2QPQrqpXurEKIg"/>
+<div class="absolute inset-0 bg-stone-900/40"></div>
+<div class="absolute inset-0 p-4 flex flex-col justify-between">
+<span class="material-symbols-outlined text-white self-end" data-icon="recycling">recycling</span>
+<h3 class="text-white font-bold text-sm leading-tight">Tote-bag Denim</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Activity Feed -->
+<section class="pb-12">
+<h2 class="text-xl font-extrabold text-emerald-900 mb-4">Flux d'activité</h2>
+<div class="space-y-4">
+<!-- Activity Item 1 -->
+<div class="flex items-start gap-4 bg-white p-4 rounded-2xl shadow-sm border border-stone-100">
+<div class="w-10 h-10 rounded-full bg-emerald-100 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-emerald-700 text-xl" data-icon="task_alt">task_alt</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="text-sm font-bold text-stone-800">Marc Petit</span>
+<span class="text-[10px] text-stone-400">il y a 2 min</span>
+</div>
+<p class="text-xs text-stone-600">A trié 12 emballages plastiques et gagné <span class="text-emerald-600 font-bold">+50 pts</span>.</p>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-start gap-4 bg-white p-4 rounded-2xl shadow-sm border border-stone-100">
+<div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-blue-600 text-xl" data-icon="waves">waves</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="text-sm font-bold text-stone-800">Julie L.</span>
+<span class="text-[10px] text-stone-400">il y a 15 min</span>
+</div>
+<p class="text-xs text-stone-600">A validé le défi "Zéro Bouteille" pendant 7 jours consécutifs !</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-start gap-4 bg-white p-4 rounded-2xl shadow-sm border border-stone-100 opacity-80">
+<div class="w-10 h-10 rounded-full bg-amber-50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-amber-600 text-xl" data-icon="military_tech">military_tech</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<span class="text-sm font-bold text-stone-800">Karim V.</span>
+<span class="text-[10px] text-stone-400">il y a 1h</span>
+</div>
+<p class="text-xs text-stone-600">Vient d'atteindre le niveau <span class="font-bold">Gardien de la Forêt</span>.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-white/80 dark:bg-stone-900/80 backdrop-blur-md shadow-[0_-4px_12px_rgba(0,0,0,0.05)] border-t border-stone-100 dark:border-stone-800">
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-3 py-1.5 transition-transform duration-150 active:scale-95 hover:text-emerald-600 dark:hover:text-emerald-300">
+<span class="material-symbols-outlined" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="text-[11px] font-semibold uppercase tracking-wider mt-1">Scanner</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-3 py-1.5 transition-transform duration-150 active:scale-95 hover:text-emerald-600 dark:hover:text-emerald-300">
+<span class="material-symbols-outlined" data-icon="delete_outline">delete_outline</span>
+<span class="text-[11px] font-semibold uppercase tracking-wider mt-1">Guide</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/40 text-emerald-900 dark:text-emerald-100 rounded-xl px-3 py-1.5 transition-transform duration-150 active:scale-95">
+<span class="material-symbols-outlined" data-icon="location_on" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="text-[11px] font-semibold uppercase tracking-wider mt-1">Points</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-3 py-1.5 transition-transform duration-150 active:scale-95 hover:text-emerald-600 dark:hover:text-emerald-300">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-semibold uppercase tracking-wider mt-1">Compte</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Environmental Impact - EcoRecycle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen font-display">
+<div class="max-w-md mx-auto bg-background-light dark:bg-background-dark min-h-screen flex flex-col relative pb-24">
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10 px-4 py-4 flex items-center justify-between">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold">Environmental Impact</h1>
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">share</span>
+</button>
+</header>
+<main class="flex-1 overflow-y-auto">
+<section class="p-4 grid grid-cols-2 gap-4">
+<div class="bg-primary/10 dark:bg-primary/20 rounded-xl p-5 border border-primary/5">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-xl">delete_sweep</span>
+<p class="text-sm font-medium opacity-80">Waste Diverted</p>
+</div>
+<p class="text-2xl font-bold">124 <span class="text-sm font-normal">kg</span></p>
+<p class="text-green-600 dark:text-green-400 text-xs font-bold mt-1 flex items-center">
+<span class="material-symbols-outlined text-xs">trending_up</span> +12% this month
+                    </p>
+</div>
+<div class="bg-primary/10 dark:bg-primary/20 rounded-xl p-5 border border-primary/5">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-xl">co2</span>
+<p class="text-sm font-medium opacity-80">CO2 Saved</p>
+</div>
+<p class="text-2xl font-bold">45 <span class="text-sm font-normal">kg</span></p>
+<p class="text-green-600 dark:text-green-400 text-xs font-bold mt-1 flex items-center">
+<span class="material-symbols-outlined text-xs">trending_up</span> +8% this month
+                    </p>
+</div>
+</section>
+<section class="px-4 py-2">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-xl font-bold">Diversion Trend</h2>
+<div class="flex bg-slate-200 dark:bg-slate-800 rounded-lg p-1">
+<button class="px-3 py-1 text-xs font-bold rounded-md bg-white dark:bg-slate-700 shadow-sm">Weekly</button>
+<button class="px-3 py-1 text-xs font-medium opacity-60">Monthly</button>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800 rounded-xl p-4 border border-slate-200 dark:border-slate-700 h-48 flex items-end justify-between gap-2">
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-t-md h-[40%]"></div>
+<span class="text-[10px] opacity-60 uppercase font-bold">Mon</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-t-md h-[60%]"></div>
+<span class="text-[10px] opacity-60 uppercase font-bold">Tue</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary rounded-t-md h-[85%] relative">
+<div class="absolute -top-6 left-1/2 -translate-x-1/2 bg-slate-900 text-white text-[10px] px-1.5 py-0.5 rounded">18kg</div>
+</div>
+<span class="text-[10px] opacity-60 uppercase font-bold">Wed</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-t-md h-[45%]"></div>
+<span class="text-[10px] opacity-60 uppercase font-bold">Thu</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-t-md h-[70%]"></div>
+<span class="text-[10px] opacity-60 uppercase font-bold">Fri</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-t-md h-[30%]"></div>
+<span class="text-[10px] opacity-60 uppercase font-bold">Sat</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-primary/20 rounded-t-md h-[55%]"></div>
+<span class="text-[10px] opacity-60 uppercase font-bold">Sun</span>
+</div>
+</div>
+</section>
+<section class="px-4 py-6">
+<h2 class="text-xl font-bold mb-4">Material Breakdown</h2>
+<div class="space-y-4">
+<div class="space-y-1">
+<div class="flex justify-between text-sm mb-1">
+<span class="flex items-center gap-2 font-medium">
+<span class="material-symbols-outlined text-blue-500">water_drop</span> Plastic
+                            </span>
+<span class="font-bold">42kg (34%)</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-blue-500 w-[34%]"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-sm mb-1">
+<span class="flex items-center gap-2 font-medium">
+<span class="material-symbols-outlined text-amber-600">wine_bar</span> Glass
+                            </span>
+<span class="font-bold">38kg (31%)</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-amber-600 w-[31%]"></div>
+</div>
+</div>
+<div class="space-y-1">
+<div class="flex justify-between text-sm mb-1">
+<span class="flex items-center gap-2 font-medium">
+<span class="material-symbols-outlined text-green-600">description</span> Paper &amp; Cardboard
+                            </span>
+<span class="font-bold">44kg (35%)</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-green-600 w-[35%]"></div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-xl font-bold">Achievements</h2>
+<button class="text-primary text-sm font-bold">View All</button>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 scrollbar-hide">
+<div class="min-w-[120px] bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-amber-100 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-amber-500 text-3xl fill-icon">military_tech</span>
+</div>
+<p class="text-xs font-bold leading-tight">Plastic Pioneer</p>
+<p class="text-[10px] opacity-60 mt-1">100kg recycled</p>
+</div>
+<div class="min-w-[120px] bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-green-500 text-3xl fill-icon">eco</span>
+</div>
+<p class="text-xs font-bold leading-tight">Eco Warrior</p>
+<p class="text-[10px] opacity-60 mt-1">30 day streak</p>
+</div>
+<div class="min-w-[120px] bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-blue-500 text-3xl fill-icon">workspace_premium</span>
+</div>
+<p class="text-xs font-bold leading-tight">Glass Hero</p>
+<p class="text-[10px] opacity-60 mt-1">Level 5 reached</p>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-6 py-3 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">recycling</span>
+<span class="text-[10px] font-bold">Recycle</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-icon">analytics</span>
+<span class="text-[10px] font-bold">Impact</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</nav>
+</div>
+</body></html>

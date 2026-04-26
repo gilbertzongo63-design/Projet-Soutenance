@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gestion de la Communauté - RecycleAdmin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary-container": "#1e5631",
+                        "outline": "#717970",
+                        "on-surface": "#191c1b",
+                        "surface-tint": "#326942",
+                        "on-primary-fixed": "#00210c",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "surface-container": "#eceeec",
+                        "on-secondary": "#ffffff",
+                        "background": "#f8faf8",
+                        "on-primary-fixed-variant": "#18512c",
+                        "on-secondary-container": "#217128",
+                        "outline-variant": "#c0c9be",
+                        "inverse-primary": "#99d4a4",
+                        "tertiary-container": "#773844",
+                        "surface-container-highest": "#e1e3e1",
+                        "surface-variant": "#e1e3e1",
+                        "primary-fixed-dim": "#99d4a4",
+                        "secondary": "#1b6d24",
+                        "surface-container-high": "#e6e9e7",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#002204",
+                        "on-primary-container": "#8fca9b",
+                        "on-tertiary-fixed-variant": "#71333f",
+                        "tertiary-fixed": "#ffd9dd",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#88d982",
+                        "surface-container-low": "#f2f4f2",
+                        "inverse-on-surface": "#eff1ef",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#f8faf8",
+                        "on-background": "#191c1b",
+                        "surface-dim": "#d8dad9",
+                        "tertiary": "#5b222e",
+                        "primary-fixed": "#b5f1bf",
+                        "surface": "#f8faf8",
+                        "inverse-surface": "#2e3130",
+                        "on-tertiary-fixed": "#3a0815",
+                        "on-surface-variant": "#414941",
+                        "secondary-container": "#a0f399",
+                        "on-tertiary-container": "#faa5b2",
+                        "primary": "#003e1c",
+                        "tertiary-fixed-dim": "#ffb2bd",
+                        "secondary-fixed": "#a3f69c",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#005312",
+                        "on-primary": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .glass-header {
+            background: rgba(248, 250, 248, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen">
+<!-- SideNavBar -->
+<aside class="h-screen w-64 fixed left-0 top-0 border-r border-zinc-200/50 dark:border-zinc-800/50 bg-zinc-50 dark:bg-zinc-950 flex flex-col p-4 gap-2 z-50">
+<div class="mb-8 px-4 py-2">
+<h1 class="text-lg font-black text-emerald-900 dark:text-emerald-100 uppercase tracking-tighter">GreenSmart</h1>
+<p class="text-[10px] font-bold text-emerald-700 tracking-[0.2em] opacity-70">COMMUNITY ADMIN</p>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 hover:translate-x-1 transition-transform hover:text-emerald-700 font-manrope text-sm font-semibold tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                Overview
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 hover:translate-x-1 transition-transform hover:text-emerald-700 font-manrope text-sm font-semibold tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+                Users
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 hover:translate-x-1 transition-transform hover:text-emerald-700 font-manrope text-sm font-semibold tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="insights">insights</span>
+                AI Stats
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 hover:translate-x-1 transition-transform hover:text-emerald-700 font-manrope text-sm font-semibold tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="delete_sweep">delete_sweep</span>
+                Waste Management
+            </a>
+<!-- Active Tab: Community -->
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-900 bg-emerald-50 rounded-lg font-manrope text-sm font-semibold tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+                Community
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-zinc-600 hover:translate-x-1 transition-transform hover:text-emerald-700 font-manrope text-sm font-semibold tracking-wide" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Settings
+            </a>
+</nav>
+<div class="mt-auto p-4 bg-primary-container rounded-xl text-on-primary-container">
+<p class="text-xs font-medium opacity-80 mb-2">Rapports mensuels</p>
+<button class="w-full py-2 bg-primary-fixed-dim text-on-primary-fixed-variant rounded-lg text-xs font-bold hover:opacity-90 transition-opacity">
+                Generate Report
+            </button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen">
+<!-- TopAppBar -->
+<header class="w-full sticky top-0 z-40 glass-header flex items-center justify-between px-8 py-4">
+<div class="flex items-center gap-4">
+<h2 class="text-xl font-bold tracking-tight text-emerald-900">Gestion de la Communauté</h2>
+</div>
+<div class="flex items-center gap-6">
+<div class="relative hidden lg:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-sm" data-icon="search">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full text-sm focus:ring-2 focus:ring-primary/20 w-64" placeholder="Rechercher un membre..." type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 hover:bg-zinc-50 rounded-full transition-colors text-zinc-500">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-emerald-100 flex items-center justify-center overflow-hidden border border-emerald-200">
+<img alt="Admin Profile" class="w-full h-full object-cover" data-alt="Admin user profile headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd1631em59qJ9fCoOmDN2fG7QCMKuj9MAG0iwI1oLYJmtKxLxzGyjl8sNaQFinOYY64tiI9gjFezssORpiFYYBBVAtk65lfyzCuGTPp5tnt-ewmo4jdyCNKPUoOKHtqndnmItgYXLEnM_DTRU7mPGcYs8xZrAwja6UD4Xk31PHCKps9THHvydVNbgK2ZCtXqN_gFnjvuZ5VHSORi5N4MkbyGlYIpsSKNxuOd5xSwIwOE5Z2LHXe0Lh4QuCqUUPETkE962dUmr_wxQ"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Content Canvas -->
+<div class="p-8 max-w-7xl mx-auto space-y-10">
+<!-- Community Health Summary (Editorial Asymmetry) -->
+<section class="grid grid-cols-12 gap-6">
+<div class="col-span-12 lg:col-span-4 bg-surface-container-low p-8 rounded-2xl flex flex-col justify-between">
+<div>
+<p class="text-sm font-semibold text-on-surface-variant mb-1">Membres Actifs</p>
+<h3 class="text-5xl font-extrabold text-primary tracking-tighter">12,842</h3>
+</div>
+<div class="mt-8 flex items-center gap-2 text-emerald-700 font-medium">
+<span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+<span class="text-sm">+14% ce mois</span>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 bg-primary p-8 rounded-2xl text-on-primary relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-sm font-medium opacity-80 mb-1">Taux de Participation</p>
+<h3 class="text-5xl font-extrabold tracking-tighter text-white">68.4%</h3>
+<p class="mt-4 text-sm opacity-70 max-w-xs">Engagement record sur les défis DIY de la semaine dernière.</p>
+</div>
+<div class="absolute -right-10 -bottom-10 opacity-10">
+<span class="material-symbols-outlined text-[160px]" data-icon="eco">eco</span>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-3 bg-surface-container-highest p-8 rounded-2xl flex flex-col justify-center border-l-4 border-secondary">
+<p class="text-sm font-semibold text-on-surface-variant mb-1">Modérations en attente</p>
+<h3 class="text-4xl font-bold text-on-surface tracking-tight">24</h3>
+<button class="mt-4 text-secondary font-bold text-sm flex items-center gap-2 hover:gap-3 transition-all">
+                        Traiter maintenant <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Engagement Analytics (Eco-Graph) -->
+<section class="bg-surface-container-low p-8 rounded-3xl">
+<div class="flex justify-between items-end mb-10">
+<div>
+<h4 class="text-2xl font-bold text-primary mb-2">Activité de la Communauté</h4>
+<p class="text-on-surface-variant text-sm">Évolution des interactions sociales sur les 30 derniers jours</p>
+</div>
+<div class="flex gap-4">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="text-xs font-semibold text-on-surface-variant">Partages</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-secondary opacity-40"></span>
+<span class="text-xs font-semibold text-on-surface-variant">Interactions</span>
+</div>
+</div>
+</div>
+<div class="h-64 flex items-end justify-between gap-4 px-4">
+<!-- Simulated Eco-Graph bars -->
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-surface-variant rounded-t-lg relative h-40">
+<div class="absolute bottom-0 w-full bg-primary rounded-t-lg h-[65%]"></div>
+</div>
+<span class="text-[10px] font-bold text-outline uppercase">Sem 1</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-surface-variant rounded-t-lg relative h-40">
+<div class="absolute bottom-0 w-full bg-primary rounded-t-lg h-[45%]"></div>
+</div>
+<span class="text-[10px] font-bold text-outline uppercase">Sem 2</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-surface-variant rounded-t-lg relative h-40">
+<div class="absolute bottom-0 w-full bg-primary rounded-t-lg h-[85%]"></div>
+</div>
+<span class="text-[10px] font-bold text-outline uppercase">Sem 3</span>
+</div>
+<div class="w-full flex flex-col items-center gap-2">
+<div class="w-full bg-surface-variant rounded-t-lg relative h-40">
+<div class="absolute bottom-0 w-full bg-primary rounded-t-lg h-[70%]"></div>
+</div>
+<span class="text-[10px] font-bold text-outline uppercase">Sem 4</span>
+</div>
+</div>
+</section>
+<!-- Challenge Management & Badges (Asymmetrical Grid) -->
+<div class="grid grid-cols-12 gap-8">
+<!-- Challenge Management Section -->
+<div class="col-span-12 lg:col-span-8">
+<div class="flex justify-between items-center mb-6">
+<h4 class="text-2xl font-bold text-primary">Défis DIY Upcycling</h4>
+<button class="bg-primary text-white px-6 py-2.5 rounded-xl font-bold text-sm flex items-center gap-2 hover:shadow-lg transition-shadow">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                            Nouveau Défi
+                        </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Challenge Card 1 -->
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm border border-outline-variant/10 hover:border-outline-variant/30 transition-all group">
+<div class="aspect-video w-full rounded-xl overflow-hidden mb-4 relative">
+<img alt="Bouteille à Jardinière" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Recycled plastic bottle planter challenge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0JmpILdPfFXrde6BKgFU08tLpgx8TSRy9Bhg6BZuGvyN-G2xOce2QdpfXn6wxEPTRC4XhwE6il1CWZyg8TQ4mc4nglALrtMvkilFcwTHvvXlzJCW2rb5K1gHyfI7xVXjePxfWvoJtWGKsTqB1Xf4UjhbleWem_g19HDG1dUqBhEYOZNur72Mc7bUmFvSaHQZSwRWhvrTBFgEyyaerIxiBWJIzjsuiRY9xQCpYolg4j0GfeDq2MHMZRtJp0MYQxwVRCKGyQ9LszbY"/>
+<div class="absolute top-3 left-3 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-primary uppercase">Plastique</div>
+</div>
+<h5 class="font-bold text-lg mb-1">Bouteille à Jardinière</h5>
+<p class="text-on-surface-variant text-xs mb-4">Transformez vos bouteilles PET en pots suspendus design.</p>
+<div class="flex items-center justify-between border-t border-surface-container pt-4">
+<span class="text-[10px] font-bold text-outline uppercase">428 Participants</span>
+<div class="flex gap-2">
+<button class="p-2 text-primary hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="edit">edit</span>
+</button>
+<button class="p-2 text-error hover:bg-error-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Challenge Card 2 -->
+<div class="bg-surface-container-lowest p-5 rounded-2xl shadow-sm border border-outline-variant/10 hover:border-outline-variant/30 transition-all group">
+<div class="aspect-video w-full rounded-xl overflow-hidden mb-4 relative">
+<img alt="Canette déco" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Upcycled soda can desk organizer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKEww-po8xiEVoU3JMj9veo8YaUzK7R8KjZx2nLN_BGy13hx1bgIfC8JzVyHQPf15nNYuYfjtyz8i6bckuWVmC9FjfsXu9cZ4pJ44s20j4H46-PWaxiOHAIjpq_SYV7VkrjBNzsj01nJeflyT7eTKr6msnfxAs_CQypfuG5iHQJmiGffiKxZewaM2AF_jCsbctRR6Lw4ercHdks8bfDCMnxEcBnUSEgZ2Rrrzf0Trbug7x_bMLYDCpCUg_n0UNgD2qcjP33w9KURw"/>
+<div class="absolute top-3 left-3 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-primary uppercase">Métal</div>
+</div>
+<h5 class="font-bold text-lg mb-1">Canette déco</h5>
+<p class="text-on-surface-variant text-xs mb-4">Créez des organisateurs de bureau à partir de canettes de soda.</p>
+<div class="flex items-center justify-between border-t border-surface-container pt-4">
+<span class="text-[10px] font-bold text-outline uppercase">156 Participants</span>
+<div class="flex gap-2">
+<button class="p-2 text-primary hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="edit">edit</span>
+</button>
+<button class="p-2 text-error hover:bg-error-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Reward/Badge System Section -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-high p-8 rounded-3xl self-start">
+<h4 class="text-xl font-bold text-primary mb-6">Badges &amp; Récompenses</h4>
+<div class="space-y-4">
+<!-- Badge Item -->
+<div class="bg-surface-container-lowest p-4 rounded-2xl flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center text-primary border-2 border-primary/10">
+<span class="material-symbols-outlined" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<p class="text-sm font-bold">Expert du Plastique</p>
+<p class="text-[10px] text-on-surface-variant">10 scans de bouteilles plastique</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-outline cursor-pointer hover:text-primary" data-icon="more_vert">more_vert</span>
+</div>
+<!-- Badge Item -->
+<div class="bg-surface-container-lowest p-4 rounded-2xl flex items-center gap-4">
+<div class="w-12 h-12 bg-secondary-fixed rounded-full flex items-center justify-center text-secondary border-2 border-secondary/10">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div>
+<p class="text-sm font-bold">Guerrier du Verre</p>
+<p class="text-[10px] text-on-surface-variant">5 défis DIY Verre terminés</p>
+</div>
+<span class="material-symbols-outlined ml-auto text-outline cursor-pointer hover:text-primary" data-icon="more_vert">more_vert</span>
+</div>
+<!-- Add Badge -->
+<button class="w-full py-4 border-2 border-dashed border-outline-variant rounded-2xl text-on-surface-variant text-sm font-semibold hover:bg-white/50 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add_circle">add_circle</span>
+                            Ajouter un badge
+                        </button>
+</div>
+</div>
+</div>
+<!-- Moderation Queue (Table Design) -->
+<section class="bg-surface-container-low p-8 rounded-3xl overflow-hidden">
+<div class="flex justify-between items-center mb-8">
+<h4 class="text-2xl font-bold text-primary">File de Modération</h4>
+<div class="flex items-center gap-2 bg-surface-container p-1 rounded-lg">
+<button class="px-4 py-1.5 text-xs font-bold bg-white shadow-sm rounded-md text-primary">En attente (24)</button>
+<button class="px-4 py-1.5 text-xs font-bold text-on-surface-variant hover:text-primary transition-colors">Traités</button>
+</div>
+</div>
+<div class="w-full overflow-x-auto">
+<table class="w-full text-left border-separate border-spacing-y-3">
+<thead>
+<tr class="text-[10px] font-bold text-outline uppercase tracking-widest px-4">
+<th class="pb-2 px-4">Utilisateur</th>
+<th class="pb-2 px-4">Défi</th>
+<th class="pb-2 px-4">Photo</th>
+<th class="pb-2 px-4">Statut</th>
+<th class="pb-2 px-4 text-right">Actions</th>
+</tr>
+</thead>
+<tbody>
+<!-- Table Row 1 -->
+<tr class="bg-surface-container-lowest rounded-xl group transition-all hover:translate-x-1">
+<td class="py-4 px-4 rounded-l-xl">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-zinc-200 overflow-hidden">
+<img alt="User" class="w-full h-full object-cover" data-alt="User avatar thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwUfgGWUklOaeVLgcR8BXwHdDuo2ESHvmvsKNYmkQefOKaIPG3SeNxPeTguAjWffWtLJHbuvN3NSyEhrUz2ueozcw7cVVwMNjRtqztRSRV8eihx6U_Rdfe2NLsj46d-6uqFStlY1lRM6AS7_Q-u9BfPK8INhgcZhYzWjFceWY9mt4D5pHJEaVRqs9iTPj7mB7rScRHamQMbel242HFKEn1ekotHQZbpEvH34YWP7NQq4vT493gHaAhKyj5g88esGVIY1-ij_jLu70"/>
+</div>
+<span class="text-sm font-semibold">Léa Martin</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="text-sm text-on-surface-variant">Canette déco</span>
+</td>
+<td class="py-4 px-4">
+<div class="w-12 h-12 rounded-lg bg-zinc-100 overflow-hidden border border-outline-variant/20 cursor-zoom-in">
+<img alt="Submission" class="w-full h-full object-cover" data-alt="User submitted upcycling photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXc7L6s9kAf_ga61Q6wRssuMj7VTRl6hml_QLusqDL39NS2_Jzdra18-IG4XLYzB1O3gFNrVF_0AA2-E5NuJlmydxP6yBVtw4KAULu9Y5wwT6W8b15ViM1CR98SqY2-mDJ3Dc1Gzd5r_IRFMFTE_HAhdtI5brdkWFE-ypqn0kjpp0O6-y8cVGVK_y2AjoOt0FvvugkQQJ5TzbTAGYiWRPy9XSl5UTsvPklqOZ0WKPzcAkJY01wR-ZV8hMqgLqXYFhjvway06AXcVQ"/>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-on-surface-variant uppercase">En attente</span>
+</td>
+<td class="py-4 px-4 rounded-r-xl text-right">
+<div class="flex justify-end gap-2">
+<button class="bg-secondary/10 text-secondary hover:bg-secondary hover:text-white px-4 py-1.5 rounded-lg text-xs font-bold transition-all">Approuver</button>
+<button class="bg-error/10 text-error hover:bg-error hover:text-white px-4 py-1.5 rounded-lg text-xs font-bold transition-all">Refuser</button>
+</div>
+</td>
+</tr>
+<!-- Table Row 2 -->
+<tr class="bg-surface-container-lowest rounded-xl group transition-all hover:translate-x-1">
+<td class="py-4 px-4 rounded-l-xl">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-zinc-200 overflow-hidden">
+<img alt="User" class="w-full h-full object-cover" data-alt="User avatar thumbnail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9iWlQKTzlw81Px4fMyIHvmO6KMsazMyvRv1UTfY6CKAfVqWtptzo0SXOkgpYLaMwchKz1CndPrxNQqZFPOrr7LhH_hyUEzdxBleebIgigsroWlLHZo_eLtCyzAXFDWEfNWvgjW2EgENrvDEby4_tnjKNvKTeb0CkxGhnDbYFNy7L8ffDY3LOqt3iY6Xf4FSVISk4SIo0R_JbC6mBCmeJGoWhlePwngDfHTXebRuty0BGCvyd4yAG8IfDGVACABqySkifqXH4uIbs"/>
+</div>
+<span class="text-sm font-semibold">Thomas Dubois</span>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="text-sm text-on-surface-variant">Bouteille à Jardinière</span>
+</td>
+<td class="py-4 px-4">
+<div class="w-12 h-12 rounded-lg bg-zinc-100 overflow-hidden border border-outline-variant/20 cursor-zoom-in">
+<img alt="Submission" class="w-full h-full object-cover" data-alt="User submitted upcycling photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDskwES6_m5nCQXHJj_UsEDtoSqYMDZhSMqYHkInMHAIREyVhDwQODSdHUIZqLe9Meqyh3mLyBbtpAlKXoxqn5h3HVgcJs1lTlbU-9emWLG0ZdU3ldUEkrdMOuERIUwgWWTDURk5jxk0XJHGZSxoopbHcLptilZXS0nee-HuDbCxDOpz28lsP4TicPdp7Ms2nug1KyxK97TaBXvRrVqtL_E9Dq698Ixk7rohiE0EZvzcw_6xu84XY9xvgdiWT7SxjhnMGgTRG3q6vc"/>
+</div>
+</td>
+<td class="py-4 px-4">
+<span class="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold text-on-surface-variant uppercase">En attente</span>
+</td>
+<td class="py-4 px-4 rounded-r-xl text-right">
+<div class="flex justify-end gap-2">
+<button class="bg-secondary/10 text-secondary hover:bg-secondary hover:text-white px-4 py-1.5 rounded-lg text-xs font-bold transition-all">Approuver</button>
+<button class="bg-error/10 text-error hover:bg-error hover:text-white px-4 py-1.5 rounded-lg text-xs font-bold transition-all">Refuser</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoSort AI - Historique des Scans</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed": "#a3f69c",
+              "primary-fixed-dim": "#99d4a4",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed": "#00210c",
+              "on-secondary-container": "#217128",
+              "inverse-primary": "#99d4a4",
+              "surface": "#f8faf8",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "surface-container-low": "#f2f4f2",
+              "surface-container-highest": "#e1e3e1",
+              "error-container": "#ffdad6",
+              "tertiary-container": "#773844",
+              "tertiary-fixed": "#ffd9dd",
+              "background": "#f8faf8",
+              "inverse-on-surface": "#eff1ef",
+              "outline": "#717970",
+              "secondary": "#1b6d24",
+              "surface-tint": "#326942",
+              "primary-fixed": "#b5f1bf",
+              "on-background": "#191c1b",
+              "surface-container": "#eceeec",
+              "on-tertiary-container": "#faa5b2",
+              "on-surface": "#191c1b",
+              "surface-dim": "#d8dad9",
+              "on-primary-container": "#8fca9b",
+              "on-primary-fixed-variant": "#18512c",
+              "tertiary": "#5b222e",
+              "surface-variant": "#e1e3e1",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#2e3130",
+              "secondary-container": "#a0f399",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#002204",
+              "surface-container-high": "#e6e9e7",
+              "primary": "#003e1c",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#414941",
+              "on-error": "#ffffff",
+              "primary-container": "#1e5631",
+              "outline-variant": "#c0c9be",
+              "on-tertiary-fixed": "#3a0815",
+              "surface-bright": "#f8faf8",
+              "secondary-fixed-dim": "#88d982",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body { font-family: 'Inter', sans-serif; }
+      h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl border-none shadow-[0_12px_32px_rgba(25,28,27,0.04)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-400 text-2xl" data-icon="eco">eco</span>
+<h1 class="font-['Manrope'] font-extrabold text-lg tracking-tight text-emerald-900 dark:text-emerald-50">EcoSort AI</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Professional portrait of a smiling young man in a clean studio setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjmyUs7RFaLsxq1uRR2AWDYs4LjyOWz63eShuPjMcs9y_H7kVmeIwTAGq1xKE62DN5UeULZJzQDnxRV2mHvlQ1yaz3ue48fCK2wkcC1_BUvxBsr64RbC-cV56ZPSD1P5dhx-mbo-kmuqpTMfFhFVy7Q37UiRkn35WVuXRgtc7KbuuKHVfKmcazL98PcLlhphBipLrAWg_sYXdfyKVreKZodcPI-WbNqip481hBCUsUBurC0jofsd60qaXCm5TUUt3N9q0PDXOdY3w"/>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Editorial Header: Weekly Summary -->
+<section class="mb-10">
+<span class="text-on-surface-variant font-label text-xs uppercase tracking-widest mb-2 block">Performance Hebdomadaire</span>
+<div class="relative overflow-hidden bg-primary-container rounded-[2rem] p-8 text-white shadow-xl">
+<!-- Decorative element -->
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-white/10 rounded-full blur-3xl"></div>
+<div class="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="text-4xl font-extrabold font-headline leading-tight">12.4 kg <span class="text-primary-fixed-dim text-2xl font-semibold">Triés</span></h2>
+<p class="text-primary-fixed-dim/80 font-body text-sm mt-2 max-w-[200px]">Votre impact équivaut à sauver 3 arbres ce mois-ci.</p>
+</div>
+<div class="flex gap-4">
+<div class="flex flex-col items-center">
+<div class="w-1.5 h-16 bg-white/20 rounded-full relative overflow-hidden">
+<div class="absolute bottom-0 w-full h-[70%] bg-secondary-fixed rounded-full"></div>
+</div>
+<span class="text-[10px] mt-2 font-label opacity-60">LUN</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-1.5 h-16 bg-white/20 rounded-full relative overflow-hidden">
+<div class="absolute bottom-0 w-full h-[40%] bg-secondary-fixed rounded-full"></div>
+</div>
+<span class="text-[10px] mt-2 font-label opacity-60">MAR</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-1.5 h-16 bg-white/20 rounded-full relative overflow-hidden">
+<div class="absolute bottom-0 w-full h-[90%] bg-secondary-fixed rounded-full"></div>
+</div>
+<span class="text-[10px] mt-2 font-label opacity-60">MER</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-1.5 h-16 bg-white/20 rounded-full relative overflow-hidden">
+<div class="absolute bottom-0 w-full h-[60%] bg-white rounded-full"></div>
+</div>
+<span class="text-[10px] mt-2 font-label font-bold">JEU</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Material Filters (Chips) -->
+<section class="mb-8 overflow-x-auto pb-2">
+<div class="flex gap-3 whitespace-nowrap">
+<button class="bg-primary text-white px-5 py-2.5 rounded-full text-sm font-semibold shadow-md transition-transform active:scale-95">Tous</button>
+<div class="flex items-center bg-surface-container-low border-l-4 border-secondary px-5 py-2.5 rounded-xl transition-all hover:bg-surface-container-high cursor-pointer">
+<span class="text-sm font-semibold text-on-surface">Plastique</span>
+</div>
+<div class="flex items-center bg-surface-container-low border-l-4 border-tertiary px-5 py-2.5 rounded-xl transition-all hover:bg-surface-container-high cursor-pointer">
+<span class="text-sm font-semibold text-on-surface">Papier</span>
+</div>
+<div class="flex items-center bg-surface-container-low border-l-4 border-outline px-5 py-2.5 rounded-xl transition-all hover:bg-surface-container-high cursor-pointer">
+<span class="text-sm font-semibold text-on-surface">Verre</span>
+</div>
+</div>
+</section>
+<!-- Timeline / Scan History -->
+<section class="space-y-6">
+<h3 class="text-on-surface-variant font-label text-xs uppercase tracking-widest px-1">Historique Récent</h3>
+<!-- History Card 1 -->
+<div class="group relative flex items-center gap-5 p-4 bg-surface-container-lowest rounded-[1.5rem] transition-all duration-300 hover:shadow-[0_12px_32px_rgba(25,28,27,0.06)]">
+<div class="relative w-20 h-20 rounded-2xl overflow-hidden shadow-inner flex-shrink-0">
+<img alt="Bouteille plastique" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Close-up of a crushed clear plastic water bottle on a neutral grey background with soft shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI57WQxPwF_PCa8h4SSbZzZP5qKl2h0ym5x-_E7mquWMoELbCN-U-7ZW-MHyWOF8fnapU9rb_6Xv5EpFccNzgkyOl9eecn7CdwJDRL3cs3eSa9rCuHAeXCPrXcb1xiQJDgjdmmpkv-Pf6vknVsqyBOXx-Xfvj0a3mQ8CEfYRd-AjzHOwtVOKvkLeX3aPSr9bUonZINgEqG7Mqak_22G-I2WdErMNN-IYO0vWIFchHJpQM5aqURlhdithu59TAN9aQOMhZ1kI8DSiw"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline font-bold text-on-surface text-base">Bouteille PET</h4>
+<p class="text-on-surface-variant text-xs font-body mt-0.5">Aujourd'hui, 14:20</p>
+</div>
+<div class="bg-secondary-container/30 px-3 py-1 rounded-full flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-secondary-container" data-icon="delete">delete</span>
+<span class="text-[10px] font-bold text-on-secondary-container tracking-wider uppercase">Bac Jaune</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-xs font-medium text-on-surface-variant italic">Recyclable à 100%</span>
+</div>
+</div>
+</div>
+<!-- History Card 2 -->
+<div class="group relative flex items-center gap-5 p-4 bg-surface-container-lowest rounded-[1.5rem] transition-all duration-300 hover:shadow-[0_12px_32px_rgba(25,28,27,0.06)]">
+<div class="relative w-20 h-20 rounded-2xl overflow-hidden shadow-inner flex-shrink-0">
+<img alt="Pot de yaourt" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A small white plastic yogurt container on a clean white surface with bright top lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMQkWtx1rgbco7w1HG37meKHwzo7UGx0wHLTN8wCe3D7Bs9fpyXh_hoZX4EDZuEaniNRVSvLheefEb73xabqtrCRP2828MjyNtGe5Sogn_baSjjAHLuQisalduhlJu6Q3uDwFEMwLBEJ8uwTY5nqfBHyxMQkYP_boLvb0_XqK4r_dI8DIUaH49ayTbTvquP_-vfSvri6B-6xWNnUEyFz417OCiOsgQcNENTgFdYVY0c8KIDWc-72CKCwskxKMijvppDnFBF2fIb_w"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline font-bold text-on-surface text-base">Pot de yaourt</h4>
+<p class="text-on-surface-variant text-xs font-body mt-0.5">Hier, 09:15</p>
+</div>
+<div class="bg-surface-container-highest px-3 py-1 rounded-full flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface" data-icon="delete">delete</span>
+<span class="text-[10px] font-bold text-on-surface tracking-wider uppercase">Bac Noir</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="text-xs font-medium text-on-surface-variant italic">Vérifiez l'opercule</span>
+</div>
+</div>
+</div>
+<!-- History Card 3 -->
+<div class="group relative flex items-center gap-5 p-4 bg-surface-container-lowest rounded-[1.5rem] transition-all duration-300 hover:shadow-[0_12px_32px_rgba(25,28,27,0.06)]">
+<div class="relative w-20 h-20 rounded-2xl overflow-hidden shadow-inner flex-shrink-0">
+<img alt="Carton de livraison" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Cardboard delivery box with brown texture, side view on a wooden floor, natural daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSJ2GQXX3XL7qhtb0qJAta7RNpA7cIIRIQSmVtiHC1ufnnUQpNi-_XUCFXn5W5kq_aFwW43YDgg8QnLtv1v1Q6ofRUL9G8u9Y5uaT6F8N5LdpDcy3ztcSumfwrmGdb_BglMWYoh2jMI-NNpPXc2EHYJSKCh9vVoAqd-qEuBviAg07x-2fAKoF9Sz87GYpOLf73FRypEE76lqnuxRKuuAE8M3tL7JHz472_f4addJp7j5E0-UnXWknUPC3Mu8SR3hcrJ5vKEdQ8-w4"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<div>
+<h4 class="font-headline font-bold text-on-surface text-base">Carton Amazon</h4>
+<p class="text-on-surface-variant text-xs font-body mt-0.5">12 Octobre, 18:45</p>
+</div>
+<div class="bg-secondary-container/30 px-3 py-1 rounded-full flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-secondary-container" data-icon="delete">delete</span>
+<span class="text-[10px] font-bold text-on-secondary-container tracking-wider uppercase">Bac Jaune</span>
+</div>
+</div>
+<div class="mt-3 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="text-xs font-medium text-on-surface-variant italic">Pliez pour gagner de la place</span>
+</div>
+</div>
+</div>
+<!-- Empty space for layout balance -->
+<div class="h-4"></div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl border-none shadow-[0_-8px_32px_rgba(25,28,27,0.06)] rounded-t-[2rem] z-50">
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-emerald-700 dark:hover:text-emerald-300 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="home_max">home_max</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-emerald-700 dark:hover:text-emerald-300 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="center_focus_weak">center_focus_weak</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-900 dark:bg-emerald-800 text-white dark:text-emerald-50 rounded-2xl px-5 py-2 scale-110 shadow-lg active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Historique</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-emerald-700 dark:hover:text-emerald-300 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined" data-icon="person_2">person_2</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Profil</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecognize - Community &amp; Challenges</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#faa5b2",
+              "error": "#ba1a1a",
+              "surface-container-high": "#e6e9e7",
+              "on-surface": "#191c1b",
+              "primary-container": "#1e5631",
+              "on-primary-fixed": "#00210c",
+              "on-background": "#191c1b",
+              "surface": "#f8faf8",
+              "primary-fixed-dim": "#99d4a4",
+              "surface-container-highest": "#e1e3e1",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#3a0815",
+              "surface-dim": "#d8dad9",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error": "#ffffff",
+              "surface-bright": "#f8faf8",
+              "on-tertiary": "#ffffff",
+              "surface-container": "#eceeec",
+              "inverse-primary": "#99d4a4",
+              "inverse-surface": "#2e3130",
+              "inverse-on-surface": "#eff1ef",
+              "secondary": "#1b6d24",
+              "outline-variant": "#c0c9be",
+              "on-primary-container": "#8fca9b",
+              "primary-fixed": "#b5f1bf",
+              "primary": "#003e1c",
+              "outline": "#717970",
+              "secondary-fixed-dim": "#88d982",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "secondary-fixed": "#a3f69c",
+              "on-error-container": "#93000a",
+              "surface-variant": "#e1e3e1",
+              "surface-tint": "#326942",
+              "surface-container-low": "#f2f4f2",
+              "on-surface-variant": "#414941",
+              "on-primary-fixed-variant": "#18512c",
+              "background": "#f8faf8",
+              "secondary-container": "#a0f399",
+              "on-secondary-fixed": "#002204",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#5b222e",
+              "on-secondary-container": "#217128",
+              "on-secondary": "#ffffff",
+              "tertiary-container": "#773844",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#ffd9dd"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-secondary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f8faf8]/80 backdrop-blur-md flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#003e1c] cursor-pointer">menu_open</span>
+<h1 class="font-['Manrope'] font-extrabold text-xl tracking-tighter text-[#003e1c]">EcoRecognize</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-primary-fixed">
+<img class="w-full h-full object-cover" data-alt="User profile avatar close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCecRBHq-XKLVIA32-6e0faaAtQFeTH1IPkJ3vBW2DoZv6c-oiaHask3Z7SQjxxmsODaOYwW6yFOLuAnCixP0pnRCGVtskQCm7LB8TtA0hwST-7QyFg3xpr_C2HrRW1vAC9LI172Iooiwszx9mfgcYdvXMqgxxv58aRy1lh_6WB_yOM_MwTEv2kPlexxhRs63MKYjPAdDdV4d4dS53LZ0OMWnetkfPT57wO9rQ0u7wkGOSLj6vCpJeLf7OqsQzi8txT4aMFxakX0tI"/>
+</div>
+</header>
+<main class="pt-20 pb-32 px-6">
+<!-- Hero Section: Sensibilisation Strategy -->
+<section class="mb-10">
+<p class="font-label text-xs font-semibold uppercase tracking-widest text-secondary mb-2">Thesis Chapter 4: Sensibilisation</p>
+<h2 class="font-headline font-extrabold text-4xl text-primary leading-tight tracking-tight mb-4">Community Collective</h2>
+<div class="bg-surface-container-low rounded-3xl p-6 flex items-center justify-between shadow-sm">
+<div class="max-w-[65%]">
+<p class="text-on-surface-variant text-sm leading-relaxed">Your community has diverted <span class="text-primary font-bold">4.2 tons</span> of plastic this week.</p>
+</div>
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary-container flex items-center justify-center shadow-lg">
+<span class="material-symbols-outlined text-white">eco</span>
+</div>
+</div>
+</section>
+<!-- Top Eco-Warriors Leaderboard -->
+<section class="mb-12">
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-headline font-bold text-2xl text-primary">Eco-Warriors</h3>
+<div class="flex gap-2 bg-surface-container rounded-full p-1">
+<button class="bg-surface-container-lowest text-primary text-xs font-bold px-4 py-1.5 rounded-full shadow-sm">Local</button>
+<button class="text-on-surface-variant text-xs font-bold px-4 py-1.5 rounded-full">Global</button>
+</div>
+</div>
+<!-- Leaderboard Bento Grid -->
+<div class="grid grid-cols-12 gap-4">
+<!-- Rank 1 -->
+<div class="col-span-12 bg-gradient-to-br from-primary to-primary-container rounded-[2rem] p-6 text-white flex items-center justify-between relative overflow-hidden">
+<div class="flex items-center gap-4 z-10">
+<div class="relative">
+<img class="w-16 h-16 rounded-2xl object-cover ring-4 ring-primary-fixed-dim/30" data-alt="Portrait of top eco warrior female" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqnedO_7HZ0O9dAOSKbNcVfTjS8Vm_whGlorwkvNFcMROx0kQp6nkku8AVxYbOa3GWnhC0xkhVsNA7ZGsGmYQ5lPZe66We8lXQ8XBjB-JwhOnIZ8jlut_y7b8aG0bAtsXgwweq2Bf7t2aYHBPa33QIBGW1xukceA2DSOSbURe77zLD8zumZMvN-aO1OmF-zh2XNJ8NxdkPpDTrb8BhPDN-A5kAS1fQnZp0DBnzZP3Xtw-x35h0aV_EAaRlZAy7RsWKo1EnBjWXyoY"/>
+<span class="absolute -top-2 -right-2 bg-secondary-container text-on-secondary-container w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-bold">1st</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg leading-none">Elena Russo</h4>
+<p class="text-primary-fixed text-xs font-medium opacity-80 mt-1">12.4k Eco-Points</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-4xl opacity-20 transform -rotate-12" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<!-- Rank 2 & 3 -->
+<div class="col-span-6 bg-surface-container-low rounded-[1.5rem] p-5 flex flex-col items-center text-center">
+<div class="relative mb-3">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of male eco warrior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6ECs_RBmbeEWERB_6sZyfSXGcy0HYak3rk_z0YkjZQ22ValYAIAwuYvPVIyDMdAhdj-dQs-tYLlGETmEhnA7a4LB8D3EIuwgbFWb_KPq8yWVC1HR8kRk7s-JObG4RAB7IgHS_EsoC07ZzWDwnP1EA53rWxB4pxbfs963sgGnLV92fUaA6jU5HpdK80X79MkwyAT9YtlpqFH3NEear-RkruULvP2eE4c0p_XhLw83TiX4yNTJp2Ty9sD9ImdE6-LWpGUiUeT9zZhE"/>
+<span class="absolute -bottom-1 -right-1 bg-surface-container-highest w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold">2nd</span>
+</div>
+<h5 class="text-sm font-bold truncate w-full">Marcus Thorne</h5>
+<p class="text-[10px] text-on-surface-variant font-medium mt-1 uppercase tracking-tighter">9.8k Points</p>
+</div>
+<div class="col-span-6 bg-surface-container-low rounded-[1.5rem] p-5 flex flex-col items-center text-center">
+<div class="relative mb-3">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of female eco warrior professional" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE22YNARxejnli-TQcMlvcp--G8i1ox96wr-galwgzkagLLJZCwiQiGaFmRaDTCWmfRMF8md6UykMro7rxRJ0VpGew-dUSh-nX6LZIK53fLZFWOSy2RYTGtRzVzp4GCWRTcOiMXpEnkDWrKnTyXIT8kni-3Rwyuk_LgzfVbzHIKBxL3RH0iqV47r0mc2JxxAIYOFy6TxgprBZSgaF_DowRmwyobb4buUnWoX87UkVTQ9jcp1YKImwFYLQBtKVIQXJkHSyFFwIiIpE"/>
+<span class="absolute -bottom-1 -right-1 bg-surface-container-highest w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold">3rd</span>
+</div>
+<h5 class="text-sm font-bold truncate w-full">Sarah Jenkins</h5>
+<p class="text-[10px] text-on-surface-variant font-medium mt-1 uppercase tracking-tighter">8.2k Points</p>
+</div>
+</div>
+</section>
+<!-- Upcycling Challenges -->
+<section class="mb-12 overflow-hidden -mx-6 px-6">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline font-bold text-2xl text-primary">Upcycling Challenges</h3>
+<span class="text-secondary text-sm font-bold">View All</span>
+</div>
+<div class="flex gap-6 overflow-x-auto hide-scrollbar pb-4 snap-x snap-mandatory">
+<!-- Challenge Card 1 -->
+<div class="snap-start shrink-0 w-64 bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-[0px_12px_32px_rgba(25,28,27,0.06)] group">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Plastic bottle transformed into a plant pot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCroWUHJs-zywNKSARPXZfripRIpEuKVl_HtkKKk60sDUAtr9T3SIpT5ZKzB-thZ4Gxbs-7p4J4HM1vAJnitI36uaMcWETfd8NbMay6193525cctbyXpIBKgzIhO_stKx-XxM29V-Ezc0Jis4aWYW-8gP__HK_DReVU8xTPL1DCW5_3z1qUStUlx7-1eFStsWXLxai1U_XEojJ86YcJfu8NQexRkwrCLuLa-ZnEUYgFSj9Fbgz3Pe7phkswF5I3euCvLeOV29Dg5gQ"/>
+<div class="absolute top-4 left-4 bg-primary/90 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest backdrop-blur-sm">Intermediate</div>
+</div>
+<div class="p-6">
+<h4 class="font-headline font-bold text-lg mb-1">Bottle to Planter</h4>
+<p class="text-on-surface-variant text-xs mb-4">Transform PET bottles into hanging vertical gardens.</p>
+<div class="flex items-center justify-between">
+<span class="text-secondary font-bold text-xs">+450 Points</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Challenge Card 2 -->
+<div class="snap-start shrink-0 w-64 bg-surface-container-lowest rounded-[2rem] overflow-hidden shadow-[0px_12px_32px_rgba(25,28,27,0.06)] group">
+<div class="h-48 relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Glass jar used for decorative candle holder" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSeTbyc2N2q2uJl7lTvQ1e2e3lWB4A5a5uRhMOGRpWgOd2V-EePx35O6GmnxcNT2LLDecJbUkIZapQt6UgWr5a_-cSe6MxPhYBztItiCu4v5evRoovlWdq_9wcwx6YkQEZBT7J-IBqReTRZfqyMoIaZVLsL3GFLyCKGDn7WxXVrun2dFEB3cIJ4ASrkvyV_tmxsoPRwRREWHMOBY_ChGYSKE590S0RS4DCEwC1aG0wx5JtiXb_oS3_BuxJIFKNsTvridDVphiAT4A"/>
+<div class="absolute top-4 left-4 bg-secondary/90 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest backdrop-blur-sm">Beginner</div>
+</div>
+<div class="p-6">
+<h4 class="font-headline font-bold text-lg mb-1">Glass Jar lanterns</h4>
+<p class="text-on-surface-variant text-xs mb-4">Create ambient mood lighting with repurposed mason jars.</p>
+<div class="flex items-center justify-between">
+<span class="text-secondary font-bold text-xs">+200 Points</span>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Community Wins Social Feed -->
+<section class="mb-12">
+<h3 class="font-headline font-bold text-2xl text-primary mb-6">Community Wins</h3>
+<div class="space-y-8">
+<!-- Social Post 1 -->
+<div class="relative">
+<div class="flex gap-4 items-start mb-3">
+<img class="w-10 h-10 rounded-xl object-cover" data-alt="Social feed profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqGL8VvxS_pWYbtyMh_CLNkPRhtwvSdBzzQbNphORaS9IEUVaKXMsP23Dnc1LL4AAAyO-8_XMSWimlArqSUCJYy_qKdWJrDicFeA7lqM7ZCvSsjiIQhrM__btBRdLIKOrGXwbB52spv-sPLJ0zeyDcO2PX42IWM1TKcNI3HhMpvfeUofSugGCYckiQJbVHl9RJUzkESQ2kkKCDWCKOZMvFX0MyX2eiGuJZfAOA7LLqseXZQHFwfABkudQ-jSOLXfAP4Y9-kH1g9bY"/>
+<div>
+<h5 class="text-sm font-bold">Claire Fontaine <span class="text-on-surface-variant font-normal text-xs ml-2">• 2h ago</span></h5>
+<p class="text-sm mt-1 leading-relaxed">Just completed the 'Textile Totes' challenge! No more plastic bags at the market for me. 🌿</p>
+</div>
+</div>
+<div class="bg-surface-container rounded-[2rem] p-2 ml-14">
+<img class="w-full h-48 rounded-[1.5rem] object-cover" data-alt="Person holding handmade recycled cloth bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxku0aiuXdFF9y0EPIgKFyG31jLd7nT4GQvKiamu1L_Ao__fTZ8izj-BHqU8MCgCi2Mn4hJAFt6SICfSl2zGaveGOKYdsfxX4CNgu7KYUtvD0u_SkT756mvfLQSsc8E-Poy7N7lPC9GTqnaN635MHr99lHST3XcaRNHiLZf7dMAL-4Zw1D6-iSkWkR5GG1ucL5w5kHNQtelBSqfqaUJsxxcekyoiQIO6T-uVirBr859IJ57L5QU-YNMzoPJQzGjrA6azxMlevik0o"/>
+<div class="flex items-center gap-6 px-4 py-3">
+<button class="flex items-center gap-1.5 group">
+<span class="material-symbols-outlined text-lg group-hover:text-error transition-colors" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="text-xs font-bold">2.4k</span>
+</button>
+<button class="flex items-center gap-1.5 group">
+<span class="material-symbols-outlined text-lg group-hover:text-primary transition-colors">mode_comment</span>
+<span class="text-xs font-bold">84</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Social Post 2 (No image, text focused) -->
+<div class="bg-surface-container-low rounded-[2rem] p-6 ml-4 border-l-4 border-secondary">
+<div class="flex gap-3 items-center mb-3">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="Social feed male avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb3YVkxOzdJnU7wKnHZwyAGrs0mZv_gRB7ymLISHehfb0-KHlNiehza7_V3OhALN60zeI7_Joe6nDwIBx9eUkEI0w9IMVejJZRwWmeaDodF2JqX8HK53R1BSaoBkyiXlUwqro8n1LAzaHaYs6X_j-XrO0EyaoUrxfWJP4NiR37j2v_SNekOYp_7Gax42rdzlFX88qv8HssFwpMs8QdHeLtMOYt0zA-RH1TUb9fLJ4iMMtnYpixinuAdCVxRv0Y0mPg_JVpSa60eDw"/>
+<h5 class="text-sm font-bold">Daniel Kim</h5>
+</div>
+<p class="text-sm leading-relaxed italic">"Started a composting initiative in my apartment complex today. Small steps lead to giant leaps for our local ecosystem."</p>
+<div class="mt-4 flex gap-2">
+<span class="bg-surface-container-highest px-3 py-1 rounded-full text-[10px] font-bold text-on-surface-variant">#Sensibilisation</span>
+<span class="bg-surface-container-highest px-3 py-1 rounded-full text-[10px] font-bold text-on-surface-variant">#ZeroWaste</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end pb-6 pt-3 px-4 bg-[#f8faf8]/80 backdrop-blur-md z-50 rounded-t-[2rem] shadow-[0px_-12px_32px_rgba(25,28,27,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">home_max</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">center_focus_strong</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-5 py-2.5 mb-1 scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Community</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">person_pin</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+<!-- Floating Action Button - Supressed as per shell mandate for Details/Settings/Focused journeys, but available for Create Post if desired. Keeping minimal as per "Modern Conservator" North Star -->
+</body></html>

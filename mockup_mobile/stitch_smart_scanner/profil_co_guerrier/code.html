@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed": "#a3f69c",
+              "primary-fixed-dim": "#99d4a4",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed": "#00210c",
+              "on-secondary-container": "#217128",
+              "inverse-primary": "#99d4a4",
+              "surface": "#f8faf8",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "surface-container-low": "#f2f4f2",
+              "surface-container-highest": "#e1e3e1",
+              "error-container": "#ffdad6",
+              "tertiary-container": "#773844",
+              "tertiary-fixed": "#ffd9dd",
+              "background": "#f8faf8",
+              "inverse-on-surface": "#eff1ef",
+              "outline": "#717970",
+              "secondary": "#1b6d24",
+              "surface-tint": "#326942",
+              "primary-fixed": "#b5f1bf",
+              "on-background": "#191c1b",
+              "surface-container": "#eceeec",
+              "on-tertiary-container": "#faa5b2",
+              "on-surface": "#191c1b",
+              "surface-dim": "#d8dad9",
+              "on-primary-container": "#8fca9b",
+              "on-primary-fixed-variant": "#18512c",
+              "tertiary": "#5b222e",
+              "surface-variant": "#e1e3e1",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#2e3130",
+              "secondary-container": "#a0f399",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#002204",
+              "surface-container-high": "#e6e9e7",
+              "primary": "#003e1c",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#414941",
+              "on-error": "#ffffff",
+              "primary-container": "#1e5631",
+              "outline-variant": "#c0c9be",
+              "on-tertiary-fixed": "#3a0815",
+              "surface-bright": "#f8faf8",
+              "secondary-fixed-dim": "#88d982",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body { font-family: 'Inter', sans-serif; }
+      h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl shadow-[0_12px_32px_rgba(25,28,27,0.04)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-400" data-icon="eco">eco</span>
+<span class="text-2xl font-extrabold text-emerald-900 dark:text-emerald-50 tracking-tight font-headline">EcoSort AI</span>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary-fixed shadow-sm">
+<img alt="Avatar" data-alt="Professional portrait of a young woman with a friendly smile, outdoor natural lighting with green foliage background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUdIK8q4ZXaYkDcxQRaJiDomloZYbOogKPNa5JSXukQTONfIdejI4-HuEYVBTE0egBwosQvp1eYr3f_z4aAX1nj54qZUFnRa0iXfnQtTOiiBbpu1MZxjR081e3Yl_oOExeVOLYkyF76KnU850u4lCkK5pCHh85viSbywEbVMGWnnh8mWqtGE6f8jdLpKcalw1Hre21VP3vY_-070RsWS0dQ6QMSpBUPKKPbRbT9Ey483vnqHEtE4MfgA-i8i56X9FodVhRPEtbNzQ"/>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto space-y-10">
+<!-- Profile Header Section -->
+<section class="relative">
+<div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+<div class="relative group">
+<div class="w-32 h-32 rounded-3xl overflow-hidden shadow-2xl rotate-3 group-hover:rotate-0 transition-transform duration-500">
+<img alt="User Profile" data-alt="Young professional woman smiling warmly, natural sunlight, depth of field with blurred park background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4jTwmmEv7kuraOcqILUoxVBoZwsaIWpMsPQc6qSTrCUEdFdJKTvh8vaklY9JeCZcckOhyAwNhX3s_QK5XWolsqSSDpg5ngFpCycA-c_jMTjsf5-hxrv2j7YKf5k7_tvZk_EVgOdkpywlnAR2f0n_vT7aZ5mSNW-dqiXWNrxUHU743FajnSiZnDRoEVIqer3INj5wdXjSM6kxaELiBzx_rwMj0D2qhrNo0zLK83y2lhkICXuoFqTobusqt5Vilq1mgtw81F0RWsv0"/>
+</div>
+<div class="absolute -bottom-2 -right-2 bg-primary p-2 rounded-xl text-white shadow-lg">
+<span class="material-symbols-outlined text-sm" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="text-center md:text-left space-y-2">
+<h1 class="text-4xl font-extrabold tracking-tight text-primary">Léa Dubois</h1>
+<p class="text-on-surface-variant font-medium">Membre depuis Janvier 2024</p>
+<div class="flex flex-wrap justify-center md:justify-start gap-3 mt-4">
+<span class="px-4 py-1.5 bg-surface-container-low border-l-4 border-secondary text-secondary text-xs font-bold rounded-r-lg">Niveau 24</span>
+<span class="px-4 py-1.5 bg-surface-container-low border-l-4 border-primary text-primary text-xs font-bold rounded-r-lg">Ambassadrice</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Bento Grid -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="col-span-2 bg-primary-container text-white p-6 rounded-[2rem] shadow-sm flex flex-col justify-between aspect-square md:aspect-auto">
+<span class="material-symbols-outlined text-3xl opacity-80" data-icon="auto_awesome">auto_awesome</span>
+<div>
+<p class="text-5xl font-extrabold mb-1 font-headline">1,240</p>
+<p class="text-sm font-semibold opacity-90 uppercase tracking-widest">kg de CO2 évités</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-[2rem] flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="recycling">recycling</span>
+<div>
+<p class="text-2xl font-bold text-primary font-headline">452</p>
+<p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-wider">Scans</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-[2rem] flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="forest">forest</span>
+<div>
+<p class="text-2xl font-bold text-primary font-headline">12</p>
+<p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-wider">Arbres</p>
+</div>
+</div>
+</section>
+<!-- Badges Section -->
+<section class="space-y-6">
+<div class="flex justify-between items-end px-2">
+<h2 class="text-2xl font-extrabold text-primary tracking-tight">Badges de réussite</h2>
+<button class="text-primary text-sm font-bold hover:underline">Voir tout</button>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 scrollbar-hide">
+<!-- Expert du Verre Badge -->
+<div class="min-w-[160px] bg-white p-6 rounded-[2.5rem] shadow-[0_12px_32px_rgba(25,28,27,0.06)] flex flex-col items-center text-center gap-3 border border-outline-variant/10">
+<div class="w-16 h-16 rounded-full bg-emerald-50 flex items-center justify-center text-primary relative">
+<span class="material-symbols-outlined text-4xl" data-icon="glass_cup" style="font-variation-settings: 'FILL' 1;">glass_cup</span>
+</div>
+<div>
+<p class="font-bold text-sm text-on-surface leading-tight">Expert du Verre</p>
+<p class="text-[10px] text-on-surface-variant mt-1 font-medium">100 scans de verre</p>
+</div>
+</div>
+<!-- Protecteur de la Forêt Badge -->
+<div class="min-w-[160px] bg-white p-6 rounded-[2.5rem] shadow-[0_12px_32px_rgba(25,28,27,0.06)] flex flex-col items-center text-center gap-3 border border-outline-variant/10">
+<div class="w-16 h-16 rounded-full bg-emerald-50 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-4xl" data-icon="forest" style="font-variation-settings: 'FILL' 1;">forest</span>
+</div>
+<div>
+<p class="font-bold text-sm text-on-surface leading-tight">Protecteur de la Forêt</p>
+<p class="text-[10px] text-on-surface-variant mt-1 font-medium">Zéro déchet papier</p>
+</div>
+</div>
+<!-- New Challenge Placeholder -->
+<div class="min-w-[160px] bg-surface-container p-6 rounded-[2.5rem] flex flex-col items-center justify-center text-center gap-3 opacity-60">
+<span class="material-symbols-outlined text-3xl text-outline" data-icon="lock">lock</span>
+<p class="text-[10px] font-bold uppercase tracking-widest">Verrouillé</p>
+</div>
+</div>
+</section>
+<!-- Account Settings & Options -->
+<section class="space-y-4">
+<h2 class="text-2xl font-extrabold text-primary tracking-tight px-2">Paramètres du compte</h2>
+<div class="bg-surface-container-low rounded-[2rem] overflow-hidden">
+<button class="w-full flex items-center justify-between p-6 hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-2xl bg-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+</div>
+<span class="font-bold text-on-surface">Informations personnelles</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-6 hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-2xl bg-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="notifications">notifications</span>
+</div>
+<span class="font-bold text-on-surface">Notifications de tri</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-6 hover:bg-surface-container transition-colors group">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-2xl bg-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-primary" data-icon="shield">shield</span>
+</div>
+<span class="font-bold text-on-surface">Sécurité et Confidentialité</span>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Admin Mode & External Link -->
+<section class="bg-primary/5 p-8 rounded-[2.5rem] flex flex-col md:flex-row items-center justify-between gap-6 border border-primary/10">
+<div class="space-y-2 text-center md:text-left">
+<h3 class="text-xl font-bold text-primary">Tableau de bord Admin</h3>
+<p class="text-sm text-on-surface-variant">Gérez les données et les utilisateurs via notre plateforme web sécurisée.</p>
+</div>
+<a class="px-8 py-4 bg-primary text-white rounded-full font-bold text-sm flex items-center gap-3 active:scale-95 transition-transform shadow-lg shadow-primary/20" href="#">
+<span>Accéder au portail</span>
+<span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</a>
+</section>
+<!-- Danger Zone -->
+<button class="w-full py-4 text-error font-bold text-sm flex items-center justify-center gap-2 opacity-80 hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-sm" data-icon="logout">logout</span>
+<span>Déconnexion</span>
+</button>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl rounded-t-[2rem] z-50 shadow-[0_-8px_32px_rgba(25,28,27,0.06)]">
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-emerald-700 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home_max">home_max</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest">Accueil</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-emerald-700 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="center_focus_weak">center_focus_weak</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-4 py-2 hover:text-emerald-700 active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest">Historique</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-900 dark:bg-emerald-800 text-white dark:text-emerald-50 rounded-2xl px-5 py-2 scale-110 shadow-lg active:scale-90 transition-all duration-300 ease-out" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person_2" style="font-variation-settings: 'FILL' 1;">person_2</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest">Profil</span>
+</a>
+</nav>
+</body></html>

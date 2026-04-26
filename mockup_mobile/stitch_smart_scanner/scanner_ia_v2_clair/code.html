@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#88d982",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb2bd",
+                    "tertiary-fixed": "#ffd9dd",
+                    "on-tertiary-fixed-variant": "#71333f",
+                    "surface-variant": "#e1e3e1",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#99d4a4",
+                    "on-error": "#ffffff",
+                    "on-primary-container": "#8fca9b",
+                    "tertiary-container": "#773844",
+                    "inverse-surface": "#2e3130",
+                    "on-primary-fixed": "#00210c",
+                    "surface-tint": "#326942",
+                    "secondary-fixed": "#a3f69c",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f2f4f2",
+                    "surface-bright": "#f8faf8",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#1b6d24",
+                    "inverse-on-surface": "#eff1ef",
+                    "surface-dim": "#d8dad9",
+                    "on-secondary-fixed": "#002204",
+                    "secondary-container": "#a0f399",
+                    "on-surface": "#191c1b",
+                    "tertiary": "#5b222e",
+                    "on-surface-variant": "#414941",
+                    "surface-container-high": "#e6e9e7",
+                    "background": "#f8faf8",
+                    "outline": "#717970",
+                    "primary-container": "#1e5631",
+                    "surface-container": "#eceeec",
+                    "surface": "#f8faf8",
+                    "on-error-container": "#93000a",
+                    "on-background": "#191c1b",
+                    "surface-container-highest": "#e1e3e1",
+                    "on-secondary-container": "#217128",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#005312",
+                    "on-secondary": "#ffffff",
+                    "primary": "#003e1c",
+                    "on-tertiary-fixed": "#3a0815",
+                    "primary-fixed": "#b5f1bf",
+                    "on-tertiary-container": "#faa5b2",
+                    "inverse-primary": "#99d4a4",
+                    "on-primary-fixed-variant": "#18512c",
+                    "outline-variant": "#c0c9be"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .camera-viewport {
+            mask-image: radial-gradient(circle, transparent 60%, black 100%);
+        }
+        .scanner-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #99d4a4, transparent);
+            box-shadow: 0 0 15px #99d4a4;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body text-on-background antialiased selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-[#f8faf8]/80 dark:bg-zinc-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#003e1c] dark:text-[#99d4a4] text-xl" data-icon="eco">eco</span>
+<span class="font-manrope font-extrabold text-lg tracking-tight text-[#003e1c] dark:text-[#99d4a4]">EcoSort AI</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#414941] dark:text-zinc-400 hover:opacity-80 transition-opacity" data-icon="help_outline">help_outline</button>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="User" data-alt="Close-up professional portrait of a person with friendly expression in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU1zp6nJUN4suesiBFtd_On-2zVgOknTBvIanU6PpoD1IZf0vMvk8nMvDGE5WNSBZT98QZ0qOmq_iSmhoNwDGtl1sNBRB0fTLOctjmztf85Yd8N9F7trVxN-Fr1uNiKRwMCCXGZiQRZTcVkB5ZMefIQwIK6rB6YNf_19inBK6a35ywnFTtKn0T5OQfLMLfAwEXove6804V-F5Pcx3uyq84LjfiA-Ud3zpH_g6QYGS9UU0BBao4StIjkqC1Bk3a5Dm6mjetD1Fsj4U"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="min-h-screen pt-20 pb-28 relative overflow-hidden flex flex-col items-center">
+<!-- Live Camera Feed Simulation -->
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Close up of a clear PET plastic water bottle sitting on a clean light gray surface with soft environmental lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJg2JxKqQBShXbvUpNxBgbmdCjEcsPvPWtklpKdZuFtqYsDTiSOSKDstBNJA6mMY0y_pQzz8YLtGfIa4AOsnYsEnuAxNR93kTtLcLnE21KFNFaKMBBGfDvCqW-e2o3GyB9J-KlSfyumYjluGpVm2f4g7GgwNPRi0vsoZU16lArhaU83V0zAZ4odrHVssKlN1Uv9GDj-nUUI3oZgZHc0WP1fHjqz_BMg0vpnzH-bFc_V-1rwesbJO_7yMRivZVdkGKuooNv1zf62S0"/>
+<div class="absolute inset-0 bg-black/10"></div>
+</div>
+<!-- Camera Viewfinder Overlay -->
+<div class="relative z-10 w-full max-w-md px-6 flex-grow flex flex-col items-center justify-center">
+<!-- Scanning Frame -->
+<div class="relative w-full aspect-square max-w-[320px]">
+<!-- Corner Indicators -->
+<div class="absolute top-0 left-0 w-12 h-12 border-t-4 border-l-4 border-primary-fixed-dim rounded-tl-3xl shadow-[0_0_15px_rgba(153,212,164,0.5)]"></div>
+<div class="absolute top-0 right-0 w-12 h-12 border-t-4 border-r-4 border-primary-fixed-dim rounded-tr-3xl shadow-[0_0_15px_rgba(153,212,164,0.5)]"></div>
+<div class="absolute bottom-0 left-0 w-12 h-12 border-b-4 border-l-4 border-primary-fixed-dim rounded-bl-3xl shadow-[0_0_15px_rgba(153,212,164,0.5)]"></div>
+<div class="absolute bottom-0 right-0 w-12 h-12 border-b-4 border-r-4 border-primary-fixed-dim rounded-br-3xl shadow-[0_0_15px_rgba(153,212,164,0.5)]"></div>
+<!-- Bounding Box for Detected Object -->
+<div class="absolute top-1/4 left-1/4 right-1/4 bottom-1/4 border-2 border-secondary-fixed-dim border-dashed rounded-xl flex items-center justify-center">
+<div class="bg-primary/80 backdrop-blur-sm px-3 py-1 rounded-full flex items-center gap-2">
+<span class="text-white font-bold text-xs tracking-wider">98% PET</span>
+</div>
+</div>
+</div>
+<!-- Analysis Message -->
+<div class="mt-8 flex flex-col items-center gap-3">
+<div class="flex items-center gap-3 bg-surface-container-lowest/90 backdrop-blur-md px-6 py-3 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-primary" data-icon="sync">sync</span>
+<span class="font-headline font-bold text-primary tracking-tight">Analyse en cours...</span>
+</div>
+<p class="text-white text-sm font-medium drop-shadow-md">Maintenez l'objet au centre du cadre</p>
+</div>
+</div>
+<!-- Detection Card (Success Feedback) -->
+<div class="relative z-20 w-full max-w-md px-6 mt-4">
+<div class="bg-surface-container-lowest/95 backdrop-blur-xl p-5 rounded-[2rem] shadow-xl flex items-center gap-4 border-l-4 border-secondary">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/30 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl" data-icon="check_circle">check_circle</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline font-extrabold text-primary leading-tight">Bouteille PET Détectée</h3>
+<p class="text-on-surface-variant text-xs font-medium">Recyclable • Bac Jaune</p>
+</div>
+<button class="bg-primary hover:bg-primary-container text-white px-5 py-2.5 rounded-full font-headline font-bold text-sm transition-all active:scale-95">
+                    Recycler
+                </button>
+</div>
+</div>
+<!-- Quick Actions Floating Above Nav -->
+<div class="fixed bottom-28 right-6 z-20 flex flex-col gap-3">
+<button class="w-14 h-14 bg-surface-container-lowest/90 backdrop-blur-md rounded-full shadow-lg flex items-center justify-center text-on-surface active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="flashlight_on">flashlight_on</span>
+</button>
+<button class="w-14 h-14 bg-surface-container-lowest/90 backdrop-blur-md rounded-full shadow-lg flex items-center justify-center text-on-surface active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 bg-[#f8faf8]/80 dark:bg-zinc-900/80 backdrop-blur-md rounded-t-[2rem] shadow-[0px_-4px_20px_rgba(25,28,27,0.04)]">
+<div class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Accueil</span>
+</a>
+<!-- Scanner (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-4 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="document_scanner">document_scanner</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Scanner</span>
+</a>
+<!-- History -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history">history</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Historique</span>
+</a>
+<!-- Community -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-zinc-400 p-2 hover:bg-[#eceeec] dark:hover:bg-zinc-800 rounded-xl transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="group">group</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Communauté</span>
+</a>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-high": "#e6e9e7",
+              "surface": "#f8faf8",
+              "secondary-fixed": "#a3f69c",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#f2f4f2",
+              "on-primary-fixed": "#00210c",
+              "on-primary-fixed-variant": "#18512c",
+              "inverse-primary": "#99d4a4",
+              "surface-container-highest": "#e1e3e1",
+              "tertiary-fixed": "#ffd9dd",
+              "primary-fixed-dim": "#99d4a4",
+              "surface-tint": "#326942",
+              "inverse-on-surface": "#eff1ef",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "outline": "#717970",
+              "on-primary-container": "#8fca9b",
+              "primary": "#003e1c",
+              "surface-bright": "#f8faf8",
+              "tertiary": "#5b222e",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed": "#3a0815",
+              "surface-container": "#eceeec",
+              "inverse-surface": "#2e3130",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-secondary": "#ffffff",
+              "on-secondary-fixed-variant": "#005312",
+              "on-surface-variant": "#414941",
+              "outline-variant": "#c0c9be",
+              "on-background": "#191c1b",
+              "secondary-fixed-dim": "#88d982",
+              "primary-container": "#1e5631",
+              "on-surface": "#191c1b",
+              "on-secondary-fixed": "#002204",
+              "background": "#f8faf8",
+              "secondary": "#1b6d24",
+              "surface-variant": "#e1e3e1",
+              "on-error": "#ffffff",
+              "primary-fixed": "#b5f1bf",
+              "secondary-container": "#a0f399",
+              "error-container": "#ffdad6",
+              "error": "#ba1a1a",
+              "on-tertiary-container": "#faa5b2",
+              "on-secondary-container": "#217128",
+              "tertiary-container": "#773844",
+              "on-primary": "#ffffff",
+              "surface-dim": "#d8dad9",
+              "on-error-container": "#93000a"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift { transition: background-color 0.3s ease; }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-background min-h-screen">
+<!-- SideNavBar (Authority: JSON) -->
+<aside class="fixed left-0 top-0 h-screen w-64 border-r-0 bg-stone-100 dark:bg-stone-950 flex flex-col py-8 px-4 gap-2 z-50">
+<div class="mb-10 px-4">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-10 h-10 bg-primary-container rounded-xl flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div>
+<h1 class="text-lg font-extrabold text-emerald-900 dark:text-emerald-100 leading-tight">EcoSort AI</h1>
+<p class="text-xs text-stone-500 font-medium uppercase tracking-widest">Admin Terminal</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-stone-600 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 hover:translate-x-1 duration-300 transition-all ease-in-out" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-manrope text-sm">Overview</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-stone-600 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 hover:translate-x-1 duration-300 transition-all ease-in-out" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-manrope text-sm">Users</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-stone-600 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 hover:translate-x-1 duration-300 transition-all ease-in-out" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-manrope text-sm">AI Statistics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-stone-600 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 hover:translate-x-1 duration-300 transition-all ease-in-out" href="#">
+<span class="material-symbols-outlined">delete_sweep</span>
+<span class="font-manrope text-sm">Waste Management</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-emerald-900 dark:text-emerald-400 font-bold bg-stone-200 dark:bg-stone-900 rounded-lg hover:translate-x-1 duration-300 transition-all ease-in-out" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="font-manrope text-sm">Community</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-stone-600 dark:text-stone-400 hover:text-emerald-700 dark:hover:text-emerald-300 hover:translate-x-1 duration-300 transition-all ease-in-out" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-manrope text-sm">Settings</span>
+</a>
+</nav>
+<div class="mt-auto px-2">
+<button class="w-full py-3 bg-primary-container text-white rounded-xl font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-sm">download</span>
+<span class="text-sm">Download Report</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen">
+<!-- TopAppBar (Authority: JSON) -->
+<header class="fixed top-0 right-0 w-[calc(100%-16rem)] z-40 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-md shadow-sm flex justify-between items-center h-16 px-6">
+<div class="flex items-center flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-stone-400 text-sm">search</span>
+<input class="w-full bg-stone-100 border-none rounded-full py-2 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Rechercher un membre ou un défi..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-stone-600 hover:bg-stone-100 rounded-full transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-stone-600 hover:bg-stone-100 rounded-full transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-emerald-100 overflow-hidden ml-2">
+<img alt="Admin Profile Avatar" class="w-full h-full object-cover" data-alt="professional portrait of an administrative manager in a bright modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6CNWz41EfFXLU8i_6nqoX2wAn-kmO8lVs1p5_zS9cULzNPucVHh23T1IYHDmYkt4uDOqbKvPxaGlKae8pedunz91W39d0sgVBJAmpbOhUsit2wTaojY2rSO-Vvb4kxI2fuczxJ3Knn6uH24yylG36T8v31GgrzDJmby8TcI-c5UPhS40M2AYButKUOQYe-T5FeVacKrH6KKw60cQhpWnMN5LDuxEWKDgWOqUwU-cVC3pjFbaVFbjwKWRcxAy6Nh3zsHjnUN4GFpc"/>
+</div>
+</div>
+</header>
+<div class="pt-24 pb-12 px-8 max-w-7xl mx-auto">
+<!-- Header Editorial Section -->
+<div class="mb-12">
+<h2 class="text-4xl font-extrabold text-primary mb-2">Gestion de la Communauté</h2>
+<p class="text-on-surface-variant max-w-2xl">Supervisez l'engagement, modérez les initiatives créatives et gérez les récompenses de vos Éco-Guerriers en temps réel.</p>
+</div>
+<!-- Dashboard Grid (Bento Style) -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Stat Cards -->
+<div class="col-span-12 md:col-span-4 bg-surface-container-low p-6 rounded-xl flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">military_tech</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-secondary mb-1">Défis Relevés</p>
+<h3 class="text-5xl font-extrabold text-primary">2,842</h3>
+</div>
+<div class="mt-4 flex items-center gap-2 text-emerald-700 text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+12% cette semaine</span>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 bg-surface-container-low p-6 rounded-xl flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl">person_add</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-secondary mb-1">Nouveaux Éco-Guerriers</p>
+<h3 class="text-5xl font-extrabold text-primary">156</h3>
+</div>
+<div class="mt-4 flex items-center gap-2 text-emerald-700 text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>+5% vs mois dernier</span>
+</div>
+</div>
+<div class="col-span-12 md:col-span-4 bg-surface-container p-6 rounded-xl border-l-4 border-secondary">
+<h4 class="text-lg font-bold text-primary mb-4">Critères des Badges</h4>
+<div class="space-y-3">
+<div class="flex items-center justify-between text-sm">
+<span class="text-on-surface-variant">Recycleur d'Élite</span>
+<span class="font-bold text-primary">50 tris valides</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<span class="text-on-surface-variant">Maître Upcycling</span>
+<span class="font-bold text-primary">5 défis approuvés</span>
+</div>
+<div class="flex items-center justify-between text-sm">
+<span class="text-on-surface-variant">Gardien Local</span>
+<span class="font-bold text-primary">10 signalements</span>
+</div>
+</div>
+</div>
+<!-- Upcycling Moderation Section -->
+<div class="col-span-12 lg:col-span-8 space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-2xl font-bold text-primary">Modération des Défis Upcycling</h3>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed px-3 py-1 rounded-full text-xs font-bold">14 EN ATTENTE</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Submission Card 1 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden group">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="creative upcycled plant pots made from colorful plastic laundry detergent bottles in a sunlit garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpF7OieneFf8Ry5frh5ezYRtW0RNBYkCpQRoCrVRgzyjqdbXaympMUh0QOTRMyVR5AOAHhX40EL_2VSeiVlJwjijSmuUnUqZk_4Srwg32bttrHX98s6hFDLiQEYXi3eGtaskdE8baZq_aV1JHP_HkMRHdxz6jVnCosWE-bICjlpADqCfrVGmLXk_KHHKOqjS37RWWvt9LLOEFtMF23xQICQmHGJC5XK6JJbjYMHT47UsdlBKwmel8JTpCvGliTp4Eto64ieIQGGzQ"/>
+<div class="absolute top-2 right-2 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-full">Il y a 2h</div>
+</div>
+<div class="p-4">
+<div class="flex items-center gap-2 mb-2">
+<img alt="User" class="w-6 h-6 rounded-full" data-alt="close up headshot of a smiling young adult with glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi7JxMG7Crctr-788tHY0HClIyepLXspIJJbffQAb2ftd8_VUeZNtKO0j0qmEnK93ebQ4cwmkaYppGenbWQLCeqEfBbRHR1LuHyQaWgxIrI63a_P1JfI9sjmIgNPkloctSasyJ2_Fzr-oUvyEZvrXFWBpQt09rWsq5n12ri9VdOqSvxqF1Uo8SssVbhJqK_a_QfJLTOlIJVm9zLFyYNc3ejqh668FQ6csOsYxEewZbwXsetaHmv_t_f9ktYiYPQ7xuFWuuV0GMr_8"/>
+<span class="text-xs font-bold text-on-surface">Marc L.</span>
+</div>
+<h5 class="font-bold text-primary text-sm mb-1">Jardinière en Bidon Lessive</h5>
+<p class="text-xs text-on-surface-variant line-clamp-2 mb-4">Transformation de 3 bidons de lessive en pots de fleurs suspendus pour balcon.</p>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary text-white py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1 hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-sm">check_circle</span> Valider
+                                    </button>
+<button class="px-3 bg-surface-container-highest text-error py-2 rounded-lg text-xs font-bold hover:bg-error-container transition-colors">
+<span class="material-symbols-outlined text-sm">block</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Submission Card 2 -->
+<div class="bg-surface-container-low rounded-xl overflow-hidden group">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="artistic desk lamp constructed from reclaimed copper pipes and old industrial glass parts on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX1DcVFZttGUD0KOoQAVo_yG5Q6UMIglJsT7zpbz6reLlhCdTHgIztOV0zjU-_6doSN4rrVrvGfn9A_ZGqSD34sgKHvXuZGDzf1M_z4FpB6GqCGsMILKUGyxd-rPE7hY_eZIJHN_RpamTsf6bVlGOhnZapkYjwrUPd_TRGWyetBiYCdrhFV6cp4O4ufQlWcQCSnePDaqTJ7zvr6juKlyCIWHE0kMgo-XKGxV8-5I7THcE-o1nKB3v_DDFYfu0CBBXNUQVpnKZeVtM"/>
+<div class="absolute top-2 right-2 bg-black/40 backdrop-blur-md text-white text-[10px] px-2 py-1 rounded-full">Il y a 5h</div>
+</div>
+<div class="p-4">
+<div class="flex items-center gap-2 mb-2">
+<img alt="User" class="w-6 h-6 rounded-full" data-alt="portrait of a woman with curly hair smiling outdoors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYpODeyJkIMffUUSg8f-GbwTpQ6f5dCvO-R0JDiwUzlezUAfqi7A2Zz3PBgDHueCT0Afvn-5V3QSkMutkBeWSsOFHw0KyQzp3Af23ASmMOK-D1EUGEhhIi6hELMvowTNX5Kotomm4v3Bz6VzsabmTFjbHGuGYjeMd2Z14bENcS1TRZstAx_5H_rcwWab4s1A1eYcuDaZBCdFDw9h4RIALG8ZHqf_yF_inZyog2j5yp3-H990IY1uKvUmbXdNoNtTyEXayNp2gUR7k"/>
+<span class="text-xs font-bold text-on-surface">Sarah K.</span>
+</div>
+<h5 class="font-bold text-primary text-sm mb-1">Lampe Industrielle Verre</h5>
+<p class="text-xs text-on-surface-variant line-clamp-2 mb-4">Ancienne bouteille de vin transformée en lampe de bureau avec socle en bois récupéré.</p>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary text-white py-2 rounded-lg text-xs font-bold flex items-center justify-center gap-1 hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-sm">check_circle</span> Valider
+                                    </button>
+<button class="px-3 bg-surface-container-highest text-error py-2 rounded-lg text-xs font-bold hover:bg-error-container transition-colors">
+<span class="material-symbols-outlined text-sm">block</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Feed / Badges -->
+<div class="col-span-12 lg:col-span-4 space-y-6">
+<!-- Badges Management -->
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-outline-variant/10">
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-bold text-primary">Badges Actifs</h3>
+<button class="text-primary hover:underline text-xs font-bold">Gérer</button>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+<div>
+<h6 class="text-sm font-bold text-on-surface">Pionnier Vert</h6>
+<p class="text-[10px] text-on-surface-variant">Membres inscrits les 30 premiers jours</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+<span class="material-symbols-outlined">compost</span>
+</div>
+<div>
+<h6 class="text-sm font-bold text-on-surface">Héros du Compost</h6>
+<p class="text-[10px] text-on-surface-variant">10kg de biodéchets collectés</p>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+<span class="material-symbols-outlined">volunteer_activism</span>
+</div>
+<div>
+<h6 class="text-sm font-bold text-on-surface">Âme de Mentor</h6>
+<p class="text-[10px] text-on-surface-variant">Aider 5 nouveaux utilisateurs</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Social Admin Feed -->
+<div class="bg-surface-container-low p-6 rounded-xl">
+<h3 class="text-xl font-bold text-primary mb-6">Feed Social Recent</h3>
+<div class="space-y-6 relative before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-outline-variant/30">
+<!-- Feed Item 1 -->
+<div class="relative pl-8">
+<div class="absolute left-0 top-1 w-[24px] h-[24px] bg-primary rounded-full border-4 border-surface-container-low z-10"></div>
+<p class="text-xs text-on-surface-variant mb-1"><span class="font-bold text-on-surface">Thomas D.</span> a partagé un succès</p>
+<p class="text-xs italic bg-surface-container-lowest p-2 rounded-lg text-on-surface-variant">"Fier d'avoir atteint mon objectif de zéro plastique cette semaine ! #EcoSort"</p>
+<span class="text-[10px] text-stone-400 mt-1 block">Il y a 12 min</span>
+</div>
+<!-- Feed Item 2 -->
+<div class="relative pl-8">
+<div class="absolute left-0 top-1 w-[24px] h-[24px] bg-secondary rounded-full border-4 border-surface-container-low z-10"></div>
+<p class="text-xs text-on-surface-variant mb-1"><span class="font-bold text-on-surface">Julie V.</span> a rejoint le groupe <span class="text-secondary font-medium">Lyon-Vert</span></p>
+<span class="text-[10px] text-stone-400 mt-1 block">Il y a 45 min</span>
+</div>
+<!-- Feed Item 3 -->
+<div class="relative pl-8">
+<div class="absolute left-0 top-1 w-[24px] h-[24px] bg-tertiary rounded-full border-4 border-surface-container-low z-10"></div>
+<p class="text-xs text-on-surface-variant mb-1"><span class="font-bold text-on-surface">Karim B.</span> a débloqué le badge <span class="font-bold text-on-surface">Pionnier Vert</span></p>
+<span class="text-[10px] text-stone-400 mt-1 block">Il y a 1h</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB Action Button (Suppressed per rules on admin dashboard but kept for essential global community action) -->
+<button class="fixed bottom-8 right-8 w-14 h-14 bg-gradient-to-br from-primary to-primary-container text-white rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50">
+<span class="material-symbols-outlined">add_comment</span>
+</button>
+</body></html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-fixed": "#a3f69c",
+              "primary-fixed-dim": "#99d4a4",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed": "#00210c",
+              "on-secondary-container": "#217128",
+              "inverse-primary": "#99d4a4",
+              "surface": "#f8faf8",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "surface-container-low": "#f2f4f2",
+              "surface-container-highest": "#e1e3e1",
+              "error-container": "#ffdad6",
+              "tertiary-container": "#773844",
+              "tertiary-fixed": "#ffd9dd",
+              "background": "#f8faf8",
+              "inverse-on-surface": "#eff1ef",
+              "outline": "#717970",
+              "secondary": "#1b6d24",
+              "surface-tint": "#326942",
+              "primary-fixed": "#b5f1bf",
+              "on-background": "#191c1b",
+              "surface-container": "#eceeec",
+              "on-tertiary-container": "#faa5b2",
+              "on-surface": "#191c1b",
+              "surface-dim": "#d8dad9",
+              "on-primary-container": "#8fca9b",
+              "on-primary-fixed-variant": "#18512c",
+              "tertiary": "#5b222e",
+              "surface-variant": "#e1e3e1",
+              "on-tertiary": "#ffffff",
+              "inverse-surface": "#2e3130",
+              "secondary-container": "#a0f399",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#002204",
+              "surface-container-high": "#e6e9e7",
+              "primary": "#003e1c",
+              "error": "#ba1a1a",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error-container": "#93000a",
+              "on-surface-variant": "#414941",
+              "on-error": "#ffffff",
+              "primary-container": "#1e5631",
+              "outline-variant": "#c0c9be",
+              "on-tertiary-fixed": "#3a0815",
+              "surface-bright": "#f8faf8",
+              "secondary-fixed-dim": "#88d982",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-primary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-header {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(20px);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface antialiased pb-32">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 glass-header shadow-[0_12px_32px_rgba(25,28,27,0.04)]">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-900" data-icon="eco">eco</span>
+<h1 class="font-headline font-extrabold text-lg tracking-tight text-emerald-900">EcoSort AI</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="Profil" class="w-full h-full object-cover" data-alt="close-up portrait of a young man with a friendly expression, soft natural lighting, professional photography style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyZknjCBkDYk_EbvEu5uaabSLGDh7eBIYDSS3kMFIVBgjtl1DrG32W8HuugTUDeXVuRatFvobaMhemyrBG0LfxA8E-HtL-74Vd0DxeRn_yIzy1heDFuYYl8O2Fy_tRcQPI-FmvQ-vagTscm0mOywM2vIN2BwvTQD3tFiHyPAQ21D8eeEKl9eYw0og_TTtCZ-THZPeO4-83Wb71-ti3FcPTHfo8yb2_4B8aMSbm-UzepXGRKSJCaPoQVAcx1rC6xxWCVvau2mnHs38"/>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Hero Section: Object Detected -->
+<section class="mb-10">
+<div class="relative rounded-2xl overflow-hidden shadow-sm h-64 mb-6">
+<img alt="Objet détecté" class="w-full h-full object-cover" data-alt="aesthetic close-up of empty glass jars on a rustic wooden table with soft morning sunlight casting shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXJBktURp00jYgn2-9u4g7NzXaoNuCsv1FqnA_1z8ijI7eRw9Iol_eqoI8zqNXjKGmjDz90xM4qfP-j2YVqktZL8fGPTy7_2eoLB_qFpEdW2f-IresSfd0dbSAWXGHzYulQaGYzxAV-OrMg_IQcg7iV3uYNA7fOzuRE7VRv1keKPWE1eWy373qED3XJNychzk_Ugedq-Dc9hiYXqkSy7CwiiIhKb13aWRGWYHl7EmXN4ELDrmkLtxOXx9QnAPzcZ4nsc96j_pxrNY"/>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                        Détecté : Bocal en verre
+                    </span>
+</div>
+</div>
+<h2 class="font-headline text-3xl font-extrabold text-primary mb-2 leading-tight">
+                Ne le jetez pas, <br/><span class="text-secondary italic">donnez-lui une seconde vie.</span>
+</h2>
+<p class="text-on-surface-variant text-md max-w-md leading-relaxed">
+                Le verre est recyclable à l'infini, mais l'upcycling réduit encore plus votre empreinte carbone tout en décorant votre intérieur.
+            </p>
+</section>
+<!-- Bento Ideas Grid -->
+<section class="mb-12">
+<div class="grid grid-cols-2 gap-4">
+<!-- Idea Card 1 -->
+<div class="col-span-1 bg-surface-container-low p-5 rounded-[2rem] flex flex-col justify-between hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-secondary text-3xl mb-4" data-icon="local_florist">local_florist</span>
+<div>
+<h3 class="font-headline font-bold text-lg leading-tight mb-1">Transformer en pot de fleurs</h3>
+<p class="text-xs text-on-surface-variant">Idéal pour les boutures de Pothos ou l'hydroculture.</p>
+</div>
+</div>
+<!-- Idea Card 2 -->
+<div class="col-span-1 bg-primary text-on-primary p-5 rounded-[2rem] flex flex-col justify-between shadow-lg">
+<span class="material-symbols-outlined text-primary-fixed text-3xl mb-4" data-icon="inventory_2">inventory_2</span>
+<div>
+<h3 class="font-headline font-bold text-lg leading-tight mb-1">Contenant de rangement</h3>
+<p class="text-xs opacity-80">Parfait pour vos épices, boutons ou petits accessoires.</p>
+</div>
+</div>
+<!-- Idea Card 3 (Wide) -->
+<div class="col-span-2 bg-secondary-container p-6 rounded-[2rem] flex items-center gap-4 border-l-8 border-secondary">
+<div class="flex-1">
+<h3 class="font-headline font-bold text-lg text-on-secondary-fixed-variant">Lanterne Bohème</h3>
+<p class="text-sm text-on-secondary-fixed-variant opacity-90">Insérez une guirlande LED pour une ambiance chaleureuse le soir.</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="wb_twilight">wb_twilight</span>
+</div>
+</div>
+</section>
+<!-- Guide Section -->
+<section class="bg-surface-container-highest/30 rounded-[2.5rem] p-8 mb-12">
+<h3 class="font-headline text-xl font-bold mb-8 text-primary flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center text-sm">3</span>
+                Étapes pour réussir
+            </h3>
+<div class="space-y-10 relative">
+<!-- Timeline Line -->
+<div class="absolute left-4 top-0 bottom-0 w-[2px] bg-outline-variant/30 ml-[-1px]"></div>
+<!-- Step 1 -->
+<div class="flex gap-6 relative">
+<div class="z-10 w-8 h-8 rounded-full bg-white shadow-sm flex items-center justify-center border border-outline-variant">
+<span class="text-xs font-bold text-primary">01</span>
+</div>
+<div>
+<h4 class="font-bold text-md text-on-surface">Nettoyage profond</h4>
+<p class="text-sm text-on-surface-variant mt-1 leading-relaxed">Faites tremper le bocal dans l'eau chaude savonneuse pour retirer l'étiquette et les résidus de colle.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-6 relative">
+<div class="z-10 w-8 h-8 rounded-full bg-white shadow-sm flex items-center justify-center border border-outline-variant">
+<span class="text-xs font-bold text-primary">02</span>
+</div>
+<div>
+<h4 class="font-bold text-md text-on-surface">Personnalisation</h4>
+<p class="text-sm text-on-surface-variant mt-1 leading-relaxed">Peignez le couvercle ou entourez le verre d'une corde de jute pour un style naturel "Forest Trace".</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-6 relative">
+<div class="z-10 w-8 h-8 rounded-full bg-white shadow-sm flex items-center justify-center border border-outline-variant">
+<span class="text-xs font-bold text-primary">03</span>
+</div>
+<div>
+<h4 class="font-bold text-md text-on-surface">Installation</h4>
+<p class="text-sm text-on-surface-variant mt-1 leading-relaxed">Ajoutez votre contenu (terreau, perles, épices) et placez votre création fièrement dans votre salon.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Action Button -->
+<div class="mb-12">
+<button class="w-full bg-gradient-to-r from-primary to-primary-container text-white py-5 rounded-2xl font-bold text-lg shadow-xl active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+                J'opte pour l'upcycling (+20 pts)
+            </button>
+<p class="text-center text-xs text-on-surface-variant mt-4 font-medium uppercase tracking-widest">
+                Impact direct : -0.5kg CO2 économisé
+            </p>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full glass-header rounded-t-[2rem] shadow-[0_-8px_32px_rgba(25,28,27,0.06)] z-50">
+<div class="flex justify-around items-center px-4 pb-6 pt-3">
+<div class="flex flex-col items-center justify-center text-stone-500 px-4 py-2">
+<span class="material-symbols-outlined" data-icon="home_max">home_max</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Accueil</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-emerald-900 text-white rounded-2xl px-5 py-2 scale-110 shadow-lg">
+<span class="material-symbols-outlined" data-icon="center_focus_weak" style="font-variation-settings: 'FILL' 1;">center_focus_weak</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Scanner</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 px-4 py-2">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Historique</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 px-4 py-2">
+<span class="material-symbols-outlined" data-icon="person_2">person_2</span>
+<span class="font-['Manrope'] font-semibold text-[10px] uppercase tracking-widest mt-1">Profil</span>
+</div>
+</div>
+</nav>
+</body></html>

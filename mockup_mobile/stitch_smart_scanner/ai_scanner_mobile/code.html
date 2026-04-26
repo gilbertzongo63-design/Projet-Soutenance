@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecycle AI Scanner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2D5A27",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#1a2419",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .camera-overlay {
+            background: linear-gradient(0deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, rgba(0,0,0,0.4) 100%);
+        }
+        .scan-box {
+            border: 2px solid #ffffff;
+            box-shadow: 0 0 20px rgba(45, 90, 39, 0.5);
+        }
+        .scan-corner {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-color: #2D5A27;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display overflow-hidden">
+<div class="relative h-screen w-full flex flex-col bg-slate-900 overflow-hidden">
+<div class="absolute inset-0 z-0 bg-cover bg-center" data-alt="A plastic water bottle on a clean wooden table background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCfWqHTdyaNAfB4R7FxzKCDYFn0YO0LjNMBp_WDPv41UoKATGTj8Xh_BceMB4FULWriLyIU-OnzPces-RY8ob3CHMRzGDIHf8hkFpNcjCfepI8Z6pQywUVunOUdw5NeY2ET2F64iVWMDN0WgNuh33Qr99OuXriCXmrOnN8jfDbC4Ag5BItfRFpbuZ2MVQ3AUFATLcahxj8B5r2sSnE4gNXhDp5QsobWXSqUb08Y4jJxsn--m6zvy7Usgce5lg2PtFUGSuh1JXhoUu0')"></div>
+<div class="absolute inset-0 z-10 camera-overlay"></div>
+<div class="relative z-20 flex items-center p-4 justify-between bg-black/20 backdrop-blur-sm">
+<button class="text-white flex size-10 items-center justify-center rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h2 class="text-white text-lg font-bold tracking-tight">EcoRecycle AI</h2>
+<div class="flex size-10 items-center justify-end">
+<button class="text-white flex items-center justify-center size-10 rounded-full hover:bg-white/10">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+</div>
+<div class="relative z-10 flex-1 flex items-center justify-center p-8">
+<div class="relative w-full aspect-[3/4] max-w-sm">
+<div class="absolute inset-0 scan-box rounded-2xl border-white/30 border-dashed">
+<div class="absolute -top-1 -left-1 w-8 h-8 border-t-4 border-l-4 border-primary rounded-tl-xl"></div>
+<div class="absolute -top-1 -right-1 w-8 h-8 border-t-4 border-r-4 border-primary rounded-tr-xl"></div>
+<div class="absolute -bottom-1 -left-1 w-8 h-8 border-b-4 border-l-4 border-primary rounded-bl-xl"></div>
+<div class="absolute -bottom-1 -right-1 w-8 h-8 border-b-4 border-r-4 border-primary rounded-br-xl"></div>
+</div>
+<div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-48 bg-primary/90 backdrop-blur-md px-4 py-2 rounded-full border border-white/20 flex items-center gap-2 shadow-lg">
+<span class="material-symbols-outlined text-white text-sm">target</span>
+<span class="text-white text-xs font-bold uppercase tracking-widest">Scanning...</span>
+</div>
+<div class="absolute bottom-10 left-4 right-4 bg-black/60 backdrop-blur-xl p-4 rounded-xl border border-white/10">
+<div class="flex items-center justify-between mb-2">
+<div class="flex items-center gap-2">
+<span class="size-2 bg-primary rounded-full animate-pulse"></span>
+<p class="text-white text-xs font-medium uppercase tracking-wider">Detection Live</p>
+</div>
+<p class="text-primary text-xs font-bold">98% Match</p>
+</div>
+<h3 class="text-white text-xl font-bold">Plastic - PET</h3>
+<p class="text-slate-300 text-sm mt-1">Recyclable in Yellow Bin</p>
+</div>
+</div>
+</div>
+<div class="relative z-20 px-6 py-4 flex flex-col items-center gap-6 mb-4">
+<div class="flex items-center justify-center gap-10">
+<button class="flex shrink-0 items-center justify-center rounded-full size-12 bg-black/40 text-white border border-white/10 hover:bg-black/60">
+<span class="material-symbols-outlined">image</span>
+</button>
+<div class="relative">
+<div class="absolute -inset-2 bg-primary/30 rounded-full blur-md"></div>
+<button class="relative flex shrink-0 items-center justify-center rounded-full size-20 bg-white border-[6px] border-primary shadow-xl">
+<div class="size-14 bg-primary/10 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined !text-4xl">eco</span>
+</div>
+</button>
+</div>
+<button class="flex shrink-0 items-center justify-center rounded-full size-12 bg-black/40 text-white border border-white/10 hover:bg-black/60">
+<span class="material-symbols-outlined">flash_off</span>
+</button>
+</div>
+<div class="flex bg-black/40 backdrop-blur-md px-6 py-2 rounded-full border border-white/10 gap-8">
+<button class="text-white text-sm font-bold opacity-100 flex flex-col items-center">
+<span>SCAN</span>
+<span class="size-1 bg-primary rounded-full mt-1"></span>
+</button>
+<button class="text-white/60 text-sm font-medium hover:text-white">GUIDE</button>
+<button class="text-white/60 text-sm font-medium hover:text-white">MAP</button>
+</div>
+</div>
+<div class="relative z-20 flex gap-2 border-t border-white/5 bg-black/80 backdrop-blur-xl px-4 pb-8 pt-2">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-[1]">photo_camera</span>
+<p class="text-xs font-semibold leading-normal tracking-tight">Scanner</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">history</span>
+<p class="text-xs font-medium leading-normal tracking-tight">History</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">map</span>
+<p class="text-xs font-medium leading-normal tracking-tight">Map</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium leading-normal tracking-tight">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

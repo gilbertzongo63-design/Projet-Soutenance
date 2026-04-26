@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecycle Dashboard</title>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            eco: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              500: '#22c55e',
+              600: '#16a34a',
+              700: '#15803d',
+            }
+          }
+        }
+      }
+    }
+  </script>
+<!-- Custom Styles for UI Enhancements -->
+<style data-purpose="custom-ui-styling">
+    .glass-effect {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+    .safe-area-bottom {
+      padding-bottom: env(safe-area-inset-bottom, 24px);
+    }
+    .shadow-soft {
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-900 min-h-screen flex flex-col">
+<!-- BEGIN: Header -->
+<header class="sticky top-0 z-20 glass-effect border-b border-slate-100 px-6 py-4" data-purpose="app-header">
+<div class="flex justify-between items-center max-w-lg mx-auto w-full">
+<div>
+<h1 class="text-xs font-bold uppercase tracking-widest text-eco-600">EcoRecycle</h1>
+<p class="text-xl font-bold">Good morning, Alex</p>
+</div>
+<div class="h-10 w-10 rounded-full bg-eco-100 flex items-center justify-center border-2 border-white shadow-sm overflow-hidden" data-purpose="user-avatar">
+<img alt="Profile" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEv2Hcsf-4REXmfaqUUv2iToMTJwNhxprYDwQDy6xy_DZFlyHhyxzphFkTGE0NKrlJXJ0iDi3vOUYhqDaQkp71Pebb-55krYCAYmBeVM1kklJ5_I4wfM3VeE-KC5-bOWzx5CTznApfrJnVEw1fcu5faDjJpQOI2qwanJmFiJeSRRKBX5SsDPKFpjIjKBUCLn8QJ58ky3eegeBCPlTDf7thspLfHvEfPv6-ou8tpe1DOwceHjg-hmiT5tr-b6rfdW2CmuSfzsU28QM"/>
+</div>
+</div>
+</header>
+<!-- END: Header -->
+<!-- BEGIN: MainContent -->
+<main class="flex-1 px-6 pt-6 pb-32 max-w-lg mx-auto w-full space-y-8" data-purpose="dashboard-container">
+<!-- BEGIN: WasteSummaryCard -->
+<section class="bg-gradient-to-br from-eco-600 to-eco-700 rounded-3xl p-6 text-white shadow-xl shadow-eco-200/50 relative overflow-hidden" data-purpose="waste-diverted-summary">
+<!-- Decorative background circles -->
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-white/10 rounded-full"></div>
+<div class="absolute right-12 bottom-4 w-12 h-12 bg-white/5 rounded-full"></div>
+<div class="relative z-10">
+<h2 class="text-eco-100 text-sm font-medium mb-1">Total Waste Diverted</h2>
+<div class="flex items-baseline gap-2 mb-6">
+<span class="text-4xl font-extrabold tracking-tight">124.5</span>
+<span class="text-xl font-medium text-eco-100">kg</span>
+</div>
+<div class="grid grid-cols-2 gap-4 border-t border-white/20 pt-4">
+<div>
+<p class="text-xs text-eco-200 uppercase tracking-wide">CO2 Saved</p>
+<p class="text-lg font-bold">48.2 kg</p>
+</div>
+<div>
+<p class="text-xs text-eco-200 uppercase tracking-wide">Trees Planted</p>
+<p class="text-lg font-bold">~ 2.4</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: WasteSummaryCard -->
+<!-- BEGIN: RecentScansSection -->
+<section data-purpose="recent-scans">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-lg font-bold text-slate-800">Recent Scans</h3>
+<button class="text-sm font-semibold text-eco-600">View All</button>
+</div>
+<div class="space-y-4">
+<!-- Scan Item: Plastic Bottle -->
+<article class="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-soft border border-slate-50" data-purpose="scan-item">
+<div class="h-14 w-14 rounded-xl bg-blue-50 flex-shrink-0 flex items-center justify-center overflow-hidden">
+<img alt="Plastic Bottle" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5_G1b8HDlOp3Jvi2GJSzIt-AeMQQ0apX5SRkxgXXtNfcV9XBLmcNypNlbg8SDkQ3g2A-waQxh1SjnuWF8OQAHGYbsuY4wSNFntqe4cynzkUgwXD-4dq6O_YElVK25_F7YW47HH5yA4x4HlZwBIIyQRC-mM2VlTXLpLSm2DWCvI1DIacHHG8eTQ8ERW_2E7RKt3nUDQN9pxDjXlWTDDykJGC7NAxExeUexr7Hqbtr_U64gLyibaWR6l1GUsyeMuIQV2UgrCNNMRfk"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-slate-800">PET Plastic Bottle</h4>
+<p class="text-sm text-slate-500">Today, 09:42 AM</p>
+</div>
+<div class="text-right">
+<span class="inline-block px-3 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-full uppercase tracking-tighter">Plastic</span>
+</div>
+</article>
+<!-- Scan Item: Cardboard Box -->
+<article class="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-soft border border-slate-50" data-purpose="scan-item">
+<div class="h-14 w-14 rounded-xl bg-orange-50 flex-shrink-0 flex items-center justify-center overflow-hidden">
+<img alt="Cardboard Box" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpZntClyx7aS-nwcBpJD0Goluq_da-MDXZPKuXnMs7CUXLJbwBwHu9lhAGoWYkNdJgte7_s_kRNlWSsYAhPqeyVjx3NrSkX9nzsjr2rZZHSb46Kzmay1GZ5qzj4HQ-yyIutiNwviIYpk-gmQzPjYp7ECwnwqgvWX7LKL_IF1ECc_-NgN1XsxtaCbZS7nEbRALVxvebd5QMfxC9Ex9M5yC5S8qjRndf6StuGBPt2YiftPXRGeefBfp1_mUHbGO-K3ndXycBOyQ8ogk"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-slate-800">Cardboard Package</h4>
+<p class="text-sm text-slate-500">Yesterday, 06:15 PM</p>
+</div>
+<div class="text-right">
+<span class="inline-block px-3 py-1 bg-orange-100 text-orange-700 text-xs font-bold rounded-full uppercase tracking-tighter">Paper</span>
+</div>
+</article>
+<!-- Scan Item: Glass Jar -->
+<article class="flex items-center gap-4 p-4 bg-white rounded-2xl shadow-soft border border-slate-50" data-purpose="scan-item">
+<div class="h-14 w-14 rounded-xl bg-teal-50 flex-shrink-0 flex items-center justify-center overflow-hidden">
+<img alt="Glass Jar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUeBjTiWvp3VC4rA-Up7NqhgMTw3AZEk6kA1hn2QIIJxnbYWSmSSOqEenUboFcTDfNsZCGDJltnyBKyEF2ALcmN6h37RHju2lG3_S61hnXWn7lgqLR7ZlEC1RfZ1378zS4dL5z8fqLZ5qHixJwIbg48jLB46U1nHoI4nZwoCS1bFzYOfIWZoZenxQe7t-EKugqp3J3V6EO41NZq__H0JDxjuM65Qm6uYXmCFuJ_zga9Wdm9MozrbLg_pwKjJlrbNFwpWSGmDLL4HQ"/>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-slate-800">Clear Glass Jar</h4>
+<p class="text-sm text-slate-500">2 days ago</p>
+</div>
+<div class="text-right">
+<span class="inline-block px-3 py-1 bg-teal-100 text-teal-700 text-xs font-bold rounded-full uppercase tracking-tighter">Glass</span>
+</div>
+</article>
+</div>
+</section>
+<!-- END: RecentScansSection -->
+<!-- BEGIN: QuickTips -->
+<section class="bg-eco-50 rounded-2xl p-5 border border-eco-100" data-purpose="educational-tip">
+<div class="flex gap-4">
+<div class="text-2xl">💡</div>
+<div>
+<h4 class="font-bold text-eco-800 text-sm">Did you know?</h4>
+<p class="text-sm text-eco-700/80 leading-relaxed mt-1">Recycling a single aluminum can saves enough energy to power a TV for three hours.</p>
+</div>
+</div>
+</section>
+<!-- END: QuickTips -->
+</main>
+<!-- END: MainContent -->
+<!-- BEGIN: NavigationAndFAB -->
+<div class="fixed bottom-0 left-0 right-0 z-30 pointer-events-none">
+<div class="max-w-lg mx-auto relative px-6 safe-area-bottom">
+<!-- Scan Floating Action Button -->
+<div class="absolute left-1/2 -translate-x-1/2 -top-14 pointer-events-auto">
+<button class="h-16 w-16 bg-eco-600 text-white rounded-full shadow-lg shadow-eco-500/40 flex items-center justify-center border-4 border-white active:scale-95 transition-transform" data-purpose="scan-button" id="scan-fab">
+<!-- Camera Icon -->
+<svg class="h-8 w-8" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<span class="block text-center text-[10px] font-bold text-eco-700 mt-1 uppercase tracking-widest">Scan Now</span>
+</div>
+<!-- Bottom Nav Bar -->
+<nav class="bg-white pointer-events-auto rounded-t-3xl shadow-[0_-10px_20px_-5px_rgba(0,0,0,0.05)] flex items-center justify-around h-16 border-t border-slate-100" data-purpose="bottom-navigation">
+<a class="flex flex-col items-center text-eco-600" href="#">
+<svg class="h-6 w-6" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 13h1v7c0 1.103.897 2 2 2h12c1.103 0 2-.897 2-2v-7h1a1 1 0 0 0 .707-1.707l-9-9a.999.999 0 0 0-1.414 0l-9 9A1 1 0 0 0 3 13zm7 7v-5h4v5h-4z"></path></svg>
+</a>
+<a class="flex flex-col items-center text-slate-400" href="#">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</a>
+<div class="w-16"></div> <!-- Spacer for FAB -->
+<a class="flex flex-col items-center text-slate-400" href="#">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</a>
+<a class="flex flex-col items-center text-slate-400" href="#">
+<svg class="h-6 w-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</a>
+</nav>
+</div>
+</div>
+<!-- END: NavigationAndFAB -->
+<script data-purpose="event-handlers">
+    // Interactive feedback for the FAB
+    const scanFab = document.getElementById('scan-fab');
+    if (scanFab) {
+      scanFab.addEventListener('click', () => {
+        // Simple haptic-like animation toggle
+        scanFab.classList.add('scale-90');
+        setTimeout(() => {
+          scanFab.classList.remove('scale-90');
+          console.log('Scanner requested');
+        }, 150);
+      });
+    }
+  </script>
+</body></html>

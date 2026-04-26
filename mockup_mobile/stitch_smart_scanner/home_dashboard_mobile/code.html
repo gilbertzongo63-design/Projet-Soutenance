@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecycle Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2d5a27", // Forest Green update for Eco Theme
+                        "background-light": "#f8fcf7",
+                        "background-dark": "#0f1a0d",
+                        "accent-green": "#4ade80",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased font-display">
+<div class="relative flex min-h-screen w-full max-w-md mx-auto flex-col overflow-x-hidden border-x border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark shadow-xl">
+<!-- Header -->
+<header class="sticky top-0 z-20 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="flex size-10 shrink-0 items-center overflow-hidden rounded-full bg-primary/10">
+<img alt="Profile" class="h-full w-full object-cover" data-alt="User profile portrait smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMfz0bT4xyf3tnrIcvixuuhk6cxWgI2ZR365q-0wlPsDRXd-CPhgTF6Srjcj6RLcF_af6_FNSAOdSf17SK_O5LAjhc8nKB34bR4roqQBln1QG4xQ9yvNFFTALiV7ZI1FeA7tuzHeD_8vioHIdEOCJGOlTWfWstcOcGqKqVBV0Z14Wqbw0m3kNMe_jnRW7M14JMACpHWuJGumzDSAzjrFEjaBx1gWCHwwC9LkfWY0x9lI2zHh7Sec6lM4G9zHsBGG-M0jfBVZ0WCF4"/>
+</div>
+<h1 class="text-primary dark:text-accent-green text-lg font-bold leading-tight tracking-tight flex-1 text-center">EcoRecycle</h1>
+<div class="flex w-10 items-center justify-end">
+<button class="relative flex items-center justify-center p-2 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 flex h-2 w-2 rounded-full bg-primary"></span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 pb-24">
+<!-- Welcome Section -->
+<section class="p-4">
+<div class="flex flex-col gap-1">
+<h2 class="text-2xl font-bold">Hello, Julian!</h2>
+<p class="text-sm text-slate-500 dark:text-slate-400">You're making a difference today.</p>
+</div>
+</section>
+<!-- Impact Stats Cards -->
+<section class="flex gap-3 px-4 py-2">
+<div class="flex flex-1 flex-col gap-3 rounded-xl p-5 bg-primary text-white shadow-lg shadow-primary/20">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-accent-green">co2</span>
+<span class="text-xs font-bold bg-white/20 px-2 py-0.5 rounded-full">+12%</span>
+</div>
+<div>
+<p class="text-xs font-medium text-white/80 uppercase tracking-wider">CO2 Saved</p>
+<p class="text-2xl font-bold">14.2 kg</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-3 rounded-xl p-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-primary dark:text-accent-green">recycling</span>
+<span class="text-xs font-bold text-primary dark:text-accent-green bg-primary/10 px-2 py-0.5 rounded-full">+8%</span>
+</div>
+<div>
+<p class="text-xs font-medium text-slate-500 dark:text-slate-400 uppercase tracking-wider">Recycled</p>
+<p class="text-2xl font-bold">52 units</p>
+</div>
+</div>
+</section>
+<!-- Quick Action: Scanner -->
+<section class="p-4">
+<button class="flex w-full items-center justify-between gap-4 rounded-xl bg-primary p-4 text-white hover:bg-primary/90 transition-colors shadow-lg shadow-primary/25">
+<div class="flex items-center gap-3">
+<div class="rounded-lg bg-white/20 p-2">
+<span class="material-symbols-outlined">center_focus_weak</span>
+</div>
+<div class="text-left">
+<p class="font-bold">Scan Recyclable</p>
+<p class="text-xs text-white/70">AI-powered item identification</p>
+</div>
+</div>
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</section>
+<!-- Secondary Actions -->
+<section class="grid grid-cols-3 gap-3 px-4 py-2">
+<div class="flex flex-col items-center gap-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3">
+<div class="text-primary dark:text-accent-green p-1">
+<span class="material-symbols-outlined text-3xl">map</span>
+</div>
+<span class="text-[10px] font-bold uppercase text-slate-600 dark:text-slate-400">Centers</span>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3">
+<div class="text-primary dark:text-accent-green p-1">
+<span class="material-symbols-outlined text-3xl">auto_stories</span>
+</div>
+<span class="text-[10px] font-bold uppercase text-slate-600 dark:text-slate-400">Guides</span>
+</div>
+<div class="flex flex-col items-center gap-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3">
+<div class="text-primary dark:text-accent-green p-1">
+<span class="material-symbols-outlined text-3xl">featured_seasonal_and_gifts</span>
+</div>
+<span class="text-[10px] font-bold uppercase text-slate-600 dark:text-slate-400">Rewards</span>
+</div>
+</section>
+<!-- Recent Activity Feed -->
+<section class="p-4 mt-2">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold">Recent Activity</h3>
+<a class="text-sm font-semibold text-primary dark:text-accent-green" href="#">View All</a>
+</div>
+<div class="space-y-3">
+<!-- Activity Item 1 -->
+<div class="flex items-center gap-3 rounded-xl bg-slate-100 dark:bg-slate-900/50 p-3">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-primary">liquor</span>
+</div>
+<div class="flex flex-1 flex-col">
+<h4 class="text-sm font-bold">Plastic Bottles</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Central Drop-off Point</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary dark:text-accent-green">+15 pts</p>
+<p class="text-[10px] text-slate-500">2h ago</p>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-center gap-3 rounded-xl bg-slate-100 dark:bg-slate-900/50 p-3">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-primary">newspaper</span>
+</div>
+<div class="flex flex-1 flex-col">
+<h4 class="text-sm font-bold">Newspapers &amp; Cardboard</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Residential Collection</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary dark:text-accent-green">+8 pts</p>
+<p class="text-[10px] text-slate-500">Yesterday</p>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-center gap-3 rounded-xl bg-slate-100 dark:bg-slate-900/50 p-3">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+<span class="material-symbols-outlined text-primary">shopping_bag</span>
+</div>
+<div class="flex flex-1 flex-col">
+<h4 class="text-sm font-bold">Reusable Bag Usage</h4>
+<p class="text-xs text-slate-500 dark:text-slate-400">Green Grocers Ltd</p>
+</div>
+<div class="text-right">
+<p class="text-sm font-bold text-primary dark:text-accent-green">+5 pts</p>
+<p class="text-[10px] text-slate-500">Dec 12</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md px-4 pb-6 pt-2">
+<div class="flex justify-between items-center gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary dark:text-accent-green" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<p class="text-[10px] font-bold leading-normal">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">eco</span>
+<p class="text-[10px] font-medium leading-normal">Impact</p>
+</a>
+<div class="flex flex-1 justify-center -mt-8">
+<button class="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/30 border-4 border-white dark:border-background-dark">
+<span class="material-symbols-outlined text-3xl">qr_code_scanner</span>
+</button>
+</div>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">map</span>
+<p class="text-[10px] font-medium leading-normal">Centers</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal">Profile</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

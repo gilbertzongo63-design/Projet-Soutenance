@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecognize Tableau de Bord</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#faa5b2",
+              "error": "#ba1a1a",
+              "surface-container-high": "#e6e9e7",
+              "on-surface": "#191c1b",
+              "primary-container": "#1e5631",
+              "on-primary-fixed": "#00210c",
+              "on-background": "#191c1b",
+              "surface": "#f8faf8",
+              "primary-fixed-dim": "#99d4a4",
+              "surface-container-highest": "#e1e3e1",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#3a0815",
+              "surface-dim": "#d8dad9",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error": "#ffffff",
+              "surface-bright": "#f8faf8",
+              "on-tertiary": "#ffffff",
+              "surface-container": "#eceeec",
+              "inverse-primary": "#99d4a4",
+              "inverse-surface": "#2e3130",
+              "inverse-on-surface": "#eff1ef",
+              "secondary": "#1b6d24",
+              "outline-variant": "#c0c9be",
+              "on-primary-container": "#8fca9b",
+              "primary-fixed": "#b5f1bf",
+              "primary": "#003e1c",
+              "outline": "#717970",
+              "secondary-fixed-dim": "#88d982",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "secondary-fixed": "#a3f69c",
+              "on-error-container": "#93000a",
+              "surface-variant": "#e1e3e1",
+              "surface-tint": "#326942",
+              "surface-container-low": "#f2f4f2",
+              "on-surface-variant": "#414941",
+              "on-primary-fixed-variant": "#18512c",
+              "background": "#f8faf8",
+              "secondary-container": "#a0f399",
+              "on-secondary-fixed": "#002204",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#5b222e",
+              "on-secondary-container": "#217128",
+              "on-secondary": "#ffffff",
+              "tertiary-container": "#773844",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#ffd9dd"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        display: inline-block;
+        line-height: 1;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: normal;
+        white-space: nowrap;
+        direction: ltr;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface font-body text-on-background antialiased pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f8faf8]/80 dark:bg-[#191c1b]/80 backdrop-blur-md flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#003e1c] dark:text-[#99d4a4]" data-icon="menu_open">menu_open</span>
+</div>
+<h1 class="font-headline font-extrabold text-xl text-[#003e1c] dark:text-[#99d4a4] tracking-tighter">EcoRecognize</h1>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img alt="Profil utilisateur" data-alt="Close up portrait of a smiling user" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtnsCuw_JIHcJ_g_oRMbWboflOBSpdc9-U3dK52YHAG8Yl-MuAZ_zKZSsPmJqaiBE9_48xHlilPCD4OgXo8xKh65JcsYyQPihmCFpLedHryFqPIXdvJlHS2x5dpXJ43sEftDT13dLPqWbzcND4gpbgvaBld52K8TP93RwURjo2dG44cs0VeeXLPmBHhCrxWd1rtQo_8UWD7YPlmcw-xpgh5vXJL-EF9HJSJQvkqTKx5TuqW1Id2eQhoq-R7cEXx74Pis6L5jn600U"/>
+</div>
+</header>
+<main class="pt-20 px-6">
+<!-- Hero Editorial Section -->
+<section class="mb-10 mt-4">
+<h2 class="font-headline font-extrabold text-[2.5rem] leading-tight text-primary tracking-tight mb-2">Bonjour, <br/>Gardien.</h2>
+<p class="text-on-surface-variant text-body-md max-w-[280px]">Votre impact aujourd'hui a compensé assez de carbone pour faire pousser deux jeunes arbres.</p>
+</section>
+<!-- Stats Bento Grid -->
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="col-span-2 bg-surface-container-low p-6 rounded-[2rem] flex flex-col justify-between h-48 relative overflow-hidden">
+<div class="z-10">
+<span class="font-label text-xs font-semibold uppercase tracking-widest text-on-surface-variant mb-1 block">Compensation Totale</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline font-extrabold text-5xl text-primary">1 240</span>
+<span class="font-headline font-bold text-xl text-primary">kg</span>
+</div>
+</div>
+<div class="z-10 flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="energy_savings_leaf" style="font-variation-settings: 'FILL' 1;">energy_savings_leaf</span>
+<span class="text-sm font-semibold text-secondary">+12% depuis le mois dernier</span>
+</div>
+<!-- Abstract visual element -->
+<div class="absolute -right-8 -bottom-8 w-40 h-40 bg-primary-fixed-dim/20 rounded-full blur-3xl"></div>
+</div>
+<div class="bg-surface-container p-5 rounded-[2rem] flex flex-col gap-3">
+<div class="w-10 h-10 rounded-full bg-white flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="recycling">recycling</span>
+</div>
+<div>
+<span class="font-headline font-bold text-2xl text-on-surface">412</span>
+<span class="block text-xs font-medium text-on-surface-variant">Objets Scannés</span>
+</div>
+</div>
+<div class="bg-primary p-5 rounded-[2rem] flex flex-col gap-3 text-white">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-container" data-icon="stars" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<div>
+<span class="font-headline font-bold text-2xl">Élite</span>
+<span class="block text-xs font-medium opacity-80">Rang</span>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-white py-6 rounded-[2rem] mb-10 flex items-center justify-center gap-4 active:scale-95 transition-all duration-200 shadow-lg shadow-primary/10">
+<span class="material-symbols-outlined text-3xl" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="font-headline font-bold text-lg tracking-tight">Scanner un déchet</span>
+</button>
+<!-- Recent Activity Editorial List -->
+<section>
+<div class="flex justify-between items-end mb-6">
+<h3 class="font-headline font-extrabold text-2xl text-primary">Traces Récentes</h3>
+<button class="text-primary font-semibold text-sm">Voir Archives</button>
+</div>
+<div class="space-y-6">
+<!-- Activity Item 1 -->
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-highest overflow-hidden flex-shrink-0">
+<img alt="Bouteille en plastique" class="w-full h-full object-cover" data-alt="Close up of a transparent plastic water bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl71UCBAbewUfVDKaxT7vtnYgfilgeOcQt21wN9XtRR63jmv6RFvqi12fZSGXYmYQx-iXXHyE5W9POds0FjSSuoCfCX6MtcN39Z-pEi-9jbvkTjDZ7b8pFLTJVkGfJj2BJx-WA0nVLQ4hvkqOPm4c5STwjtlxqWkNSLqflX9sbi7Y1oxSv7oiwyd3vDNzGdUeJKr4sOmyaqpalJKe_pe9pPmtJJ17zlZGpO9b_K17ZgSKYIiqCK6SYqcbGLDxqJ0XK-ewIqn_BoQs"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-0.5">
+<span class="font-headline font-bold text-on-surface">Bouteille PET</span>
+<div class="h-1 w-1 rounded-full bg-outline-variant"></div>
+<span class="text-xs font-medium text-on-surface-variant">il y a 2m</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="px-2 py-0.5 rounded-md bg-surface-container-low border-l-4 border-secondary">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-wider">Plastique</span>
+</div>
+<span class="text-xs text-on-surface-variant">+0.05kg CO2 Économisé</span>
+</div>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-highest overflow-hidden flex-shrink-0">
+<img alt="Carton" class="w-full h-full object-cover" data-alt="A small flattened cardboard shipping box" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjV8xPTgbAelDM8Y7-lG8izG6SeHP92txS2cmTt35t43bOFSrXYVWpjB0_l3mK6rJElzPVRGGEvo4dIUbOjD4as1Hd-0ALUcRqUtgIbw267pgFHKJGCXBuI7gPTjUzxm6hUMQwhUgIaqkZF_B8ocZtAG3guXS2DPOwZ96eUhcNeR3ytIHQf9Yab3KF79ka0HUiMSLA6tOWIHMRTVBQ09dBBM_h8iAlDe9blEJ-FRPEOo4UjwONi02iwYylrFs7jXemG5HbHOWO-oo"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-0.5">
+<span class="font-headline font-bold text-on-surface">Carton d'expédition</span>
+<div class="h-1 w-1 rounded-full bg-outline-variant"></div>
+<span class="text-xs font-medium text-on-surface-variant">il y a 1h</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="px-2 py-0.5 rounded-md bg-surface-container-low border-l-4 border-secondary">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-wider">Papier</span>
+</div>
+<span class="text-xs text-on-surface-variant">+0.12kg CO2 Économisé</span>
+</div>
+</div>
+</div>
+<!-- Activity Item 3 -->
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-highest overflow-hidden flex-shrink-0">
+<img alt="Bouteille en verre" class="w-full h-full object-cover" data-alt="Green tinted glass olive oil bottle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxaGWsZlzO5Z_kOy9iuLzHMxgmME8PHQUKoJw2X4ITkKeYKuXTdfF9fkxFOpixThpxs6b5CYfSdTzj28HQMU9oS7Ny1l0953cHkxONQNDF1zZO20zxdMkVHiswJE9gXR6j__b5DpdcIrtpdKBHoG0bb0qR0YQHP53FY9m52WobHGflGVO2o5oJO1njFNMhTAO0TX2bl3WuhjM4kFFQ9EXj_nRb30NuPtfgYWWM1VYpEf6bGBxSK1cH_9Jr6-gM3n_q8YSButL8J0U"/>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2 mb-0.5">
+<span class="font-headline font-bold text-on-surface">Bouteille en verre vert</span>
+<div class="h-1 w-1 rounded-full bg-outline-variant"></div>
+<span class="text-xs font-medium text-on-surface-variant">il y a 4h</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="px-2 py-0.5 rounded-md bg-surface-container-low border-l-4 border-secondary">
+<span class="text-[10px] font-bold text-secondary uppercase tracking-wider">Verre</span>
+</div>
+<span class="text-xs text-on-surface-variant">+0.08kg CO2 Économisé</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end pb-6 pt-3 px-4 bg-[#f8faf8]/80 dark:bg-[#191c1b]/80 backdrop-blur-md rounded-t-[2rem] z-50 shadow-[0px_-12px_32px_rgba(25,28,27,0.06)]">
+<!-- Home Active -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-5 py-2.5 mb-1 scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="home_max">home_max</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Accueil</span>
+</a>
+<!-- Scanner -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-[#c0c9be] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Scanner</span>
+</a>
+<!-- Community -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-[#c0c9be] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Communauté</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-[#414941] dark:text-[#c0c9be] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="person_pinnable">person_pin</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Profil</span>
+</a>
+</nav>
+</body></html>

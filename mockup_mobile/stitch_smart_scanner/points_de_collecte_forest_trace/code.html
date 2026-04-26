@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {},
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Public Sans"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar {
+            width: 0px;
+            background: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-slate-50 font-body text-slate-900 antialiased overflow-x-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-emerald-950/80 backdrop-blur-md border-b border-emerald-100 dark:border-emerald-900 shadow-sm">
+<div class="flex justify-between items-center px-4 h-16 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-700 dark:text-emerald-400">forest</span>
+<h1 class="text-xl font-black text-emerald-800 dark:text-emerald-200 tracking-tight">Forest Trace</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="h-9 w-9 rounded-full bg-emerald-100 flex items-center justify-center border border-emerald-200 overflow-hidden">
+<img alt="User profile avatar" class="h-full w-full object-cover" data-alt="Professional user profile headshot with friendly expression and clean studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxO1ukPyLgCcD0-PM0DmHj80U_fYTGltaqU4U5_rBU4jsBewv-oyPs0mTajQsltrq1-tF7tv2AUFPPAqhOvD6GRuT2NqRuN1UoGDOXu2fIe_5OGvHAeFrUdifLhIm3X4oRWUWNnSl-m5JHyOOxi1iZ5jgRCtGvgnj6GhPrrxlgENSTgOubQm2KlBcaBxS_Ni90QHop1VaJTq47kDPqKLWQt1ybbnD6doTX6erTbJW5srV59Wy87mZjGKH-QR0VtduUjoE2RH9BkKk"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-16 pb-32 min-h-screen">
+<!-- Interactive Map Simulation -->
+<div class="relative w-full h-[397px] bg-slate-200 overflow-hidden">
+<div class="absolute inset-0 grayscale-[0.2] contrast-[0.9] brightness-[1.05]" data-alt="Modern topographic city map view with stylized green areas and minimalist road networks in soft grey tones" data-location="Paris, France" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9RhAqD9MTHMdtI8jdXd9mAQkqqCcWEuzfF0AYBfXT5eyuy8dxoPzd6qo4qKUp9efYCdNM0K9y648VOjjVXZI5QjIhTo7AE6oBxyoM6gUq61YvYg7UZTp73d1Z0yj-PDfETcwNer_pBbh5tTSiupGh7jUDyp-Iw5AW-VxotWXoGeQ0R6fFbR1rjtzHcAWZWAVHVoQ1TQNFzUeJqtvUi4Q-NGR8hkVx8c9X9CiNqZHDKwJfQMtPigePyxs4urvtpTZ2NxtO15kmKfU'); background-size: cover; background-position: center;">
+</div>
+<!-- Map Markers -->
+<div class="absolute top-1/3 left-1/4 group cursor-pointer">
+<div class="bg-yellow-400 text-white p-2 rounded-full shadow-lg border-2 border-white flex items-center justify-center transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">recycling</span>
+</div>
+</div>
+<div class="absolute top-1/2 left-1/2 group cursor-pointer">
+<div class="bg-emerald-500 text-white p-2 rounded-full shadow-lg border-2 border-white flex items-center justify-center transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">local_drink</span>
+</div>
+</div>
+<div class="absolute top-1/4 right-1/3 group cursor-pointer">
+<div class="bg-blue-500 text-white p-2 rounded-full shadow-lg border-2 border-white flex items-center justify-center transform group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">description</span>
+</div>
+</div>
+<!-- Floating Search Bar -->
+<div class="absolute top-4 left-4 right-4 z-10">
+<div class="bg-white/95 backdrop-blur-sm rounded-2xl shadow-xl flex items-center px-4 py-3 border border-emerald-50">
+<span class="material-symbols-outlined text-emerald-600 mr-3">search</span>
+<input class="bg-transparent border-none focus:ring-0 w-full text-slate-700 placeholder-slate-400 font-medium" placeholder="Rechercher une adresse..." type="text"/>
+<span class="material-symbols-outlined text-slate-400">my_location</span>
+</div>
+</div>
+</div>
+<!-- Filter Pills Section -->
+<div class="px-4 -mt-6 relative z-20">
+<div class="flex gap-2 overflow-x-auto pb-4 no-scrollbar">
+<button class="flex-none px-5 py-2.5 rounded-full bg-emerald-600 text-white font-semibold text-sm shadow-md flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">tune</span> Tous
+                </button>
+<button class="flex-none px-5 py-2.5 rounded-full bg-white text-slate-600 font-semibold text-sm shadow-sm border border-slate-100 flex items-center gap-2 hover:bg-emerald-50 transition-colors">
+<span class="material-symbols-outlined text-yellow-500 text-sm" style="font-variation-settings: 'FILL' 1;">recycling</span> Bac Jaune
+                </button>
+<button class="flex-none px-5 py-2.5 rounded-full bg-white text-slate-600 font-semibold text-sm shadow-sm border border-slate-100 flex items-center gap-2 hover:bg-emerald-50 transition-colors">
+<span class="material-symbols-outlined text-emerald-500 text-sm" style="font-variation-settings: 'FILL' 1;">local_drink</span> Verre
+                </button>
+<button class="flex-none px-5 py-2.5 rounded-full bg-white text-slate-600 font-semibold text-sm shadow-sm border border-slate-100 flex items-center gap-2 hover:bg-emerald-50 transition-colors">
+<span class="material-symbols-outlined text-blue-500 text-sm" style="font-variation-settings: 'FILL' 1;">description</span> Papier
+                </button>
+</div>
+</div>
+<!-- Location List -->
+<div class="px-4 mt-4 space-y-4">
+<div class="flex justify-between items-center mb-2 px-1">
+<h2 class="font-bold text-slate-800 text-lg">Points les plus proches</h2>
+<span class="text-emerald-600 font-bold text-xs uppercase tracking-widest">34 points trouvés</span>
+</div>
+<!-- Card 1 -->
+<div class="bg-white rounded-3xl p-5 shadow-sm border border-emerald-50 flex items-center gap-4 hover:shadow-md transition-shadow group">
+<div class="h-16 w-16 rounded-2xl bg-yellow-50 flex flex-col items-center justify-center text-yellow-600">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">recycling</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-slate-800">Point de tri - Rue de la Paix</h3>
+<span class="text-xs font-black text-emerald-600 bg-emerald-50 px-2 py-1 rounded-lg">200m</span>
+</div>
+<p class="text-slate-500 text-sm mt-1">75002 Paris</p>
+<div class="flex items-center gap-2 mt-2">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Disponible • Bac Jaune</span>
+</div>
+</div>
+<button class="p-2 rounded-full bg-slate-50 text-slate-400 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+<span class="material-symbols-outlined">directions</span>
+</button>
+</div>
+<!-- Card 2 -->
+<div class="bg-white rounded-3xl p-5 shadow-sm border border-emerald-50 flex items-center gap-4 hover:shadow-md transition-shadow group">
+<div class="h-16 w-16 rounded-2xl bg-emerald-50 flex flex-col items-center justify-center text-emerald-600">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">local_drink</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-slate-800">Collecte Verre - Rue de Rivoli</h3>
+<span class="text-xs font-black text-emerald-600 bg-emerald-50 px-2 py-1 rounded-lg">450m</span>
+</div>
+<p class="text-slate-500 text-sm mt-1">75001 Paris</p>
+<div class="flex items-center gap-2 mt-2">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Disponible • Verre</span>
+</div>
+</div>
+<button class="p-2 rounded-full bg-slate-50 text-slate-400 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+<span class="material-symbols-outlined">directions</span>
+</button>
+</div>
+<!-- Card 3 -->
+<div class="bg-white rounded-3xl p-5 shadow-sm border border-emerald-50 flex items-center gap-4 hover:shadow-md transition-shadow group opacity-75">
+<div class="h-16 w-16 rounded-2xl bg-blue-50 flex flex-col items-center justify-center text-blue-600">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">description</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h3 class="font-bold text-slate-800">Abri-Bac - Bd Sébastopol</h3>
+<span class="text-xs font-black text-slate-400 bg-slate-100 px-2 py-1 rounded-lg">800m</span>
+</div>
+<p class="text-slate-500 text-sm mt-1">75003 Paris</p>
+<div class="flex items-center gap-2 mt-2">
+<span class="w-2 h-2 rounded-full bg-orange-400"></span>
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-tighter">Bientôt Plein • Papier</span>
+</div>
+</div>
+<button class="p-2 rounded-full bg-slate-50 text-slate-400 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+<span class="material-symbols-outlined">directions</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-white dark:bg-slate-900 border-t border-emerald-50 dark:border-emerald-900/50 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] rounded-t-3xl">
+<div class="flex justify-around items-center pb-6 pt-3 px-2">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 active:scale-95 transition-transform duration-150 hover:text-emerald-500" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-[10px] font-bold uppercase tracking-wider mt-1">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 active:scale-95 transition-transform duration-150 hover:text-emerald-500" href="#">
+<span class="material-symbols-outlined">center_focus_strong</span>
+<span class="text-[10px] font-bold uppercase tracking-wider mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 active:scale-95 transition-transform duration-150 hover:text-emerald-500" href="#">
+<span class="material-symbols-outlined">recycling</span>
+<span class="text-[10px] font-bold uppercase tracking-wider mt-1">Upcycle</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900 text-emerald-800 dark:text-emerald-100 rounded-2xl px-3 py-1.5 active:scale-95 transition-transform duration-150" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="text-[10px] font-bold uppercase tracking-wider mt-1">Points</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 active:scale-95 transition-transform duration-150 hover:text-emerald-500" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="text-[10px] font-bold uppercase tracking-wider mt-1">Impact</span>
+</a>
+</div>
+</nav>
+</body></html>

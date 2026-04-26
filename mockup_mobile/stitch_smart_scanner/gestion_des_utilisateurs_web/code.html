@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#71333f",
+              "surface-variant": "#e1e3e1",
+              "surface-bright": "#f8faf8",
+              "on-secondary-fixed-variant": "#005312",
+              "on-surface": "#191c1b",
+              "on-background": "#191c1b",
+              "surface-container-low": "#f2f4f2",
+              "primary": "#003e1c",
+              "secondary-fixed-dim": "#88d982",
+              "surface-container-high": "#e6e9e7",
+              "surface-tint": "#326942",
+              "surface-dim": "#d8dad9",
+              "primary-container": "#1e5631",
+              "error": "#ba1a1a",
+              "tertiary-container": "#773844",
+              "primary-fixed-dim": "#99d4a4",
+              "on-tertiary-fixed": "#3a0815",
+              "surface": "#f8faf8",
+              "on-error-container": "#93000a",
+              "inverse-on-surface": "#eff1ef",
+              "secondary-container": "#a0f399",
+              "tertiary": "#5b222e",
+              "surface-container-lowest": "#ffffff",
+              "surface-container": "#eceeec",
+              "on-tertiary": "#ffffff",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "on-primary": "#ffffff",
+              "on-tertiary-container": "#faa5b2",
+              "surface-container-highest": "#e1e3e1",
+              "on-secondary-container": "#217128",
+              "on-primary-fixed": "#00210c",
+              "secondary": "#1b6d24",
+              "outline-variant": "#c0c9be",
+              "on-primary-fixed-variant": "#18512c",
+              "secondary-fixed": "#a3f69c",
+              "on-error": "#ffffff",
+              "on-secondary-fixed": "#002204",
+              "background": "#f8faf8",
+              "on-surface-variant": "#414941",
+              "tertiary-fixed": "#ffd9dd",
+              "outline": "#717970",
+              "primary-fixed": "#b5f1bf",
+              "inverse-surface": "#2e3130",
+              "inverse-primary": "#99d4a4",
+              "on-primary-container": "#8fca9b"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-64 z-40 overflow-y-auto bg-[#f8faf8] dark:bg-zinc-950">
+<div class="p-6">
+<div class="flex items-center gap-3 mb-10">
+<div class="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-lg">forest</span>
+</div>
+<div>
+<h1 class="text-2xl font-bold tracking-tight text-[#003e1c] dark:text-[#99d4a4]">Forest Trace</h1>
+<p class="text-[10px] uppercase tracking-widest font-semibold text-on-surface-variant">Admin Console</p>
+</div>
+</div>
+<nav class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-[#414941] dark:text-zinc-400 hover:bg-[#eceeec] dark:hover:bg-zinc-800 transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-medium text-sm">Overview</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#003e1c] dark:text-[#99d4a4] font-bold border-l-4 border-[#1b6d24] bg-[#eceeec] dark:bg-zinc-800" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-medium text-sm">Users</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#414941] dark:text-zinc-400 hover:bg-[#eceeec] dark:hover:bg-zinc-800 transition-colors" href="#">
+<span class="material-symbols-outlined">psychology</span>
+<span class="font-medium text-sm">AI Statistics</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-[#414941] dark:text-zinc-400 hover:bg-[#eceeec] dark:hover:bg-zinc-800 transition-colors" href="#">
+<span class="material-symbols-outlined">delete</span>
+<span class="font-medium text-sm">Waste Management</span>
+</a>
+<div class="pt-8 pb-4 px-4 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">System</div>
+<a class="flex items-center gap-3 px-4 py-3 text-[#414941] dark:text-zinc-400 hover:bg-[#eceeec] dark:hover:bg-zinc-800 transition-colors" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-medium text-sm">Settings</span>
+</a>
+</nav>
+</div>
+</aside>
+<!-- TopNavBar -->
+<header class="fixed top-0 right-0 left-64 h-16 px-8 flex items-center justify-between z-30 bg-[#f8faf8]/80 dark:bg-zinc-950/80 backdrop-blur-md">
+<div class="flex items-center gap-4 w-1/3">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-highest border-none rounded-full text-sm focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Rechercher un utilisateur..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-3">
+<button class="relative p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">help</span>
+</button>
+</div>
+<div class="h-8 w-[1px] bg-surface-variant"></div>
+<div class="flex items-center gap-3 pl-2">
+<div class="text-right">
+<p class="text-xs font-bold text-primary">Admin Principal</p>
+<p class="text-[10px] text-on-surface-variant">Direction Durable</p>
+</div>
+<img alt="Admin User Profile" class="w-8 h-8 rounded-full border border-surface-variant" data-alt="Admin user avatar portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf5Byp_Ul3ReseTvIPWLGdHOqMKGqBwr0LNdD6pI8b3VxqEokJRqaOWXq0EMFZqx34epk4r0QvC6jYZf5QgAiC47RWtNM8yXA-Q9P-U_1oV-epFGmOZrTpsz6xWaEXwUOHC5VQGvyf07zNSDo-FN5Vg9sji_Yhk5--BBq9phK_OIW48tvHhxqrtNQM2cDhSzewnRifWpFqxs3isrktDYJw7OGLJjM0uVGklPixvMQHQMbTLcA_d1uF2Mk3CP08-_Zjp4j7ludjrDk"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="ml-64 mt-16 p-8 min-h-screen">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+<div>
+<nav class="flex items-center gap-2 text-xs text-on-surface-variant mb-4">
+<span>Console</span>
+<span class="material-symbols-outlined text-[10px]">chevron_right</span>
+<span class="font-semibold text-primary">Utilisateurs</span>
+</nav>
+<h2 class="text-4xl font-extrabold text-primary tracking-tight">Gestion des Utilisateurs</h2>
+<p class="text-on-surface-variant mt-2 max-w-md">Supervisez votre communauté d'Eco-Guerriers et gérez les droits d'accès de votre équipe éditoriale.</p>
+</div>
+<button class="flex items-center gap-2 px-6 py-3.5 bg-gradient-to-br from-primary to-primary-container text-white rounded-xl shadow-lg hover:shadow-xl transition-all active:scale-95 group">
+<span class="material-symbols-outlined text-sm transition-transform group-hover:rotate-90">add</span>
+<span class="font-semibold text-sm">Ajouter un utilisateur</span>
+</button>
+</div>
+<!-- Filters & Stats Bento -->
+<div class="grid grid-cols-12 gap-6 mb-8">
+<div class="col-span-12 lg:col-span-8 bg-surface-container-low p-6 rounded-2xl">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-bold text-primary">Filtres de recherche</h3>
+<button class="text-xs font-semibold text-secondary flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+                        Réinitialiser
+                    </button>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="px-5 py-2.5 bg-primary text-white rounded-full text-xs font-bold shadow-sm">Tous les rôles</button>
+<button class="px-5 py-2.5 bg-surface-container-lowest text-on-surface-variant hover:text-primary rounded-full text-xs font-semibold transition-all">Eco-Guerriers</button>
+<button class="px-5 py-2.5 bg-surface-container-lowest text-on-surface-variant hover:text-primary rounded-full text-xs font-semibold transition-all">Modérateurs</button>
+<button class="px-5 py-2.5 bg-surface-container-lowest text-on-surface-variant hover:text-primary rounded-full text-xs font-semibold transition-all">Administrateurs</button>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-4 bg-primary-container text-on-primary-container p-6 rounded-2xl flex flex-col justify-between">
+<p class="text-xs font-bold uppercase tracking-widest opacity-80">Impact Total</p>
+<div>
+<h4 class="text-3xl font-extrabold text-white">4,892</h4>
+<p class="text-sm">Utilisateurs Actifs</p>
+</div>
+<div class="mt-4 h-1.5 w-full bg-white/20 rounded-full overflow-hidden">
+<div class="h-full bg-secondary-fixed w-[72%]"></div>
+</div>
+</div>
+</div>
+<!-- User Table Card -->
+<div class="bg-surface-container-lowest rounded-3xl overflow-hidden shadow-[0px_12px_32px_rgba(25,28,27,0.04)]">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low/50">
+<th class="px-8 py-5 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Utilisateur</th>
+<th class="px-6 py-5 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Email</th>
+<th class="px-6 py-5 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Rôle</th>
+<th class="px-6 py-5 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest text-center">Points Eco</th>
+<th class="px-6 py-5 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">Activité</th>
+<th class="px-8 py-5 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-variant/30">
+<!-- User Row 1 -->
+<tr class="group hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img class="w-11 h-11 rounded-full bg-surface-container" data-alt="User profile avatar 32" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfL_sVzWvHsBdSjxaWjB5IMSwxG0_uF7XEJyNjB6rQiyZfCbKfhinKWcngvo0AsL09rEn195fkgVD9hJXgZdNmHnoYaKAfTlKJEQ70hcP5EwEQEm8P8Di9xLkzTe5dOz5F9V98PSTYNEsv5zNyUMv0Go4OX9mpOnJlmeSGF6JJpsP-RoGoFWrychxPIDmiR7_Q-1dK1XFN4lLYen8J3n_Uog8Z3FHTs9JaaJl5_zPWi_-32g2x3uHhCJ0xCZYbw4gFGFtT-DjRqbc"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 bg-secondary rounded-full border-2 border-white"></span>
+</div>
+<div>
+<p class="font-bold text-primary">Marc Lebrun</p>
+<p class="text-xs text-on-surface-variant">Membre depuis Jan 2024</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm text-on-surface-variant">marc.lebrun@example.fr</td>
+<td class="px-6 py-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container/30 text-on-secondary-container text-xs font-bold rounded-lg border-l-4 border-secondary">
+                                    Eco-Guerrier
+                                </div>
+</td>
+<td class="px-6 py-6 text-center">
+<span class="font-bold text-primary">1,240</span>
+</td>
+<td class="px-6 py-6 text-xs text-on-surface-variant">
+                                Il y a 5 min
+                            </td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- User Row 2 -->
+<tr class="group hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img class="w-11 h-11 rounded-full bg-surface-container" data-alt="User profile avatar 78" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaVCQ2wNwqu1bfsfkYxyxJ9IMi67KkE37PUnr2cuXtRC-76rpFH0fg-erMaV9-sANwPGPU3QvMcbOuqMasIwHuzE-zt1vocixbESTWfbeqnGH0v0FdUUHFwdvKvK7TKApjsyCfSy0gB7An6vdc4KGzFHiFhRwlSO29jSsi7psdIgAhnKn0nlLOpaPBwb404ECQi5BH0VOlN8k7EtJcIwX8CXKaBPNmDg1eRWVYqf9oExDsIyFeAAMWIgeCX1p8vKrVBC_vEP-3C5w"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 bg-secondary rounded-full border-2 border-white"></span>
+</div>
+<div>
+<p class="font-bold text-primary">Sophie Durand</p>
+<p class="text-xs text-on-surface-variant">Membre depuis Mar 2023</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm text-on-surface-variant">s.durand@forest.org</td>
+<td class="px-6 py-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-primary-container/10 text-primary text-xs font-bold rounded-lg border-l-4 border-primary">
+                                    Admin
+                                </div>
+</td>
+<td class="px-6 py-6 text-center">
+<span class="font-bold text-primary">4,890</span>
+</td>
+<td class="px-6 py-6 text-xs text-on-surface-variant">
+                                En ligne
+                            </td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- User Row 3 -->
+<tr class="group hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img class="w-11 h-11 rounded-full bg-surface-container" data-alt="User profile avatar 12" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt3qdAkR8IJxOhAD0j1rdPoQllbtKOhHryxzHCkqNv_LVQILjw-68jsZQM1c0UlVWzoHdB32wC8mTcPwTPxPI_bQyKnDxfSnTEz_XGxzh1VlTkGHNUXwrHpkXnyTmlgxnKkPYys325e5_NxBaJ3W5pUaNJkeCFLuYAe82qm_XQmtGM2N5f2mmeG3CEP0aHs5k1v73IIHBJkbnfnhZcjYLlqI3Mc9cjOaVhVPxrBGesWNyMLp-7hSWnEWE2aRpI86jQrLBXQ3p9AMw"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 bg-surface-dim rounded-full border-2 border-white"></span>
+</div>
+<div>
+<p class="font-bold text-primary">Léa Petit</p>
+<p class="text-xs text-on-surface-variant">Membre depuis Fév 2024</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm text-on-surface-variant">lea.petit@ecolo.fr</td>
+<td class="px-6 py-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-tertiary-fixed/30 text-tertiary text-xs font-bold rounded-lg border-l-4 border-tertiary">
+                                    Modérateur
+                                </div>
+</td>
+<td class="px-6 py-6 text-center">
+<span class="font-bold text-primary">850</span>
+</td>
+<td class="px-6 py-6 text-xs text-on-surface-variant">
+                                Hier, 14:20
+                            </td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- User Row 4 -->
+<tr class="group hover:bg-surface-container-low/30 transition-colors">
+<td class="px-8 py-6">
+<div class="flex items-center gap-4">
+<div class="relative">
+<img class="w-11 h-11 rounded-full bg-surface-container" data-alt="User profile avatar 56" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkBB1f3P5lcmhx327vVTOP8RCBD8hBuMx3c-rGDEIc2OJ6kn0J3ivMmff2AuqGADmV2ZfuTYy0NeXozEAA9pjdw25FjCkTr8UbWw2kHBogrAc5CeW58t3YZHLIMTgaCttWheTmxg_hfivjgQb0xjIpxevjYzNHzv_knrmsJ11nLpSeA8HDlRIFLjf-hmVg44e_pFsyBLHyZWJncURU-XaPLZh4D5emM6N6BcewYTCN0ibs1kstXEHRrBVPZMWv2REH8wH_qi8o9eE"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 bg-secondary rounded-full border-2 border-white"></span>
+</div>
+<div>
+<p class="font-bold text-primary">Thomas Roux</p>
+<p class="text-xs text-on-surface-variant">Membre depuis Oct 2023</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-6 text-sm text-on-surface-variant">t.roux@green.com</td>
+<td class="px-6 py-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container/30 text-on-secondary-container text-xs font-bold rounded-lg border-l-4 border-secondary">
+                                    Eco-Guerrier
+                                </div>
+</td>
+<td class="px-6 py-6 text-center">
+<span class="font-bold text-primary">2,100</span>
+</td>
+<td class="px-6 py-6 text-xs text-on-surface-variant">
+                                Il y a 2h
+                            </td>
+<td class="px-8 py-6 text-right">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="px-8 py-6 flex items-center justify-between bg-surface-container-low/20">
+<p class="text-xs text-on-surface-variant font-medium">Affichage de <span class="text-primary font-bold">1-4</span> sur <span class="text-primary font-bold">48</span> utilisateurs</p>
+<div class="flex items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface-variant hover:bg-surface-variant transition-colors disabled:opacity-30" disabled="">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-primary text-white font-bold shadow-md">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container transition-colors font-bold">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container transition-colors font-bold">3</button>
+<div class="px-2 text-on-surface-variant">...</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container transition-colors font-bold">12</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-xl bg-surface-container-high text-on-surface-variant hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Secondary Information Section -->
+<div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container p-6 rounded-2xl">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-on-secondary-fixed">shield_person</span>
+</div>
+<h4 class="font-bold text-primary mb-2">Sécurité du Compte</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">Assurez-vous que tous les administrateurs ont activé l'authentification à deux facteurs pour protéger les données.</p>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-on-primary-fixed">verified_user</span>
+</div>
+<h4 class="font-bold text-primary mb-2">Vérification de Profil</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">Les Eco-Guerriers avec plus de 10,000 points sont éligibles au badge de certification "Gardien".</p>
+</div>
+<div class="bg-surface-container p-6 rounded-2xl">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-on-secondary-container">history_edu</span>
+</div>
+<h4 class="font-bold text-primary mb-2">Logs d'Activité</h4>
+<p class="text-xs text-on-surface-variant leading-relaxed">Toutes les modifications de rôle sont enregistrées dans le journal d'audit pour garantir la transparence.</p>
+</div>
+</div>
+</main>
+</body></html>

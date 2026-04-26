@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>How It Works - EcoRecycle</title>
+<!-- Tailwind CSS CDN with plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts for a clean, educational look -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Lexend:wght@400;600;800&amp;display=swap" rel="stylesheet"/>
+<style data-purpose="typography">
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, .brand-font {
+      font-family: 'Lexend', sans-serif;
+    }
+  </style>
+<style data-purpose="custom-animations">
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+    .step-card:hover .step-icon {
+      transform: scale(1.1);
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+<!-- BEGIN: Navigation -->
+<nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between h-16 items-center">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-emerald-600 rounded-lg flex items-center justify-center text-white font-bold">E</div>
+<span class="text-xl font-bold text-emerald-800 tracking-tight">EcoRecycle</span>
+</div>
+<div class="hidden md:flex space-x-8 font-medium text-slate-600">
+<a class="hover:text-emerald-600 transition-colors" href="#">Home</a>
+<a class="text-emerald-600 border-b-2 border-emerald-600" href="#">How It Works</a>
+<a class="hover:text-emerald-600 transition-colors" href="#">Community</a>
+<a class="hover:text-emerald-600 transition-colors" href="#">AI Scanner</a>
+</div>
+<button class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2 rounded-full font-semibold transition-all">
+          Get Started
+        </button>
+</div>
+</div>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: Hero Section -->
+<header class="relative py-20 bg-emerald-900 overflow-hidden" data-purpose="hero-section">
+<!-- Abstract background shapes -->
+<div class="absolute top-0 right-0 w-1/3 h-full bg-emerald-800 skew-x-12 translate-x-1/2 opacity-50"></div>
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-700 rounded-full blur-3xl opacity-30"></div>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center lg:text-left">
+<div class="grid lg:grid-cols-2 gap-12 items-center">
+<div>
+<span class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wider text-emerald-300 uppercase bg-emerald-800/50 rounded-full border border-emerald-700">
+            Our Process
+          </span>
+<h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight">
+            Sustainability Made <span class="text-emerald-400">Simple</span>.
+          </h1>
+<p class="text-xl text-emerald-100 mb-8 max-w-xl leading-relaxed">
+            Discover how EcoRecycle uses cutting-edge AI to turn the confusion of waste sorting into meaningful planetary impact.
+          </p>
+<div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+<button class="bg-white text-emerald-900 px-8 py-3 rounded-xl font-bold hover:bg-emerald-50 transition-colors shadow-lg shadow-emerald-950/20">
+              Try the Scanner
+            </button>
+<button class="border border-emerald-400 text-emerald-400 px-8 py-3 rounded-xl font-bold hover:bg-emerald-800 transition-colors">
+              Watch Demo
+            </button>
+</div>
+</div>
+<div class="hidden lg:block relative">
+<!-- Illustration representing the 3 steps -->
+<div class="relative w-full h-[400px] flex items-center justify-center">
+<div class="absolute w-64 h-64 bg-emerald-400/20 rounded-full animate-pulse"></div>
+<img alt="Process Diagram" class="rounded-3xl shadow-2xl relative z-10 animate-float border-4 border-emerald-700/50" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAlunW1iQ4Ti7eZnmr7b1rJT_7ha2mj-NXp7ay0P4P1FoRoQ-lz04DQXxZsIKHov15889p7llc1XcgPZ4J2tiCmspHU-04fT9oXoZlxLZ9OAFwpLq6n0A_WJdL0t66NKQTeykCDc__vit1bHHqTKnA-60eDzdcY184uaKy5uFP6RKwghA2hg2ODj702rOOsXvkbLElHQsL8KiUrtExqOf-M62Tv2hLcFBn_7mJiG1E9865EiG-ixnZ7Whijb4Xl5ArUJvcwSxv0qk"/>
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- END: Hero Section -->
+<main>
+<!-- BEGIN: The Three Steps Section -->
+<section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" data-purpose="process-steps">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-slate-800 mb-4">Your Journey to Zero Waste</h2>
+<p class="text-slate-600 max-w-2xl mx-auto">Three simple steps to ensure every piece of waste ends up in the right place, or finds a brand new purpose.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-12 relative">
+<!-- Connecting Line (Desktop Only) -->
+<div class="hidden md:block absolute top-24 left-1/4 right-1/4 h-0.5 border-t-2 border-dashed border-emerald-200 -z-10"></div>
+<!-- Step 1: Scan -->
+<div class="step-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center flex flex-col items-center">
+<div class="step-icon w-20 h-20 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center mb-6 text-3xl shadow-inner">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+<path d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-4">STEP 01</span>
+<h3 class="text-2xl font-bold text-slate-800 mb-4">Scan</h3>
+<p class="text-slate-600 leading-relaxed">
+            Open the EcoRecycle app and snap a photo of your item. Our AI instantly identifies the material, whether it's mixed plastics, organic waste, or rare metals.
+          </p>
+</div>
+<!-- Step 2: Analyze -->
+<div class="step-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center flex flex-col items-center">
+<div class="step-icon w-20 h-20 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center mb-6 text-3xl shadow-inner">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-4">STEP 02</span>
+<h3 class="text-2xl font-bold text-slate-800 mb-4">Analyze</h3>
+<p class="text-slate-600 leading-relaxed">
+            Get personalized instructions based on your local regulations. We'll show you the nearest drop-off point or suggest creative DIY upcycling projects.
+          </p>
+</div>
+<!-- Step 3: Impact -->
+<div class="step-card bg-white p-8 rounded-3xl shadow-sm border border-slate-100 text-center flex flex-col items-center">
+<div class="step-icon w-20 h-20 bg-emerald-100 text-emerald-600 rounded-2xl flex items-center justify-center mb-6 text-3xl shadow-inner">
+<svg class="w-10 h-10" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</div>
+<span class="bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-4">STEP 03</span>
+<h3 class="text-2xl font-bold text-slate-800 mb-4">Impact</h3>
+<p class="text-slate-600 leading-relaxed">
+            Log your contribution to see your personal CO2 savings. Track community goals and see how your collective efforts are making a global difference.
+          </p>
+</div>
+</div>
+</section>
+<!-- END: The Three Steps Section -->
+<!-- BEGIN: Technology Section -->
+<section class="bg-slate-900 py-24 text-white overflow-hidden" data-purpose="technology-explanation">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1 relative">
+<!-- Mockup of AI Processing -->
+<div class="bg-emerald-950/40 p-1 border border-emerald-500/30 rounded-2xl">
+<img alt="AI Neural Network Visualization" class="w-full rounded-xl opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg0-PMvUukJLTfO43iMx4pBB4JS4e7WvQu67_GF-cW0GhLGAZJLjMnkl05U7PAd99TxFY5beiHLJ0uFMY41AjYga78HLh2brVvzXiwgI-An1VKH6ZekGlsJW8bfMawU1zvUOPC1I_XSheCf1Cy1YBXee2cU6UlYHMrBBOzy8pvPRMDviMf2YUD-W9CORWs3cVmdEPWjyJC8dw7koZ3FZ8LIoJUpOwy6dCdR9eBidzfENcHyRBnAy1FtmxmkySQ5PUFApjoj7uKDg4"/>
+</div>
+<!-- Decorative technical overlay -->
+<div class="absolute -top-4 -right-4 bg-emerald-500 text-emerald-950 px-4 py-2 rounded font-mono text-xs font-bold shadow-xl">
+              ID: 849-Plastic-HDPE
+            </div>
+<div class="absolute -bottom-4 -left-4 bg-emerald-500 text-emerald-950 px-4 py-2 rounded font-mono text-xs font-bold shadow-xl">
+              CONFIDENCE: 98.4%
+            </div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="text-3xl md:text-4xl font-bold mb-6">The Brain Behind the Bin</h2>
+<p class="text-slate-400 mb-8 text-lg">
+              Our proprietary Computer Vision engine is trained on over 5 million waste-related images, allowing it to differentiate between complex materials that often confuse humans.
+            </p>
+<ul class="space-y-6">
+<li class="flex gap-4">
+<div class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-emerald-400"></div>
+</div>
+<div>
+<h4 class="font-bold text-emerald-400">Deep Learning Recognition</h4>
+<p class="text-slate-400 text-sm">Convolutional Neural Networks (CNN) identify texture, shape, and opacity to categorize waste with high precision.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-emerald-400"></div>
+</div>
+<div>
+<h4 class="font-bold text-emerald-400">Geo-Context Awareness</h4>
+<p class="text-slate-400 text-sm">Our AI cross-references the scanned item with a global database of regional recycling capabilities and laws.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<div class="mt-1 flex-shrink-0 w-6 h-6 rounded-full bg-emerald-500/20 flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-emerald-400"></div>
+</div>
+<div>
+<h4 class="font-bold text-emerald-400">Continuous Learning</h4>
+<p class="text-slate-400 text-sm">Every scan improves the model's accuracy, making the system smarter for every member of the community.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Technology Section -->
+<!-- BEGIN: Stats Section -->
+<section class="py-24 bg-white" data-purpose="impact-stats">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="bg-emerald-50 rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden">
+<div class="relative z-10">
+<h2 class="text-3xl font-bold text-slate-800 mb-12 tracking-tight">Real People, Real Impact</h2>
+<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<div>
+<div class="text-4xl font-extrabold text-emerald-700 mb-2">2.4M</div>
+<div class="text-slate-600 font-medium">Items Scanned</div>
+</div>
+<div>
+<div class="text-4xl font-extrabold text-emerald-700 mb-2">150+</div>
+<div class="text-slate-600 font-medium">Cities Supported</div>
+</div>
+<div>
+<div class="text-4xl font-extrabold text-emerald-700 mb-2">12K</div>
+<div class="text-slate-600 font-medium">Trees Saved</div>
+</div>
+<div>
+<div class="text-4xl font-extrabold text-emerald-700 mb-2">94%</div>
+<div class="text-slate-600 font-medium">Sorting Accuracy</div>
+</div>
+</div>
+<div class="mt-16">
+<a class="inline-flex items-center gap-2 text-emerald-700 font-bold hover:gap-4 transition-all" href="#">
+                View Global Leaderboard 
+                <svg class="h-5 w-5" fill="currentColor" viewbox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" fill-rule="evenodd"></path>
+</svg>
+</a>
+</div>
+</div>
+<!-- Decorative leaf patterns -->
+<div class="absolute bottom-0 right-0 p-8 opacity-10 pointer-events-none">
+<svg class="w-32 h-32 text-emerald-900" fill="currentColor" viewbox="0 0 24 24"><path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8.12,20C11,20 14.27,15.5 17,12C18,11.28 20,10 21,9C21,8 19,7 17,8M12.5,2C10.5,2 8.5,3 8.5,4C8.5,5 9.5,7 11.5,7C13.5,7 15.5,6 15.5,5C15.5,4 14.5,2 12.5,2Z"></path></svg>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Stats Section -->
+<!-- BEGIN: CTA Section -->
+<section class="py-20 text-center">
+<div class="max-w-2xl mx-auto px-4">
+<h2 class="text-4xl font-bold text-slate-800 mb-6 leading-tight">Ready to make a difference?</h2>
+<p class="text-slate-600 mb-10 text-lg">Join 500,000+ eco-warriors and start your recycling journey today. Download the app or try our web-based scanner.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-emerald-600 text-white px-10 py-4 rounded-2xl font-bold text-lg hover:bg-emerald-700 transition-all shadow-xl shadow-emerald-200">Download App</button>
+<button class="bg-white text-slate-800 border-2 border-slate-200 px-10 py-4 rounded-2xl font-bold text-lg hover:bg-slate-50 transition-all">Learn More</button>
+</div>
+</div>
+</section>
+<!-- END: CTA Section -->
+</main>
+<!-- BEGIN: Footer -->
+<footer class="bg-slate-50 border-t border-slate-200 pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-2 md:col-span-1">
+<div class="flex items-center gap-2 mb-6">
+<div class="w-6 h-6 bg-emerald-600 rounded flex items-center justify-center text-white font-bold text-xs">E</div>
+<span class="text-lg font-bold text-emerald-800 tracking-tight">EcoRecycle</span>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed">
+            Revolutionizing how the world manages waste through technology and community action.
+          </p>
+</div>
+<div>
+<h5 class="font-bold text-slate-800 mb-4">Product</h5>
+<ul class="space-y-2 text-slate-600 text-sm">
+<li><a class="hover:text-emerald-600" href="#">AI Scanner</a></li>
+<li><a class="hover:text-emerald-600" href="#">Disposal Guide</a></li>
+<li><a class="hover:text-emerald-600" href="#">Upcycle Ideas</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-800 mb-4">Company</h5>
+<ul class="space-y-2 text-slate-600 text-sm">
+<li><a class="hover:text-emerald-600" href="#">About Us</a></li>
+<li><a class="hover:text-emerald-600" href="#">Careers</a></li>
+<li><a class="hover:text-emerald-600" href="#">Press Kit</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-bold text-slate-800 mb-4">Support</h5>
+<ul class="space-y-2 text-slate-600 text-sm">
+<li><a class="hover:text-emerald-600" href="#">Help Center</a></li>
+<li><a class="hover:text-emerald-600" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-emerald-600" href="#">Terms</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-200 pt-8 flex flex-col md:row items-center justify-between gap-4">
+<p class="text-slate-500 text-xs">© 2023 EcoRecycle Technologies Inc. All rights reserved.</p>
+<div class="flex gap-6 text-slate-400">
+<!-- Social Icons Placeholders -->
+<a class="hover:text-emerald-600" href="#"><span class="sr-only">Twitter</span><svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg></a>
+<a class="hover:text-emerald-600" href="#"><span class="sr-only">Instagram</span><svg class="w-5 h-5" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a>
+</div>
+</div>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html><!-- MISSING_IMAGES:
+- Interactive process diagram placeholder showing the 3 steps visually
+- AI Vision neural network mockup visualization
+-->

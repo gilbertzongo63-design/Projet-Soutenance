@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecycle Community</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#15803d",
+                        "background-light": "#f0f4f0",
+                        "background-dark": "#060a06",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 border-b border-primary/10 justify-between sticky top-0 z-50">
+<div class="text-primary flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Eco Community</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-xl h-12 bg-transparent text-primary p-0">
+<span class="material-symbols-outlined text-2xl">notifications</span>
+</button>
+</div>
+</div>
+<!-- Tabs -->
+<div class="bg-background-light dark:bg-background-dark sticky top-[65px] z-40">
+<div class="flex border-b border-primary/10 px-4 justify-between">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-primary pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold">Leaderboard</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold">Challenges</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-500 dark:text-slate-400 pb-[13px] pt-4 flex-1" href="#">
+<p class="text-sm font-bold">Feed</p>
+</a>
+</div>
+</div>
+<main class="flex-1 pb-24">
+<!-- Leaderboard Section -->
+<section class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold">Top Eco-Warriors</h2>
+<span class="text-primary text-sm font-semibold cursor-pointer">View All</span>
+</div>
+<!-- Toggle Switch -->
+<div class="flex mb-6">
+<div class="flex h-11 flex-1 items-center justify-center rounded-xl bg-primary/10 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-primary has-[:checked]:shadow-sm text-slate-600 dark:text-slate-300 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-bold transition-all">
+<span class="truncate">Global</span>
+<input class="hidden" name="leaderboard-scope" type="radio" value="Global"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-primary has-[:checked]:shadow-sm text-slate-600 dark:text-slate-300 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-bold transition-all">
+<span class="truncate">Local</span>
+<input checked="" class="hidden" name="leaderboard-scope" type="radio" value="Local"/>
+</label>
+</div>
+</div>
+<!-- Leaderboard List -->
+<div class="space-y-3">
+<!-- Top 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-primary/5 p-4 rounded-xl border border-primary/5">
+<span class="font-bold text-lg text-primary w-6">1</span>
+<img class="w-12 h-12 rounded-full object-cover border-2 border-primary/20" data-alt="Profile picture of a smiling man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-wa84uw7XqhhzIfzyjx26ewwneMMl7bP6ax3MHxa9TjySG0NJGSitJHTscORiTU08IqA7BWYhDsfd_wITUADRhPQrZ2H9r1lYccceZE6U2MilZwqMURXx2_PMNrf55r2KJCsD6NwaaQt9QfvRBzlh-porDIaPzY3M3WMrj16RbMGwQQ9NfZNumFcC-sjUsmyqtwsMZi-NKjCJTlf1qAHm3XwYpVKmaQBWJoxByCLDZg2aVsqTrMUlNBxmgvoawXo_e8cD8UHhQaQ"/>
+<div class="flex-1">
+<p class="font-bold text-slate-900 dark:text-slate-100">David Chen</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">1,240 kg recycled</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">4,850</p>
+<p class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Points</p>
+</div>
+</div>
+<!-- Top 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-primary/5 p-4 rounded-xl border border-primary/5">
+<span class="font-bold text-lg text-slate-400 w-6">2</span>
+<img class="w-12 h-12 rounded-full object-cover border-2 border-primary/20" data-alt="Profile picture of a professional woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCntraj4f_xaHiWKtM4JlNzKezsNqvp8QElTLto7BKgsi26s3Ra5aqSPEt0n0_D4ySToYq2MPiOXXwQuGkdNcOkEFGBoEsw8wymygZFOPZC2bCbpi4Kgl8G5SscCM_dpU_b1wwfFLZ6FFH2T8bpl-p3xSI8BxNFfasMLSDGmBLVfuPoEYq5bIVGyk44S2TdbOjDo7ewh5V4VcNv3Fvi_phYCPrEFbsSqcbllowJlIRaanwMEb3ZaahLFpPGQigRTjPMSFGQFtMrwxY"/>
+<div class="flex-1">
+<p class="font-bold text-slate-900 dark:text-slate-100">Sarah Jenkins</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">980 kg recycled</p>
+</div>
+<div class="text-right">
+<p class="text-primary font-bold">4,120</p>
+<p class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Points</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Challenges Section -->
+<section class="px-4 py-6 bg-primary/5">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold">Upcycling Challenges</h2>
+<span class="text-primary text-sm font-semibold cursor-pointer">Explore</span>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<!-- Challenge Card 1 -->
+<div class="min-w-[280px] bg-white dark:bg-slate-900 rounded-xl shadow-sm overflow-hidden border border-primary/10">
+<div class="h-32 bg-cover bg-center" data-alt="Artistic upcycled plastic bottle planters" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA3queqaWwIWUwqEUTGzPeGpA9ksx5eFht1NqjkAiuzwb2hjxeGlO7wEqs0lg9QORx_IpIaaYDbbdHoRWnHoliId7x1ShaRVEwqaZSpu0e_9_0SsAekSRZO_25sz_dtQNjiS7ZvIY4NRFXRKtS0MS5Xp0wCurSM25Y1vYaWRD6D6K89-_ZHdSFIIiiS3GJJHK3oZnQpIJtYJ6sy5oD8ix_raOq1rqzL45fkqDabF--4PjtZlx5jgJlejlP6DkcbU_3N7TsCORFOJXA')"></div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-1 rounded uppercase">7 Days Left</span>
+<span class="text-xs font-bold text-slate-400">1.2k Joined</span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 mb-1">Bottle to Planter</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Turn your old plastic bottles into beautiful indoor herb gardens.</p>
+<button class="w-full bg-primary text-white font-bold py-2 rounded-lg text-sm">Join Challenge</button>
+</div>
+</div>
+<!-- Challenge Card 2 -->
+<div class="min-w-[280px] bg-white dark:bg-slate-900 rounded-xl shadow-sm overflow-hidden border border-primary/10">
+<div class="h-32 bg-cover bg-center" data-alt="Woven baskets made from recycled fabric scraps" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDtzzEzyCyEWtBU4OgmbaZBYVPVTF8qjQQmdLewTzCq-Of0DjU5T_874ZYYsip74QGhFimQkM38hxH-DixlOy_joGEpWVrVZ5kcXuObvJbZDLziCwYdVzp6Y_-rYDUqgSM3n_0lLyIuoLwFVFqZowr6B6GrecjCxpP4T60MakWhqCtgpnIAzXZSKpX8SJ_E5NZKFdYxMMxQSzFOEaQhyIvc66oQkgsaSBVtmO9ZklCXI5GKPRrz-KAkldLDPQeWCKLQmHpF87XfLLQ')"></div>
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-1 rounded uppercase">Active</span>
+<span class="text-xs font-bold text-slate-400">850 Joined</span>
+</div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100 mb-1">Fabric Transformation</h3>
+<p class="text-xs text-slate-500 dark:text-slate-400 mb-4 line-clamp-2">Create useful household items from old clothing scraps.</p>
+<button class="w-full bg-primary/20 text-primary font-bold py-2 rounded-lg text-sm">Joined</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Feed Section -->
+<section class="px-4 py-6">
+<h2 class="text-slate-900 dark:text-slate-100 text-xl font-bold mb-4">Community Wins</h2>
+<!-- Post 1 -->
+<div class="mb-6 bg-white dark:bg-primary/5 rounded-xl p-4 border border-primary/5">
+<div class="flex items-center gap-3 mb-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Portrait of a young man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB22QXb02gsFfhvNuazka1LSX9mU3MNeoEDiYHDnWpapN-SamHqxWTOhnxNUNEaOvNSEXU1BBuV8pG8BvBfDvKnlMkiGzP71Hfqw_pxGNlpPKE0LxgjXa0qZEzVoQ8rkD-NSwnD_orYkwZEgIHLRilMFVo4BGTv7D8iTkvjifSwfVlsgyDNpk5H90rnIRGQIX1S6StX4FV9sdCEFXieqFjphKJoi1W2SSirbEZiNzaNIxJ3bWa5WHvj_RpTd6Nqs5_iI_3MGUi2Kzk"/>
+<div>
+<p class="font-bold text-sm text-slate-900 dark:text-slate-100">Marcus Wright</p>
+<p class="text-[10px] text-slate-400 font-medium">2 hours ago</p>
+</div>
+<button class="ml-auto text-slate-400"><span class="material-symbols-outlined">more_horiz</span></button>
+</div>
+<p class="text-sm text-slate-700 dark:text-slate-300 mb-3">Finally finished sorting 15kg of mixed recyclables today! Feels great to clear out the garage sustainably. 🌿 #EcoWarrior #ZeroWaste</p>
+<div class="rounded-lg overflow-hidden mb-3">
+<img class="w-full h-48 object-cover" data-alt="Neatly sorted recycling bins with glass and paper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeKkFWPWVC71mKJGbUTBHmh6_IZBX7EXIIR2SpZy4tCoftW5GA7ngD-YfcYNP97CKYSu04EXndZLgLlb8G_mYHZPZl_28VH6hqr-oOADs-VugA_pmv7vHKTSGu1q4FNYBFtBo9dsy5DHdewnJLHgfWLEyltRp0bhTuEaiHDaLmFHC5GaprpZqtoW_8P-9LCk5Rw87TGID1i53nD-YyoLz1iXyB-SqY0W58tkSChtHEAKMc50P-pelDlAzaozvJs39SZyDjZ--C2zA"/>
+</div>
+<div class="flex items-center gap-6">
+<button class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 group">
+<span class="material-symbols-outlined text-xl group-hover:text-primary">thumb_up</span>
+<span class="text-xs font-bold">128</span>
+</button>
+<button class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 group">
+<span class="material-symbols-outlined text-xl group-hover:text-primary">chat_bubble</span>
+<span class="text-xs font-bold">24</span>
+</button>
+<button class="flex items-center gap-1.5 text-slate-500 dark:text-slate-400 group">
+<span class="material-symbols-outlined text-xl group-hover:text-primary">share</span>
+<span class="text-xs font-bold">Share</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-50 flex border-t border-primary/10 bg-background-light dark:bg-background-dark px-4 pb-6 pt-3 shadow-lg">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">map</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Map</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-icon">group</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Community</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

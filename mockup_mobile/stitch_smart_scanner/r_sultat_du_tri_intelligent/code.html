@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoSort AI - Résultat du Scan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "secondary-fixed": "#a3f69c",
+                "on-error-container": "#93000a",
+                "surface-bright": "#f8faf8",
+                "on-surface": "#191c1b",
+                "tertiary-fixed-dim": "#ffb2bd",
+                "primary-container": "#1e5631",
+                "on-tertiary-container": "#faa5b2",
+                "on-secondary-container": "#217128",
+                "on-secondary": "#ffffff",
+                "error": "#ba1a1a",
+                "on-tertiary-fixed-variant": "#71333f",
+                "surface-container-low": "#f2f4f2",
+                "primary-fixed": "#b5f1bf",
+                "outline": "#717970",
+                "inverse-on-surface": "#eff1ef",
+                "surface-variant": "#e1e3e1",
+                "error-container": "#ffdad6",
+                "inverse-surface": "#2e3130",
+                "outline-variant": "#c0c9be",
+                "on-primary-fixed-variant": "#18512c",
+                "on-primary-fixed": "#00210c",
+                "on-tertiary-fixed": "#3a0815",
+                "on-secondary-fixed": "#002204",
+                "surface-container-lowest": "#ffffff",
+                "on-surface-variant": "#414941",
+                "inverse-primary": "#99d4a4",
+                "tertiary-fixed": "#ffd9dd",
+                "surface-dim": "#d8dad9",
+                "surface-container-high": "#e6e9e7",
+                "primary-fixed-dim": "#99d4a4",
+                "surface-tint": "#326942",
+                "primary": "#003e1c",
+                "surface-container-highest": "#e1e3e1",
+                "secondary-fixed-dim": "#88d982",
+                "background": "#f8faf8",
+                "on-primary-container": "#8fca9b",
+                "on-tertiary": "#ffffff",
+                "on-error": "#ffffff",
+                "surface": "#f8faf8",
+                "on-background": "#191c1b",
+                "tertiary-container": "#773844",
+                "on-secondary-fixed-variant": "#005312",
+                "on-primary": "#ffffff",
+                "tertiary": "#5b222e",
+                "secondary-container": "#a0f399",
+                "secondary": "#1b6d24",
+                "surface-container": "#eceeec"
+              },
+              fontFamily: {
+                "headline": ["Manrope"],
+                "body": ["Inter"],
+                "label": ["Inter"]
+              },
+              borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-header {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .bento-shadow {
+            box-shadow: 0px 12px 32px rgba(25, 28, 27, 0.06);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 glass-header shadow-sm">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-900 text-2xl" data-icon="eco">eco</span>
+<h1 class="font-headline font-extrabold text-lg tracking-tight text-emerald-900">EcoSort AI</h1>
+</div>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container">
+<img alt="Avatar" data-alt="Professional headshot of a smiling man with clean background in soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATtsxHhumEk5juxLAlh-JosVatGQRYtCikbhxhY9bhQ232mAdqV7fPHQysKUKqFeKQMHuZh4WGGOyBoOzmWyYNrr-czaSbZziAavPfffPIXNpPTmFfYWYOEjizscIxi4ylObRq49pTLqfuxa554BRYNbA0MlvZMCIddsIwAZiM_7A7F9fNFkC4GFnoYQ1JcI64_pRpb5c0oB-7oAbQAbZ5ZBf6p8m20cw3KVONBpl3DynuIxrHG11Kwf5z0a_C9uO82qNfARF9Da8"/>
+</div>
+</div>
+<div class="bg-zinc-100/50 h-px w-full"></div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto space-y-8">
+<!-- Section 1: Décision du Système -->
+<section class="relative">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<span class="font-headline font-bold text-sm uppercase tracking-widest text-on-surface-variant">Analyse Terminée</span>
+<div class="flex items-center gap-1.5 px-3 py-1 bg-secondary-container/30 text-secondary font-bold text-xs rounded-full">
+<span class="material-symbols-outlined text-sm" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>IA : 98% de confiance</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-[2rem] p-8 bento-shadow flex flex-col items-center text-center gap-6 overflow-hidden relative">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-full -mr-16 -mt-16 blur-3xl"></div>
+<div class="w-24 h-24 rounded-full bg-secondary flex items-center justify-center text-white shadow-lg shadow-secondary/20 scale-110">
+<span class="material-symbols-outlined text-5xl" data-icon="check_circle" style="font-variation-settings: 'FILL' 0; font-weight: 700;">check_circle</span>
+</div>
+<div class="space-y-2">
+<h2 class="font-headline text-3xl font-extrabold text-primary tracking-tight">Recyclable</h2>
+<p class="text-on-surface-variant text-sm">Objet identifié : Bouteille d'eau minérale</p>
+</div>
+<div class="w-full h-48 rounded-2xl overflow-hidden mt-2">
+<img alt="Recycled object" class="w-full h-full object-cover" data-alt="Close-up of a clear plastic water bottle on a clean white surface with soft organic shadows and eco-friendly aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_Mp-BosuOvkVyVgdpPo7Hp_EdvSa1rlzi_SAWAn-qSdFqhuQK3Mn9a1NBAwWQQ9fyrrZvLokCfPYnxjjubkjRLUraMftuEL6A44JjxXzeN8cq_F-UFoO8jiGLvG1aIrkCakXAsEfUAoXrLSxafwKXTn7Xa0EGpru4Uf-O7GfwEJ3FEYzPRxifPacKrVcNDXhVmNVuCkV-1sAAtqnLtAviCxQBJqQhAcVdcZv88fFQiSezBK5xC0_1FBRi0vhWY3IfxfH1uR9mAkY"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2 & 3: Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Bac de Destination Card -->
+<section class="bg-surface-container-low rounded-[2rem] p-6 space-y-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="delete">delete</span>
+<h3 class="font-headline font-bold text-lg">Bac de Destination</h3>
+</div>
+<div class="flex flex-col items-center py-4 bg-yellow-100/50 rounded-2xl gap-3">
+<div class="w-20 h-28 bg-yellow-400 rounded-lg relative shadow-inner">
+<div class="absolute top-2 left-1/2 -translate-x-1/2 w-12 h-2 bg-yellow-600/30 rounded-full"></div>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2">
+<span class="material-symbols-outlined text-yellow-800 opacity-40 text-3xl" data-icon="recycling">recycling</span>
+</div>
+</div>
+<p class="font-bold text-yellow-900">Bac Jaune</p>
+<span class="text-[10px] text-yellow-800/70 font-bold uppercase tracking-tighter">Emballages &amp; Plastiques</span>
+</div>
+</section>
+<!-- Matériau Card -->
+<section class="bg-surface-container rounded-[2rem] p-6 space-y-4 border-l-4 border-secondary">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="info">info</span>
+<h3 class="font-headline font-bold text-lg">Détails du Matériau</h3>
+</div>
+<div class="space-y-3">
+<div class="space-y-1">
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-wide">Type : Plastique PET</p>
+<p class="text-sm text-on-surface leading-relaxed">Le plastique PET (Polyéthylène téréphtalate) est recyclable à 100% s'il est vidé de son contenu.</p>
+</div>
+<div class="pt-2 flex items-start gap-2">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="tips_and_updates">tips_and_updates</span>
+<p class="text-xs italic text-on-surface-variant">Laissez le bouchon sur la bouteille pour faciliter le tri mécanique.</p>
+</div>
+</div>
+</section>
+</div>
+<!-- Buttons Section -->
+<div class="flex flex-col gap-4 pt-4">
+<button class="w-full py-5 px-6 rounded-full bg-gradient-to-br from-primary to-primary-container text-white font-headline font-extrabold text-lg flex items-center justify-center gap-3 shadow-lg active:scale-95 duration-200">
+<span>Valider mon tri</span>
+<div class="flex items-center bg-white/20 px-3 py-1 rounded-full text-sm">
+<span class="material-symbols-outlined text-sm mr-1" data-icon="stars" style="font-variation-settings: 'FILL' 1;">stars</span>
+                    +15 pts
+                </div>
+</button>
+<button class="w-full py-4 text-on-surface-variant font-semibold text-sm flex items-center justify-center gap-2 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-lg" data-icon="report">report</span>
+                Signaler une erreur
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50">
+<div class="bg-white/90 backdrop-blur-xl flex justify-around items-end px-4 pb-6 pt-2 rounded-t-[2rem] shadow-[0_-12px_32px_rgba(25,28,27,0.06)]">
+<div class="flex flex-col items-center justify-center text-zinc-500 p-2 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl p-3 transform -translate-y-2 shadow-lg transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Scanner</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-500 p-2 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="group">group</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Community</span>
+</div>
+<div class="flex flex-col items-center justify-center text-zinc-500 p-2 transition-all duration-300">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-inter text-[10px] font-semibold uppercase tracking-widest">Profile</span>
+</div>
+</div>
+</nav>
+</body></html>

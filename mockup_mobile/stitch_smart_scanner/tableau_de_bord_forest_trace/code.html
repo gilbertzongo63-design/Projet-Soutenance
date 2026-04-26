@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {},
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Public Sans"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-emerald-50/90 dark:bg-emerald-950/90 backdrop-blur-md border-b border-emerald-100 dark:border-emerald-900 shadow-sm flex items-center justify-between px-4 h-16">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-700 dark:text-emerald-400" data-icon="forest">forest</span>
+<h1 class="text-xl font-bold text-emerald-800 dark:text-emerald-200 tracking-tight font-sans">Forest Trace</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-colors active:scale-95 duration-150 text-emerald-600 dark:text-emerald-400">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-emerald-200 dark:bg-emerald-800 flex items-center justify-center overflow-hidden border border-emerald-300 dark:border-emerald-700">
+<img alt="Profil" class="w-full h-full object-cover" data-alt="close-up portrait of a smiling young man in a clean studio setting with soft lighting and neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuEa-f7ducI55RMifaRskVARkMy7rZadmGGHiFR3DA9FdgFatQCwL9KRS8eooHHiNrEGveRJv3tb_5u5PT0nbdagNMlh2jznEjtKXPRSH5wyop1R7gg2WTFUsaHDfS5ERZuEEJ5FVOitnCJI3CfgdIV9lNArEZym0AOGIBB2mYmSPT9MnNcC8YE8UnwK2CdyKdAc4TnXBGjIgmQq_AnPtUWUIK_9u5nREZFKTbPbz-stheDQJHgw6707PWWRDxSOd7MAI3qP7wdao"/>
+</div>
+</div>
+</header>
+<main class="pt-20 px-4 max-w-5xl mx-auto space-y-6">
+<!-- Welcome Section -->
+<section class="mt-4">
+<h2 class="text-2xl font-extrabold text-slate-800 dark:text-slate-100">Bonjour, Marc</h2>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Prêt pour votre impact du jour ?</p>
+</section>
+<!-- Main CTA - Scanner -->
+<section class="relative overflow-hidden rounded-3xl bg-emerald-600 p-8 shadow-xl shadow-emerald-900/10 active:scale-95 transition-transform duration-200">
+<div class="absolute right-[-20px] top-[-20px] opacity-20">
+<span class="material-symbols-outlined text-[180px] text-white" data-icon="center_focus_strong">center_focus_strong</span>
+</div>
+<div class="relative z-10 flex flex-col items-start gap-4">
+<div class="bg-white/20 p-3 rounded-2xl backdrop-blur-md">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="qr_code_scanner">qr_code_scanner</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold text-white mb-1">Scanner un objet</h3>
+<p class="text-emerald-50/80 text-sm max-w-[240px]">Identifiez les matières et recevez vos points d'impact instantanément.</p>
+</div>
+<button class="bg-white text-emerald-700 px-6 py-3 rounded-full font-bold text-sm flex items-center gap-2 mt-2">
+                    Lancer le scan
+                    <span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Impact Bento Grid -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- CO2 Metric -->
+<div class="col-span-1 bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm flex flex-col justify-between aspect-square">
+<div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400">
+<span class="material-symbols-outlined" data-icon="cloud_done">cloud_done</span>
+</div>
+<div>
+<span class="text-3xl font-extrabold block text-slate-800 dark:text-slate-100">12.4</span>
+<span class="text-xs font-medium text-slate-400 dark:text-slate-500 uppercase tracking-widest leading-none">kg CO2 Économisés</span>
+</div>
+</div>
+<!-- Recycling Metric -->
+<div class="col-span-1 bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm flex flex-col justify-between aspect-square">
+<div class="w-10 h-10 rounded-xl bg-orange-50 dark:bg-orange-900/30 flex items-center justify-center text-orange-600 dark:text-orange-400">
+<span class="material-symbols-outlined" data-icon="recycling">recycling</span>
+</div>
+<div>
+<span class="text-3xl font-extrabold block text-slate-800 dark:text-slate-100">84</span>
+<span class="text-xs font-medium text-slate-400 dark:text-slate-500 uppercase tracking-widest leading-none">Objets Recyclés</span>
+</div>
+</div>
+<!-- Trees Progress Bar (Large Span) -->
+<div class="col-span-2 bg-emerald-50 dark:bg-emerald-950/40 p-6 rounded-3xl border border-emerald-100 dark:border-emerald-900 shadow-sm flex flex-col justify-between">
+<div class="flex justify-between items-start">
+<div class="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-900 flex items-center justify-center text-emerald-700 dark:text-emerald-400">
+<span class="material-symbols-outlined" data-icon="park">park</span>
+</div>
+<span class="text-emerald-700 dark:text-emerald-400 font-bold">85%</span>
+</div>
+<div class="mt-4">
+<div class="flex justify-between items-end mb-2">
+<span class="text-sm font-semibold text-emerald-800 dark:text-emerald-200">Arbres plantés</span>
+<span class="text-xs text-emerald-600/70 dark:text-emerald-400/70">17 / 20</span>
+</div>
+<div class="w-full h-3 bg-emerald-200 dark:bg-emerald-900/60 rounded-full overflow-hidden">
+<div class="h-full bg-emerald-500 rounded-full w-[85%]"></div>
+</div>
+<p class="text-[10px] mt-2 text-emerald-700/60 dark:text-emerald-400/60 italic">Plus que 3 objets pour planter votre prochain arbre !</p>
+</div>
+</div>
+</section>
+<!-- Asymmetric Visual Section -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-900 p-1 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm overflow-hidden h-64 relative group">
+<img alt="Nature" class="w-full h-full object-cover rounded-[1.25rem] brightness-75 group-hover:scale-105 transition-transform duration-700" data-alt="serene panoramic view of a thick pine forest shrouded in morning mist with sun rays filtering through branches" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDeWkwRvD7ilmM_Tt5Sn8_SbCVnU8HunpIM7vBJn4E1AOautt8jX8rgh8B618ipI0Tbx-tKpDh4oxMBoCCMiLG2EgO-4dH9HRX8wlhuCZPqAz0kCXzE6EGN8nunouSy7IAO_DxLGwk30BswyT6IcGNLm6oII6aDi4hTwUL7ej258w30YDwtq4uoppRXEZLwrpYGqdu5gCX97GrquPEPXqbYZpYuxg0JJyqi8JHmRA6bHGTf3v9kzeFtRA7sPswdFEuNzvunUPPny0"/>
+<div class="absolute inset-0 p-6 flex flex-col justify-end text-white">
+<span class="text-[10px] uppercase font-bold tracking-widest opacity-80">Communauté</span>
+<h4 class="text-xl font-bold">12,400 arbres déjà plantés par Forest Trace.</h4>
+</div>
+</div>
+<div class="space-y-4">
+<div class="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Classement</p>
+<p class="font-bold text-slate-800 dark:text-slate-100">Top 5% des protecteurs</p>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 p-5 rounded-3xl border border-slate-100 dark:border-slate-800 shadow-sm flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined" data-icon="workspace_premium">workspace_premium</span>
+</div>
+<div>
+<p class="text-xs text-slate-500 font-medium uppercase tracking-wider">Dernier Badge</p>
+<p class="font-bold text-slate-800 dark:text-slate-100">Expert Plastique</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-white dark:bg-slate-950 border-t border-emerald-100 dark:border-slate-800 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] flex justify-around items-center px-6 pb-safe z-50">
+<!-- Home (Active) -->
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200 rounded-xl px-3 py-1.5 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Home</span>
+</a>
+<!-- Scanner -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Scanner</span>
+</a>
+<!-- History -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">History</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Forest Trace - Résultat de tri</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {},
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Public Sans"],
+                    "body": ["Public Sans"],
+                    "label": ["Public Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-slate-50 text-slate-900 antialiased pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-emerald-50/90 dark:bg-emerald-950/90 backdrop-blur-md border-b border-emerald-100 dark:border-emerald-900 shadow-sm">
+<div class="flex items-center justify-between px-4 h-16 w-full max-w-5xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-700 dark:text-emerald-400" data-icon="forest">forest</span>
+<h1 class="text-xl font-bold text-emerald-800 dark:text-emerald-200 tracking-tight">Forest Trace</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-emerald-700 dark:text-emerald-400" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 px-4 max-w-2xl mx-auto">
+<!-- Hero Result Section -->
+<div class="relative overflow-hidden rounded-3xl bg-white shadow-xl shadow-slate-200/50 mb-8">
+<div class="h-48 w-full relative">
+<img alt="Close-up of a greasy, used pizza cardboard box with cheese residues and oil stains on a rustic table" class="w-full h-full object-cover" data-alt="Close-up of a greasy, used pizza cardboard box with cheese residues and oil stains on a rustic table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFzPX_4tsQpYcvl7-4DAC9MH4Kahs1aCB7jCQ6G6NfXQElt5C_EsGbaAiR8c4hqZb1sCLuLLW2NeL4astC8h3hCEkgYOgmmA4yANGR5JtB4dvjcnyRPEPqXHdtx6KWz9aC1ZO30szDtOXqVztdGRuJLp4hy98CfT9zNdJX2qkkui4HBSFekLCFAOmEK2PNd9BPEtI-zHJjGBOGi2QBEFaeJuOVaxqKsYaj3OaxCgM624_eCqEoSyk2Bjx1A3yXnlXbWh1_EnS61y4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-white via-white/20 to-transparent"></div>
+</div>
+<div class="px-6 pb-8 -mt-12 relative z-10">
+<div class="bg-rose-500 text-white w-fit px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-4 shadow-lg shadow-rose-200">
+                    Non-Recyclable
+                </div>
+<h2 class="text-4xl font-extrabold text-slate-900 leading-tight mb-2">NON-RECYCLABLE</h2>
+<p class="text-slate-500 font-medium">Cet objet ne peut pas être traité par la filière classique de recyclage.</p>
+</div>
+</div>
+<!-- Bento Instruction Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<!-- Action Card -->
+<div class="col-span-1 md:col-span-2 bg-slate-900 rounded-3xl p-6 text-white flex items-center justify-between shadow-xl">
+<div>
+<p class="text-slate-400 text-sm font-bold uppercase tracking-wider mb-1">Où le jeter ?</p>
+<h3 class="text-xl font-bold">DÉCHETS MÉNAGERS (BAC NOIR)</h3>
+</div>
+<div class="bg-white/10 p-4 rounded-2xl">
+<span class="material-symbols-outlined text-4xl text-emerald-400" data-icon="delete">delete</span>
+</div>
+</div>
+<!-- Explanation Card -->
+<div class="bg-white rounded-3xl p-6 border border-slate-100 shadow-sm">
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 bg-amber-50 rounded-lg">
+<span class="material-symbols-outlined text-amber-600" data-icon="help">help</span>
+</div>
+<h4 class="font-bold text-slate-800">Pourquoi ?</h4>
+</div>
+<p class="text-slate-600 text-sm leading-relaxed">
+                    Les résidus de nourriture et les <span class="font-bold text-slate-800">taches de graisse</span> (comme sur une boîte à pizza) imprègnent les fibres du carton. Cette contamination rend la séparation des fibres impossible lors du processus de recyclage industriel.
+                </p>
+</div>
+<!-- Alternative Card -->
+<div class="bg-emerald-50 rounded-3xl p-6 border border-emerald-100">
+<div class="flex items-center gap-3 mb-4">
+<div class="p-2 bg-emerald-100 rounded-lg">
+<span class="material-symbols-outlined text-emerald-700" data-icon="eco">eco</span>
+</div>
+<h4 class="font-bold text-emerald-900">Alternative</h4>
+</div>
+<p class="text-emerald-800 text-sm leading-relaxed">
+                    Si le carton est brut et non pelliculé, vous pouvez le découper en petits morceaux pour le <span class="font-bold">compostage</span>. La graisse ne gêne pas le processus naturel de décomposition organique.
+                </p>
+</div>
+</div>
+<!-- Recommendation Section -->
+<div class="bg-white rounded-3xl p-8 border border-slate-100 mb-8 relative overflow-hidden">
+<div class="relative z-10">
+<h4 class="text-lg font-bold text-slate-900 mb-4">Le saviez-vous ?</h4>
+<p class="text-slate-600 text-sm mb-6">Un seul emballage souillé peut contaminer tout un bac de recyclage propre. En cas de doute, privilégiez le bac noir pour éviter de gâcher le tri des autres.</p>
+<button class="bg-slate-100 text-slate-700 px-6 py-3 rounded-xl font-bold text-sm hover:bg-slate-200 transition-colors w-full md:w-auto active:scale-95 duration-150">
+                    Voir les consignes locales
+                </button>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-9xl" data-icon="info">info</span>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-6 pb-safe bg-white dark:bg-slate-950 border-t border-emerald-100 dark:border-slate-800 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] z-50">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200 rounded-xl px-3 py-1.5 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="center_focus_strong" style="font-variation-settings: 'FILL' 1;">center_focus_strong</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {},
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Public Sans"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scanner-reticle {
+            background: linear-gradient(90deg, #10b981 2px, transparent 2px) 0 0,
+                        linear-gradient(90deg, #10b981 2px, transparent 2px) 100% 0,
+                        linear-gradient(180deg, #10b981 2px, transparent 2px) 0 0,
+                        linear-gradient(180deg, #10b981 2px, transparent 2px) 0 100%;
+            background-repeat: no-repeat;
+            background-size: 40px 40px;
+            width: 240px;
+            height: 240px;
+        }
+        .scanner-reticle-br {
+            background: linear-gradient(270deg, #10b981 2px, transparent 2px) 0 100%,
+                        linear-gradient(0deg, #10b981 2px, transparent 2px) 100% 100%;
+            background-repeat: no-repeat;
+            background-size: 40px 40px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-emerald-50 dark:bg-emerald-950 font-body text-slate-900 overflow-hidden">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-emerald-50/90 dark:bg-emerald-950/90 backdrop-blur-md border-b border-emerald-100 dark:border-emerald-900 shadow-sm flex items-center justify-between px-4 h-16">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-700 dark:text-emerald-400" data-icon="forest">forest</span>
+<span class="text-xl font-bold text-emerald-800 dark:text-emerald-200 font-sans tracking-tight">Forest Trace</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-emerald-600 dark:text-emerald-400 hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-colors rounded-full active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Canvas: Camera View -->
+<main class="relative h-screen w-full pt-16 pb-20">
+<!-- Live Camera Feed Simulation -->
+<div class="absolute inset-0 z-0">
+<img alt="Vue de la caméra" class="w-full h-full object-cover" data-alt="Close-up of vibrant green ferns and mossy bark in a dense temperate rainforest with soft dappled sunlight and misty atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASyiNClQjHr8Pyb6AIqsJE8f8jz89JqXIe6a7tt3nDWGr8sPvN9YLgm69vZuYV0Ev1d6BXE5_uVYEGb6D-ZRJ-3A4olutHtLSocG4RNDGM3gobs3-jeZaadVQf1xD-frgYrtcfhW9eA3N7XJWS7Jwh9Z08wSJA-Afp0rm14iY4H4OzOtrW3-BqV3qNkVAK0Z48Io3u3_OCNRxIjc8PDuKYlQwXqRUc47iJyhlWvkvCsVsnvtm7BJ-HkVORfWX09Q0ExgsxVqwOyX8"/>
+<div class="absolute inset-0 bg-black/20"></div>
+</div>
+<!-- UI Overlay -->
+<div class="relative z-10 h-full flex flex-col items-center justify-between py-12 px-6">
+<!-- Controls Top -->
+<div class="w-full flex justify-between items-center px-4">
+<button class="w-12 h-12 flex items-center justify-center bg-white/20 backdrop-blur-xl border border-white/30 rounded-full text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="flashlight_on">flashlight_on</span>
+</button>
+<div class="px-4 py-2 bg-emerald-600/80 backdrop-blur-md rounded-full border border-emerald-400/50 flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></div>
+<span class="text-white text-xs font-bold tracking-widest uppercase">EN DIRECT</span>
+</div>
+<button class="w-12 h-12 flex items-center justify-center bg-white/20 backdrop-blur-xl border border-white/30 rounded-full text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
+</button>
+</div>
+<!-- Central Scanning Reticle -->
+<div class="relative flex items-center justify-center">
+<div class="scanner-reticle relative">
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-full h-[1px] bg-emerald-400/50 shadow-[0_0_15px_rgba(16,185,129,0.5)]"></div>
+</div>
+</div>
+<!-- Identification Tag (Detection Visual) -->
+<div class="absolute -bottom-16 flex flex-col items-center gap-2">
+<div class="flex items-center gap-3 bg-emerald-900/90 backdrop-blur-xl border border-emerald-400/50 rounded-2xl px-6 py-4 shadow-2xl">
+<div class="w-10 h-10 rounded-xl bg-emerald-400/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-emerald-400" data-icon="park">park</span>
+</div>
+<div>
+<p class="text-emerald-400 text-[10px] font-bold uppercase tracking-[0.2em] mb-0.5">Objet Détecté</p>
+<h2 class="text-white font-bold text-lg leading-none">Fougère Aigle</h2>
+</div>
+<div class="ml-4 flex items-center justify-center w-8 h-8 rounded-full bg-emerald-500/20">
+<span class="text-emerald-400 font-bold text-xs">98%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Capture Button Area -->
+<div class="w-full flex flex-col items-center gap-6">
+<p class="text-white/80 text-sm font-medium tracking-wide">Alignez l'espèce végétale pour l'analyser</p>
+<div class="relative group">
+<div class="absolute -inset-4 bg-emerald-500/20 rounded-full blur-xl group-active:scale-125 transition-transform duration-300"></div>
+<button class="relative w-20 h-20 bg-white rounded-full p-1.5 shadow-2xl active:scale-90 transition-transform duration-200">
+<div class="w-full h-full rounded-full border-4 border-slate-900/10 flex items-center justify-center">
+<div class="w-14 h-14 bg-emerald-600 rounded-full"></div>
+</div>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-white dark:bg-slate-950 border-t border-emerald-100 dark:border-slate-800 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] flex justify-around items-center px-6 pb-safe z-50">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200 rounded-xl px-3 py-1.5 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="center_focus_strong" style="font-variation-settings: 'FILL' 1;">center_focus_strong</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

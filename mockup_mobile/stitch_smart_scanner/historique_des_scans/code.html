@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoSort AI - Mes Scans</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#003e1c",
+              "surface-container-high": "#e6e9e7",
+              "surface-container-highest": "#e1e3e1",
+              "on-tertiary-container": "#faa5b2",
+              "on-surface-variant": "#414941",
+              "on-primary": "#ffffff",
+              "tertiary": "#5b222e",
+              "surface": "#f8faf8",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed": "#002204",
+              "outline-variant": "#c0c9be",
+              "primary-fixed-dim": "#99d4a4",
+              "tertiary-container": "#773844",
+              "on-background": "#191c1b",
+              "surface-tint": "#326942",
+              "outline": "#717970",
+              "on-secondary-container": "#217128",
+              "on-secondary": "#ffffff",
+              "on-surface": "#191c1b",
+              "inverse-primary": "#99d4a4",
+              "background": "#f8faf8",
+              "secondary-fixed": "#a3f69c",
+              "secondary": "#1b6d24",
+              "surface-variant": "#e1e3e1",
+              "surface-dim": "#d8dad9",
+              "secondary-fixed-dim": "#88d982",
+              "primary-fixed": "#b5f1bf",
+              "on-error": "#ffffff",
+              "surface-container-low": "#f2f4f2",
+              "on-primary-fixed-variant": "#18512c",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-tertiary-fixed": "#3a0815",
+              "on-primary-container": "#8fca9b",
+              "surface-container": "#eceeec",
+              "secondary-container": "#a0f399",
+              "inverse-on-surface": "#eff1ef",
+              "on-tertiary": "#ffffff",
+              "error": "#ba1a1a",
+              "primary-container": "#1e5631",
+              "surface-container-lowest": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-primary-fixed": "#00210c",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "tertiary-fixed": "#ffd9dd",
+              "surface-bright": "#f8faf8",
+              "inverse-surface": "#2e3130"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0px 12px 32px rgba(25, 28, 27, 0.06);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8faf8;
+            color: #191c1b;
+        }
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-emerald-950/80 backdrop-blur-md shadow-[0px_12px_32px_rgba(25,28,27,0.06)]">
+<div class="flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-900 dark:text-emerald-100" data-icon="eco">eco</span>
+<span class="text-emerald-900 dark:text-emerald-100 font-extrabold tracking-tighter text-lg">EcoSort AI</span>
+</div>
+<div class="flex gap-4">
+<button class="p-2 hover:bg-emerald-100/50 dark:hover:bg-emerald-800/50 transition-colors active:scale-95 duration-200">
+<span class="material-symbols-outlined text-emerald-700/70" data-icon="search">search</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Editorial Header Section -->
+<section class="mb-10">
+<h1 class="text-4xl font-extrabold tracking-tight text-primary mb-2">Mes Scans</h1>
+<p class="text-on-surface-variant leading-relaxed opacity-80">Votre empreinte écologique, documentée avec précision.</p>
+</section>
+<!-- Summary Impact Card -->
+<div class="bg-gradient-to-br from-primary to-primary-container p-8 rounded-3xl text-white editorial-shadow mb-12 relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-sm font-label uppercase tracking-widest opacity-80 mb-1">Impact Global</p>
+<h2 class="text-3xl font-headline font-extrabold mb-6">Total : 45 objets triés</h2>
+<div class="space-y-4">
+<div class="w-full bg-white/10 h-3 rounded-full flex overflow-hidden">
+<div class="h-full bg-secondary-fixed w-[65%]" title="Recyclable"></div>
+<div class="h-full bg-secondary w-[20%]" title="Réutilisé"></div>
+<div class="h-full bg-tertiary-fixed-dim w-[15%]" title="Non-Recyclable"></div>
+</div>
+<div class="flex justify-between text-[11px] font-label font-semibold tracking-wide uppercase">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
+<span>Recyclable (65%)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Réutilisé (20%)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+<span>Gris (15%)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative image overlay -->
+<div class="absolute -right-10 -bottom-10 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[160px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+<!-- History List -->
+<div class="space-y-10">
+<!-- Section: Recent -->
+<div class="relative">
+<div class="flex items-center gap-4 mb-6">
+<h3 class="text-xs font-label font-bold uppercase tracking-[0.2em] text-on-surface-variant">Aujourd'hui</h3>
+<div class="flex-grow h-px bg-outline-variant/15"></div>
+</div>
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="group flex items-center p-5 bg-surface-container-low rounded-2xl hover:bg-surface-container transition-all cursor-pointer">
+<div class="w-14 h-14 rounded-xl overflow-hidden mr-4 bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close-up of a clear plastic PET water bottle on a clean white surface with natural morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6Ea0y2GdY0bLxm8aX5L_xlUTvcmIJdZ8aYk3Of5Tnpl7_9BGVOnWozrun9js6RKA3qpi7NwdMowNVQspq-ar87ZLgY-A3ETUiGvKdjf922LtzOctRvr_xFBALqvsP09plMZJyZrX2U4SW5gfswSra7PV0QPx-65uCJ-nfWKZPM0_4MTCT9xSe_2Q18fH16F-7FjPTdKwJM3llx6jZl2FiUyiSjj1xZxvNY3vEa_RHOnPrmBNj2RP8J8V8E14vBUAiyDzhfhy6KzY"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-on-surface">Bouteille Plastique PET</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-secondary-container/30 text-secondary text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Bac Jaune</span>
+<span class="text-on-surface-variant text-[11px] font-medium">• 14:20</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<!-- Item 2 -->
+<div class="group flex items-center p-5 bg-surface-container-low rounded-2xl hover:bg-surface-container transition-all cursor-pointer border-l-4 border-tertiary/20">
+<div class="w-14 h-14 rounded-xl overflow-hidden mr-4 bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover grayscale opacity-80" data-alt="Dirty cardboard pizza box with food stains on a wooden kitchen table overhead shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtrZo5OUuJ-8NJ6Iy8UPkwIq0tjJsKYWVwF1dWEVh0_xiHjOpTU-onyfMCKJf4JBEV9BgkRjkALmQwfcTTUo_NXGly-NEurgIbU1B9w53nLBTDDC4l6i4PwLKmvY_USNAAUoNJ6pxKs7yk4qNw-aSR2i9Mfkr0gIlBYbVCjFxo_EWlUOQpaYjJrgfRbEcRfTQrmVaxKuU88J2Sc934xuqj5Ci9J7Gauwv5xfpH6iSD8r4lIIXqkeJyXXQ7IJFFseOsYSZ6_PxQgUM"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-on-surface">Boîte Pizza</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-error-container text-error text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Bac Gris</span>
+<span class="text-on-surface-variant text-[11px] font-medium">• 12:05</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-error" data-icon="cancel" style="font-variation-settings: 'FILL' 1;">cancel</span>
+</div>
+</div>
+</div>
+<!-- Section: Earlier -->
+<div class="relative">
+<div class="flex items-center gap-4 mb-6">
+<h3 class="text-xs font-label font-bold uppercase tracking-[0.2em] text-on-surface-variant">Hier</h3>
+<div class="flex-grow h-px bg-outline-variant/15"></div>
+</div>
+<div class="space-y-4">
+<!-- Item 3 -->
+<div class="group flex items-center p-5 bg-surface-container-low rounded-2xl hover:bg-surface-container transition-all cursor-pointer">
+<div class="w-14 h-14 rounded-xl overflow-hidden mr-4 bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Empty glass jar cleaned and sitting on a marble countertop used for bulk food storage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzro7BhXZzYlIxmZKnb6p3zBk4q1XJPDv3IzzsrLgyYuA5UgLyF6eLbMpyKhW9uaAfmZTZsk4mXvNApBSodrF_uRl-0rFAvY0ZXCsk4-5z24PfGuRVZzSSwHC4yCb3Oy-YXHZ4uqPIHa-P85-koVBvW-SIKi4lhVGVwgUD68fxv_bQmbha0sJVdJZ1Y-5IsUCPeU9s-VVBubKTvBOc8E3LNqKdwfOICNmbkRctkOY-iuPnmn8HrcFYTz4aRhBTxCwBX5xNR35qRyo"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-on-surface">Bocal en Verre</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-primary-fixed text-primary text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Réutilisé</span>
+<span class="text-on-surface-variant text-[11px] font-medium">• Hier 18:30</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-blue-600" data-icon="recycling" style="font-variation-settings: 'FILL' 1;">recycling</span>
+</div>
+<!-- Item 4 -->
+<div class="group flex items-center p-5 bg-surface-container-low rounded-2xl hover:bg-surface-container transition-all cursor-pointer">
+<div class="w-14 h-14 rounded-xl overflow-hidden mr-4 bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Single crushed silver aluminum soda can on a soft green textured background studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7DL6n5mwArG8exAQVgJAN-nwldpsBiQhSIFmIyr7nSi2IY1Fxm1sCpI9ox2b2yirSPVPcqcXUMHnTjKk8niKdMvdiQTo-V3Zp51h6XVc2tNo1UoPC6P246iqqWXf5qJRq3Wz5SbskaLKhy8h24QcUBqBNe5AlxYHbdNJeYV4vrRqKeTRjH3uCruBxzZBIsVQUPfT1ORFSEKhEyGXjzRLbJBFLMDkC2Pp2a3lQU2bj2aSKeyDg5hD_jLSOF_odbYf4-z-YIKQuuAc"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-bold text-on-surface">Canette Aluminium</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-secondary-container/30 text-secondary text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-wider">Bac Jaune</span>
+<span class="text-on-surface-variant text-[11px] font-medium">• Hier 15:45</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-secondary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end px-4 pb-6 pt-2 bg-white/80 dark:bg-emerald-950/80 backdrop-blur-md rounded-t-3xl shadow-[0px_-8px_24px_rgba(25,28,27,0.04)] z-50">
+<a class="flex flex-col items-center justify-center text-emerald-800/60 dark:text-emerald-200/60 p-3 hover:text-emerald-900 dark:hover:text-emerald-100 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-inter text-[10px] font-medium uppercase tracking-widest">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-800/60 dark:text-emerald-200/60 p-3 hover:text-emerald-900 dark:hover:text-emerald-100 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="center_focus_weak">center_focus_weak</span>
+<span class="font-inter text-[10px] font-medium uppercase tracking-widest">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-emerald-900 to-emerald-800 dark:from-emerald-600 dark:to-emerald-500 text-white rounded-2xl p-3 shadow-lg -translate-y-1 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="font-inter text-[10px] font-medium uppercase tracking-widest">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-800/60 dark:text-emerald-200/60 p-3 hover:text-emerald-900 dark:hover:text-emerald-100 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-inter text-[10px] font-medium uppercase tracking-widest">Profile</span>
+</a>
+</nav>
+</body></html>

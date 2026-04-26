@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-on-surface": "#eff1ef",
+              "primary-fixed": "#b5f1bf",
+              "on-primary-container": "#8fca9b",
+              "on-secondary-container": "#217128",
+              "outline-variant": "#c0c9be",
+              "on-primary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#ffd9dd",
+              "background": "#f8faf8",
+              "surface-container-high": "#e6e9e7",
+              "surface-container-lowest": "#ffffff",
+              "on-background": "#191c1b",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error-container": "#93000a",
+              "tertiary-container": "#773844",
+              "secondary": "#1b6d24",
+              "surface-container-highest": "#e1e3e1",
+              "surface": "#f8faf8",
+              "on-secondary": "#ffffff",
+              "on-primary-fixed-variant": "#18512c",
+              "inverse-primary": "#99d4a4",
+              "surface-container": "#eceeec",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#faa5b2",
+              "on-surface-variant": "#414941",
+              "surface-container-low": "#f2f4f2",
+              "primary-fixed-dim": "#99d4a4",
+              "secondary-container": "#a0f399",
+              "primary": "#003e1c",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "secondary-fixed-dim": "#88d982",
+              "on-secondary-fixed": "#002204",
+              "surface-dim": "#d8dad9",
+              "surface-variant": "#e1e3e1",
+              "inverse-surface": "#2e3130",
+              "surface-bright": "#f8faf8",
+              "tertiary": "#5b222e",
+              "error": "#ba1a1a",
+              "outline": "#717970",
+              "secondary-fixed": "#a3f69c",
+              "surface-tint": "#326942",
+              "on-tertiary-fixed": "#3a0815",
+              "primary-container": "#1e5631",
+              "on-tertiary-fixed-variant": "#71333f",
+              "on-primary-fixed": "#00210c",
+              "on-surface": "#191c1b"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .glass-header {
+            background: rgba(248, 250, 248, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- SideNavBar -->
+<aside class="fixed left-0 top-0 h-full w-64 z-50 bg-stone-50 dark:bg-stone-900 flex flex-col h-screen py-8 px-4 font-manrope font-semibold text-sm">
+<div class="mb-10 px-4">
+<h2 class="text-2xl font-black text-emerald-950 dark:text-emerald-50 tracking-tight">Admin Tri</h2>
+<p class="text-xs text-stone-500 font-medium mt-1">Système Intelligent</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-stone-500 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Vue d'ensemble</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-stone-500 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Utilisateurs</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-stone-500 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span>Statistiques IA</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-stone-500 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800" href="#">
+<span class="material-symbols-outlined">delete_sweep</span>
+<span>Gestion des Déchets</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all text-emerald-900 dark:text-emerald-100 border-r-4 border-emerald-800 dark:border-emerald-500 bg-emerald-50/50 dark:bg-emerald-900/20 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Paramètres</span>
+</a>
+</nav>
+<div class="pt-8 mt-auto border-t border-stone-200/50 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-stone-500 hover:bg-stone-100 transition-all" href="#">
+<span class="material-symbols-outlined">help</span>
+<span>Aide</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-stone-500 hover:bg-stone-100 transition-all" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span>Déconnexion</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-64 min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 left-64 z-40 h-16 glass-header flex items-center justify-between px-8 shadow-sm">
+<h1 class="text-xl font-bold text-emerald-900 tracking-tight font-headline">Paramètres du Système</h1>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-stone-100 transition-colors">
+<span class="material-symbols-outlined text-stone-600">notifications</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-primary-container flex items-center justify-center text-white overflow-hidden">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="Photo de profil de l'administrateur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGdnrzUtIJQtACI6empfooC4hi0m280GWNWQiXdzxhUMeeQF5H2H0e0z2kJcYVPf7xkuunscWddMCwTi9opH1KhE1mM3_2aNhLCJj0WzYqN2Y3xY1Urh81HOE395X3zPfTaxCOaes8cHlohnmdbRWc6Lwz5cA_7QN5ZkP0RzqQ1c6P2xRRj-vjQTIYhGA19ofg_0DrKtRkPFjPd2hgjelQWxpgmjeQdFyWLl9kuWmCHOJCjZwpmNiMcBg5q9I7G5DBM2r_z8Jzcb8"/>
+</div>
+</div>
+</header>
+<div class="mt-16 p-10 max-w-7xl mx-auto space-y-12">
+<!-- Settings Layout: Bento Grid Style -->
+<div class="grid grid-cols-12 gap-8">
+<!-- Section 1: IA Configuration (Main Focus) -->
+<section class="col-span-12 lg:col-span-8 space-y-6">
+<div class="flex items-center gap-4 mb-2">
+<div class="w-10 h-10 rounded-xl bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div>
+<h2 class="text-2xl font-extrabold text-on-background tracking-tight">Configuration de l'IA</h2>
+<p class="text-sm text-on-surface-variant">Ajustez la précision et les versions du modèle de classification.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-3xl space-y-8">
+<!-- Threshold Slider -->
+<div class="space-y-4">
+<div class="flex justify-between items-end">
+<label class="block text-sm font-semibold text-on-surface tracking-wide uppercase">Seuil de confiance</label>
+<span class="text-2xl font-black text-primary">85%</span>
+</div>
+<input class="w-full h-2 bg-surface-variant rounded-full appearance-none cursor-pointer accent-primary" max="100" min="0" type="range" value="85"/>
+<p class="text-xs text-on-surface-variant italic">Les prédictions sous ce seuil seront envoyées en révision manuelle.</p>
+</div>
+<!-- OCR Version Management -->
+<div class="grid md:grid-cols-2 gap-6">
+<div class="space-y-3">
+<label class="block text-sm font-semibold text-on-surface tracking-wide uppercase">Version du modèle OCR</label>
+<div class="relative">
+<select class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-3 text-sm focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all appearance-none">
+<option>VisionCore-v2.4 (Dernier)</option>
+<option>VisionCore-v2.3</option>
+<option>VisionCore-v2.1 (Stable)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<div class="space-y-3">
+<label class="block text-sm font-semibold text-on-surface tracking-wide uppercase">Mise à jour auto</label>
+<div class="flex items-center justify-between bg-surface-container p-3 rounded-xl">
+<span class="text-sm font-medium">Activer les déploiements stables</span>
+<div class="w-12 h-6 bg-primary rounded-full relative">
+<div class="absolute right-1 top-1 w-4 h-4 bg-white rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Organisation (Side Card) -->
+<section class="col-span-12 lg:col-span-4 space-y-6">
+<div class="flex items-center gap-4 mb-2">
+<div class="w-10 h-10 rounded-xl bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">corporate_fare</span>
+</div>
+<div>
+<h2 class="text-2xl font-extrabold text-on-background tracking-tight">Organisation</h2>
+</div>
+</div>
+<div class="bg-surface-container p-8 rounded-3xl space-y-6 shadow-sm">
+<div class="space-y-3">
+<label class="block text-xs font-bold text-on-surface-variant uppercase">Nom de la plateforme</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-3 text-sm focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all" type="text" value="Tri Intelligent Lyon"/>
+</div>
+<div class="space-y-3">
+<label class="block text-xs font-bold text-on-surface-variant uppercase">Logo de l'entité</label>
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 rounded-2xl bg-white border border-outline-variant/10 flex items-center justify-center overflow-hidden">
+<img alt="Org Logo" class="w-10 h-10 object-contain" data-alt="Logo corporatif vert et blanc" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmHjjq-5xg3eZLDiVgojKF7Sp6sL2Ki7Dz0nDrZh5V1XQr3MvrPne2fgMGaHGzURXJSnOGS8tlyXfT4kTMv-kY-x_0f-_yJ5JERUZut3LwSh6NAXJjQntek0mceic6u9SpFbd9nuZhAO_G1UbVAGRNs4CnYDj6_2yV2GCG4K9a7ioD_Ph20BZoWmQqDwo3rhhw2I4vuHdVEXgtb-BTLrbCIpBqqFKuXrTN5vo4oSEE5N0txGGrg8DLGPb5PkYGcFnfwvgvYTbYamw"/>
+</div>
+<button class="text-xs font-bold text-primary px-4 py-2 rounded-full bg-primary-fixed-dim/20 hover:bg-primary-fixed-dim/40 transition-all">Modifier</button>
+</div>
+</div>
+<div class="space-y-3 pt-4">
+<label class="block text-xs font-bold text-on-surface-variant uppercase">Fuseau horaire</label>
+<div class="relative">
+<select class="w-full bg-surface-container-highest border-none rounded-xl px-4 py-3 text-sm focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary/20 transition-all appearance-none">
+<option>(GMT+01:00) Paris, Bruxelles</option>
+<option>(GMT+00:00) Londres</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-3 pointer-events-none text-on-surface-variant">schedule</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Sécurité (Full Width) -->
+<section class="col-span-12 space-y-6">
+<div class="flex items-center gap-4 mb-2">
+<div class="w-10 h-10 rounded-xl bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">security</span>
+</div>
+<div>
+<h2 class="text-2xl font-extrabold text-on-background tracking-tight">Sécurité &amp; Accès</h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Admin Access -->
+<div class="bg-surface-container-low p-8 rounded-3xl border-l-4 border-secondary">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-bold text-lg">Administrateurs</h3>
+<button class="bg-primary text-white text-xs font-bold px-4 py-2 rounded-full hover:shadow-lg transition-all">Ajouter</button>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-stone-200"></div>
+<div>
+<p class="text-sm font-semibold">Jean Dupont</p>
+<p class="text-xs text-on-surface-variant">Super Admin</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">more_vert</span>
+</div>
+<div class="flex items-center justify-between py-2 border-b border-outline-variant/5">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-stone-200"></div>
+<div>
+<p class="text-sm font-semibold">Marie Lefebvre</p>
+<p class="text-xs text-on-surface-variant">Analyste IA</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">more_vert</span>
+</div>
+</div>
+</div>
+<!-- Audit Log (Editorial List) -->
+<div class="bg-surface-container-low p-8 rounded-3xl">
+<h3 class="font-bold text-lg mb-6">Journaux d'audit</h3>
+<div class="space-y-4">
+<div class="flex gap-4">
+<div class="text-xs font-mono text-on-surface-variant w-12 pt-1">14:02</div>
+<div class="flex-1">
+<p class="text-sm">Modification du <span class="font-bold">Seuil IA</span></p>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Admin ID: #8292</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="text-xs font-mono text-on-surface-variant w-12 pt-1">09:45</div>
+<div class="flex-1">
+<p class="text-sm">Nouvel admin ajouté: <span class="font-bold">M. Lefebvre</span></p>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold">Système automatique</p>
+</div>
+</div>
+<button class="w-full text-center text-xs font-bold text-primary mt-4 py-2 hover:bg-white/50 rounded-xl transition-all">Voir tout le journal</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Notifications (Bento Wide) -->
+<section class="col-span-12 space-y-6 pb-20">
+<div class="flex items-center gap-4 mb-2">
+<div class="w-10 h-10 rounded-xl bg-primary-container/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">notifications_active</span>
+</div>
+<div>
+<h2 class="text-2xl font-extrabold text-on-background tracking-tight">Système d'Alertes</h2>
+</div>
+</div>
+<div class="bg-surface-container p-10 rounded-[3rem] relative overflow-hidden">
+<!-- Abstract BG Decoration -->
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-primary-fixed/20 rounded-full blur-3xl"></div>
+<div class="relative z-10 grid md:grid-cols-3 gap-12">
+<div class="space-y-4">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">delete</span>
+<h4 class="font-bold uppercase tracking-widest text-xs">Gestion des Bacs</h4>
+</div>
+<p class="text-sm text-on-surface-variant">Alerte automatique quand un bac atteint sa capacité critique.</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-5 bg-primary rounded-full relative">
+<div class="absolute right-0.5 top-0.5 w-4 h-4 bg-white rounded-full shadow-sm"></div>
+</div>
+<span class="text-sm font-semibold">Niveau &gt; 90%</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">warning</span>
+<h4 class="font-bold uppercase tracking-widest text-xs">Erreurs IA</h4>
+</div>
+<p class="text-sm text-on-surface-variant">Notifications immédiates en cas d'échec de classification critique.</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-5 bg-surface-container-highest rounded-full relative">
+<div class="absolute left-0.5 top-0.5 w-4 h-4 bg-white rounded-full shadow-sm"></div>
+</div>
+<span class="text-sm font-semibold">Désactivé</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">mail</span>
+<h4 class="font-bold uppercase tracking-widest text-xs">Rapports Hebdo</h4>
+</div>
+<p class="text-sm text-on-surface-variant">Envoi automatique du résumé des performances chaque lundi.</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-5 bg-primary rounded-full relative">
+<div class="absolute right-0.5 top-0.5 w-4 h-4 bg-white rounded-full shadow-sm"></div>
+</div>
+<span class="text-sm font-semibold">Activé</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Sticky Bottom Action Bar -->
+<div class="fixed bottom-0 right-0 left-64 glass-header h-20 px-10 flex items-center justify-end gap-4 shadow-[0_-4px_24px_rgba(0,0,0,0.04)]">
+<button class="text-sm font-bold text-on-surface-variant hover:text-on-surface transition-colors px-6 py-3">Annuler les modifications</button>
+<button class="bg-gradient-to-r from-primary to-primary-container text-white px-10 py-3 rounded-xl font-bold text-sm shadow-lg shadow-primary/20 hover:scale-105 transition-all active:scale-95">Enregistrer la configuration</button>
+</div>
+</main>
+</body></html>

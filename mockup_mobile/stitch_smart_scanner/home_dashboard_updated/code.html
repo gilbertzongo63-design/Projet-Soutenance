@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecognize - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#18512c",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#99d4a4",
+              "surface-container-highest": "#e1e3e1",
+              "surface": "#f8faf8",
+              "on-surface-variant": "#414941",
+              "on-tertiary-container": "#faa5b2",
+              "surface-container-low": "#f2f4f2",
+              "primary-fixed-dim": "#99d4a4",
+              "surface-container": "#eceeec",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#217128",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "outline-variant": "#c0c9be",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#eff1ef",
+              "on-primary-container": "#8fca9b",
+              "primary-fixed": "#b5f1bf",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error-container": "#93000a",
+              "on-background": "#191c1b",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#1b6d24",
+              "tertiary-container": "#773844",
+              "tertiary-fixed": "#ffd9dd",
+              "background": "#f8faf8",
+              "surface-container-high": "#e6e9e7",
+              "outline": "#717970",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#a3f69c",
+              "inverse-surface": "#2e3130",
+              "tertiary": "#5b222e",
+              "surface-bright": "#f8faf8",
+              "on-surface": "#191c1b",
+              "on-primary-fixed": "#00210c",
+              "on-tertiary-fixed-variant": "#71333f",
+              "surface-tint": "#326942",
+              "on-tertiary-fixed": "#3a0815",
+              "primary-container": "#1e5631",
+              "secondary-fixed-dim": "#88d982",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "on-secondary-fixed": "#002204",
+              "secondary-container": "#a0f399",
+              "primary": "#003e1c",
+              "surface-variant": "#e1e3e1",
+              "surface-dim": "#d8dad9"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f8faf8;
+            color: #191c1b;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-background min-h-screen pb-32">
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-[#f8faf8]/80 backdrop-blur-md flex justify-between items-center px-6 h-16 w-full no-border tonal-shift bg-[#f2f4f2]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#003e1c]">menu_open</span>
+<h1 class="font-['Manrope'] font-extrabold text-xl tracking-tighter text-[#003e1c]">EcoRecognize</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="User Avatar" class="w-full h-full object-cover" data-alt="Portrait of Julian smiling warmly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUsJOJRAdC-647PPVn-wBI2JZE1uDB4m1ksAo79TiBxktMGKZzqPwLMWZV0t06TV0BEq8-Y9kadykanX5d1GUBosOPnNnjUhmARImbGR-kNMd0Z67UK_6woQHgBEYV2lK9U7w-p6-fphPasweJuk5H5dtXZb9lKHoK02nMZ1sdIvdtfLFLaZxWUprkMbWBeoV4-zzitH7W8jmUcnoLUTM7Hb1AuwCDcViTELZw34N1F9PdZgJhe7BTVi2yfJDrCtH40WG23VFuzCQ"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-24 px-6 space-y-10 max-w-2xl mx-auto">
+<!-- Greeting Section -->
+<section class="space-y-1">
+<h2 class="font-headline font-extrabold text-3xl tracking-tight text-primary">Hello, Julian!</h2>
+<p class="font-body text-on-surface-variant text-lg">You're making a difference today.</p>
+</section>
+<!-- Bento Grid Stats Section -->
+<section class="grid grid-cols-2 gap-4">
+<!-- CO2 Saved Card -->
+<div class="col-span-1 bg-surface-container-low p-6 rounded-[2rem] space-y-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary-fixed-variant">eco</span>
+</div>
+<div>
+<p class="font-label text-[11px] uppercase tracking-widest text-on-surface-variant font-semibold">CO2 Saved</p>
+<h3 class="font-headline font-bold text-3xl text-primary">14.2<span class="text-sm font-medium ml-1">kg</span></h3>
+</div>
+</div>
+<!-- Items Recycled Card -->
+<div class="col-span-1 bg-primary text-white p-6 rounded-[2rem] space-y-4 shadow-sm">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-primary-fixed-dim">recycling</span>
+</div>
+<div>
+<p class="font-label text-[11px] uppercase tracking-widest text-on-primary-container font-semibold">Items Recycled</p>
+<h3 class="font-headline font-bold text-3xl">52<span class="text-sm font-medium ml-1">units</span></h3>
+</div>
+</div>
+<!-- Full Width Progress/Insight Asymmetric Card -->
+<div class="col-span-2 bg-surface-container-lowest p-8 rounded-[2rem] flex flex-col md:flex-row gap-6 items-center shadow-[0px_12px_32px_rgba(25,28,27,0.06)]">
+<div class="flex-1 space-y-2">
+<h4 class="font-headline font-bold text-xl text-primary">Weekly Goal</h4>
+<p class="font-body text-sm text-on-surface-variant leading-relaxed">You are 8 items away from your personal best this month. Keep up the momentum!</p>
+</div>
+<div class="relative w-24 h-24 flex items-center justify-center">
+<svg class="w-full h-full -rotate-90">
+<circle class="text-surface-variant" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-secondary" cx="48" cy="48" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="60" stroke-width="8"></circle>
+</svg>
+<span class="absolute font-headline font-bold text-lg">75%</span>
+</div>
+</div>
+</section>
+<!-- Primary Action CTA -->
+<section>
+<button class="w-full h-20 bg-gradient-to-br from-primary to-primary-container text-white rounded-[2rem] flex items-center justify-center gap-4 group transition-all active:scale-95 duration-200">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">center_focus_strong</span>
+<span class="font-headline font-bold text-xl">Scan Recyclable</span>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</section>
+<!-- Recent Activity Section -->
+<section class="space-y-6">
+<div class="flex justify-between items-end px-2">
+<h4 class="font-headline font-bold text-2xl text-primary">Recent Activity</h4>
+<button class="text-secondary font-label font-semibold text-sm">View History</button>
+</div>
+<div class="space-y-4">
+<!-- Activity Item 1 -->
+<div class="flex items-center gap-5 p-4 bg-surface-container-low rounded-[1.5rem]">
+<div class="w-14 h-14 bg-surface-container-highest rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl">water_bottle</span>
+</div>
+<div class="flex-1">
+<h5 class="font-headline font-bold text-on-surface">Plastic Bottles</h5>
+<p class="font-body text-xs text-on-surface-variant">2 hours ago</p>
+</div>
+<div class="bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full">
+<span class="font-label font-bold text-sm">+15 pts</span>
+</div>
+</div>
+<!-- Activity Item 2 -->
+<div class="flex items-center gap-5 p-4 bg-surface-container-low rounded-[1.5rem]">
+<div class="w-14 h-14 bg-surface-container-highest rounded-2xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-2xl">auto_stories</span>
+</div>
+<div class="flex-1">
+<h5 class="font-headline font-bold text-on-surface">Newspaper &amp; Cardboard</h5>
+<p class="font-body text-xs text-on-surface-variant">Yesterday, 4:30 PM</p>
+</div>
+<div class="bg-secondary-container text-on-secondary-container px-4 py-1.5 rounded-full">
+<span class="font-label font-bold text-sm">+8 pts</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Impact Chip / Tip Card (Editorial overlap feel) -->
+<section class="relative pt-12">
+<div class="bg-surface-container p-6 rounded-[2rem] border-l-[6px] border-secondary">
+<h6 class="font-headline font-bold text-secondary mb-2 uppercase tracking-tighter text-sm">Sustainability Tip</h6>
+<p class="font-body text-on-surface italic leading-relaxed">"Removing labels from glass jars significantly improves the efficiency of the recycling process."</p>
+</div>
+<div class="absolute -top-4 right-8 w-20 h-20 bg-secondary-fixed rounded-full opacity-10 blur-xl"></div>
+</section>
+</main>
+<!-- BottomNavBar Shell -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end pb-6 pt-3 px-4 bg-[#f8faf8]/80 backdrop-blur-md rounded-t-[2rem] z-50 shadow-[0px_-12px_32px_rgba(25,28,27,0.06)] no-border tonal-shift">
+<!-- Home (Active) -->
+<div class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-5 py-2.5 mb-1 transition-all active:scale-90 duration-300 cursor-pointer">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home_max</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Home</span>
+</div>
+<!-- Scanner -->
+<div class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all cursor-pointer">
+<span class="material-symbols-outlined">center_focus_strong</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Scanner</span>
+</div>
+<!-- Community -->
+<div class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all cursor-pointer">
+<span class="material-symbols-outlined">group</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Community</span>
+</div>
+<!-- Profile -->
+<div class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all cursor-pointer">
+<span class="material-symbols-outlined">person_pin</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

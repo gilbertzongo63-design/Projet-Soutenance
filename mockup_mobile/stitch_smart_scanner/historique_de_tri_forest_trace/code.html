@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Forest Trace - Historique de Tri</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {},
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {},
+            "fontFamily": {
+                    "headline": ["Public Sans"],
+                    "body": ["Public Sans"],
+                    "label": ["Public Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-emerald-50/30 text-slate-900 min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-emerald-50/90 backdrop-blur-md border-b border-emerald-100 shadow-sm flex items-center justify-between px-4 h-16 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-700 text-2xl" data-icon="forest">forest</span>
+<h1 class="text-xl font-bold text-emerald-800 tracking-tight">Forest Trace</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 rounded-full hover:bg-emerald-100 transition-colors active:scale-95 duration-150 text-emerald-600">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button class="p-2 rounded-full hover:bg-emerald-100 transition-colors active:scale-95 duration-150 text-emerald-600">
+<span class="material-symbols-outlined" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</header>
+<main class="pt-20 px-4 max-w-2xl mx-auto">
+<!-- Hero Stats Section (Bento Style) -->
+<div class="grid grid-cols-2 gap-3 mb-8">
+<div class="col-span-2 bg-emerald-800 text-emerald-50 p-6 rounded-3xl shadow-lg relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-emerald-200 text-sm font-medium mb-1">Impact Total</p>
+<h2 class="text-4xl font-extrabold mb-4">1,240 <span class="text-lg font-normal opacity-80">pts</span></h2>
+<div class="flex items-center gap-2 text-xs bg-emerald-700/50 w-fit px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]" data-icon="trending_up">trending_up</span>
+<span>+12% ce mois-ci</span>
+</div>
+</div>
+<div class="absolute right-[-20px] top-[-20px] opacity-10">
+<span class="material-symbols-outlined text-[160px]" data-icon="eco" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+</div>
+</div>
+<!-- Filter Tabs -->
+<div class="flex gap-2 overflow-x-auto hide-scrollbar mb-6 pb-2">
+<button class="px-5 py-2.5 rounded-full bg-emerald-800 text-white text-sm font-semibold whitespace-nowrap shadow-md">Tout</button>
+<button class="px-5 py-2.5 rounded-full bg-white text-slate-600 border border-emerald-100 text-sm font-medium whitespace-nowrap hover:bg-emerald-50 transition-colors">Plastique</button>
+<button class="px-5 py-2.5 rounded-full bg-white text-slate-600 border border-emerald-100 text-sm font-medium whitespace-nowrap hover:bg-emerald-50 transition-colors">Verre</button>
+<button class="px-5 py-2.5 rounded-full bg-white text-slate-600 border border-emerald-100 text-sm font-medium whitespace-nowrap hover:bg-emerald-50 transition-colors">Papier</button>
+<button class="px-5 py-2.5 rounded-full bg-white text-slate-600 border border-emerald-100 text-sm font-medium whitespace-nowrap hover:bg-emerald-50 transition-colors">Métal</button>
+</div>
+<!-- History List -->
+<div class="space-y-4">
+<h3 class="text-sm font-bold text-slate-400 uppercase tracking-widest px-1">Aujourd'hui</h3>
+<!-- Item 1 -->
+<div class="group bg-white rounded-2xl p-4 flex items-center gap-4 shadow-sm border border-emerald-50 hover:shadow-md transition-shadow active:scale-[0.98] duration-150">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-slate-100 flex-shrink-0">
+<img alt="Plastique recyclé" class="w-full h-full object-cover" data-alt="close up of a transparent crushed water bottle on a clean white surface with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKnFLXbJLFlMXqAMUDaqkwY7WEO0OVRkGpZGYx3jpDngOTZGVxDhVoLj8ruGVzJJLINnHbHw88ob2ft2QG8DFSkDDS6oLVsptXFmbS01oXLgmg3cx41CEwktMAgeFRv-BsDc4sl-BDfPMZAq0ZeSNNJBif0OUYi3-7EG1LPuEszuEAqiFZcfLWmLPU1iPeYLol-FxzcomWXVgLzX_5XuZLgFpgT-SgN2pOVj49ckAj0sLmi83n4lnsrAsuxx1tRTdp_HM5meLaaqE"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-800">Bouteille d'eau minerale</h4>
+<span class="text-emerald-600 font-bold text-sm">+50 pts</span>
+</div>
+<div class="flex items-center gap-2 mt-2">
+<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase tracking-wider">Plastique</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" data-icon="schedule">schedule</span>
+                            14:20
+                        </span>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group bg-white rounded-2xl p-4 flex items-center gap-4 shadow-sm border border-emerald-50 hover:shadow-md transition-shadow active:scale-[0.98] duration-150">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-slate-100 flex-shrink-0">
+<img alt="Verre recyclé" class="w-full h-full object-cover" data-alt="close up of a green glass bottle neck reflecting light with a blurred workshop background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF47NGMl9WucnwodI11KWX0r-ASZDSh8Y90E16P1dDMW4owXIcQajDvNMtVeKxqcvgzchRqypCAsdbNdg-pbquAHkMPQO_IImlOT1xHxHd2fnKfARa7KLe9ydbm6xHw1MItKfuO7pRJs8A_UziIDFcfbwnn7iNsInPWNWbZAb611LqkRCQY7lO7ogXftN9vFlRKS0NiD70XdF6iLmGAs1kvaREEmpBXQu3rau1w20gw8wJ5MFsPcmy61xtmQwN04P0aFab1zuZP1M"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-800">Bouteille de jus</h4>
+<span class="text-emerald-600 font-bold text-sm">+50 pts</span>
+</div>
+<div class="flex items-center gap-2 mt-2">
+<span class="px-2 py-0.5 rounded-md bg-blue-50 text-blue-700 text-[10px] font-bold uppercase tracking-wider">Verre</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" data-icon="schedule">schedule</span>
+                            10:45
+                        </span>
+</div>
+</div>
+</div>
+<h3 class="text-sm font-bold text-slate-400 uppercase tracking-widest px-1 pt-4">Hier</h3>
+<!-- Item 3 -->
+<div class="group bg-white rounded-2xl p-4 flex items-center gap-4 shadow-sm border border-emerald-50 hover:shadow-md transition-shadow active:scale-[0.98] duration-150">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-slate-100 flex-shrink-0">
+<img alt="Papier recyclé" class="w-full h-full object-cover" data-alt="stack of clean cardboard sheets in a modern interior with warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlpB5C35EVEvZ8s61fxvhh3AXIGVjmj40tWJjuWQOKW54fYQvu5zwZ_kGK4vSR9WOznKDVz0npzzo_dlXK_XfshmkvSzTAMVPYkvG9JvkvHQnyVDmGNj8hx3W3EL0yMIYQ7QxnwYVjHfMiD4Zugg5tzOmECtwQn4jIPYV-VUoPOLiEIMd0Qmntdib2QMoPj37p-koSvT_vxgaZv4xG4Pmz1oLWHKTUH_fr9IFd2T9uCLaq2C0g1hy1inzEYHrWwfL9Yntp7R8DP9Q"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-800">Boîte en carton</h4>
+<span class="text-emerald-600 font-bold text-sm">+50 pts</span>
+</div>
+<div class="flex items-center gap-2 mt-2">
+<span class="px-2 py-0.5 rounded-md bg-orange-50 text-orange-700 text-[10px] font-bold uppercase tracking-wider">Papier</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" data-icon="schedule">schedule</span>
+                            17:30
+                        </span>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="group bg-white rounded-2xl p-4 flex items-center gap-4 shadow-sm border border-emerald-50 hover:shadow-md transition-shadow active:scale-[0.98] duration-150">
+<div class="w-16 h-16 rounded-xl overflow-hidden bg-slate-100 flex-shrink-0">
+<img alt="Plastique recyclé" class="w-full h-full object-cover" data-alt="top view of various colorful plastic food containers neatly stacked" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAippDMt-9h2c2-VpyavGapAB3zEQQToFxd5xvw9E5rNL2y_eJGkXeiXbZrhv12lMuZICBzXecEOlrR3g6COspS45UnIpqI9clGTAVrnPA4uPb6vH52HhYEzqgd7YW0_fZke9e-ZwD-e3dOjr1fSkzRPdVaYfXvjiAzxgMAjA4iABVshwoj8rCszKGvzLYOH4uBhOaLLKkhfyfcNhx5NInpqw4igT5r8kM1zV1WJtZZXMI1l53iMcqL2a7d9_Zm3ehQ7kwsaMTGsSQ"/>
+</div>
+<div class="flex-grow">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-slate-800">Bac alimentaire</h4>
+<span class="text-emerald-600 font-bold text-sm">+50 pts</span>
+</div>
+<div class="flex items-center gap-2 mt-2">
+<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[10px] font-bold uppercase tracking-wider">Plastique</span>
+<span class="text-slate-400 text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" data-icon="schedule">schedule</span>
+                            15:10
+                        </span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 bg-white border-t border-emerald-100 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] flex justify-around items-center px-6 pb-safe z-50">
+<a class="flex flex-col items-center justify-center text-slate-400 px-3 py-1.5 hover:text-emerald-600 transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-3 py-1.5 hover:text-emerald-600 transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-emerald-100 text-emerald-800 rounded-xl px-3 py-1.5 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="history" style="font-variation-settings: 'FILL' 1;">history</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">History</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-3 py-1.5 hover:text-emerald-600 transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profil - Forest Trace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {},
+            borderRadius: {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            fontFamily: {
+              "headline": ["Public Sans"],
+              "body": ["Public Sans"],
+              "label": ["Public Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-emerald-50 text-emerald-950 min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-emerald-50/90 dark:bg-emerald-950/90 backdrop-blur-md border-b border-emerald-100 dark:border-emerald-900 shadow-sm">
+<div class="flex items-center justify-between px-4 h-16 w-full max-w-2xl mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-emerald-700 dark:text-emerald-400" data-icon="forest">forest</span>
+<h1 class="text-xl font-bold text-emerald-800 dark:text-emerald-200 font-sans tracking-tight">Forest Trace</h1>
+</div>
+<button class="p-2 rounded-full hover:bg-emerald-100 dark:hover:bg-emerald-800 transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-emerald-600 dark:text-emerald-400" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<main class="pt-20 px-4 max-w-2xl mx-auto space-y-6">
+<!-- User Header Section (Bento Style) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="md:col-span-2 bg-white p-6 rounded-3xl shadow-sm border border-emerald-50 flex items-center gap-5">
+<div class="relative">
+<img alt="Profile" class="w-20 h-20 rounded-2xl object-cover border-4 border-emerald-50 shadow-sm" data-alt="portrait of a smiling environmental activist in a green outdoor jacket, soft natural forest background, cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnM9Y-J4h677ME1h948Gk9zNu0SPjjHWekJ_gT3KZsrB5-Xx6WTvKUKn2PwW1uY4jAfX7heP8ZkCsowEHHyZy2uCuItSZZMFJDS2b5FSqLYJJv6MXJAaAcMhnRV5KhgJNAYxi-LuK9H5Ipf9cxxYbwrnMgbIl3FdVbuPA9PvTet1ix6gwIV4Yu2nFfVuPgk1ik_zWL9YgCZTfEuUB4Rwr1EuEUAGm6aRFDQzceoAuJz0oogebtHTmrEnnsEyqHoxmDTKu7UGNNVqg"/>
+<div class="absolute -bottom-2 -right-2 bg-emerald-600 text-white p-1 rounded-lg border-2 border-white">
+<span class="material-symbols-outlined text-sm block" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div>
+<h2 class="text-2xl font-extrabold text-emerald-900 tracking-tight">Marc Lefebvre</h2>
+<p class="text-emerald-600 font-medium text-sm">Gardien de la Forêt • Niv. 24</p>
+<div class="mt-2 w-full bg-emerald-100 h-1.5 rounded-full overflow-hidden">
+<div class="bg-emerald-500 h-full w-[75%] rounded-full"></div>
+</div>
+</div>
+</div>
+<div class="bg-emerald-900 text-emerald-50 p-6 rounded-3xl shadow-lg flex flex-col justify-center items-center text-center">
+<span class="text-3xl font-black">1,240</span>
+<span class="text-[11px] font-bold uppercase tracking-widest opacity-80 mt-1">Points Trace</span>
+<span class="material-symbols-outlined mt-2 text-emerald-400" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+</section>
+<!-- Cumulative Impact Stats -->
+<section class="space-y-4">
+<h3 class="text-xs font-bold text-emerald-800/60 uppercase tracking-widest px-1">Impact Cumulé</h3>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-white p-4 rounded-2xl shadow-sm border border-emerald-50 flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-emerald-600 bg-emerald-50 p-2 rounded-xl" data-icon="delete_outline">delete_outline</span>
+<span class="text-xl font-bold">42 kg</span>
+<span class="text-[10px] font-semibold text-slate-400 uppercase">Déchets collectés</span>
+</div>
+<div class="bg-white p-4 rounded-2xl shadow-sm border border-emerald-50 flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-blue-600 bg-blue-50 p-2 rounded-xl" data-icon="water_drop">water_drop</span>
+<span class="text-xl font-bold">150 m³</span>
+<span class="text-[10px] font-semibold text-slate-400 uppercase">Eau préservée</span>
+</div>
+<div class="bg-white p-4 rounded-2xl shadow-sm border border-emerald-50 flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-amber-600 bg-amber-50 p-2 rounded-xl" data-icon="eco">eco</span>
+<span class="text-xl font-bold">12</span>
+<span class="text-[10px] font-semibold text-slate-400 uppercase">Arbres plantés</span>
+</div>
+<div class="bg-white p-4 rounded-2xl shadow-sm border border-emerald-50 flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-purple-600 bg-purple-50 p-2 rounded-xl" data-icon="footprint">footprint</span>
+<span class="text-xl font-bold">-250 kg</span>
+<span class="text-[10px] font-semibold text-slate-400 uppercase">Empreinte CO2</span>
+</div>
+</div>
+</section>
+<!-- Earned Badges Gallery -->
+<section class="space-y-4">
+<div class="flex justify-between items-end px-1">
+<h3 class="text-xs font-bold text-emerald-800/60 uppercase tracking-widest">Badges de Mérite</h3>
+<span class="text-xs font-bold text-emerald-700">Voir tout</span>
+</div>
+<div class="bg-emerald-100/30 p-4 rounded-3xl border border-emerald-100 overflow-x-auto whitespace-nowrap hide-scrollbar flex gap-4">
+<div class="inline-flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="recycling">recycling</span>
+</div>
+<span class="text-[10px] font-bold text-emerald-900 text-center leading-tight">Expert du<br/>Plastique</span>
+</div>
+<div class="inline-flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+<span class="text-[10px] font-bold text-emerald-900 text-center leading-tight">Série de<br/>7 jours</span>
+</div>
+<div class="inline-flex flex-col items-center gap-2 flex-shrink-0 opacity-40 grayscale">
+<div class="w-16 h-16 rounded-full bg-slate-300 flex items-center justify-center border-2 border-dashed border-slate-400">
+<span class="material-symbols-outlined text-slate-500 text-3xl" data-icon="nature">nature</span>
+</div>
+<span class="text-[10px] font-bold text-emerald-900 text-center leading-tight">Ami des<br/>Forêts</span>
+</div>
+<div class="inline-flex flex-col items-center gap-2 flex-shrink-0">
+<div class="w-16 h-16 rounded-full bg-gradient-to-br from-blue-400 to-indigo-600 flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="waves">waves</span>
+</div>
+<span class="text-[10px] font-bold text-emerald-900 text-center leading-tight">Nettoyeur<br/>Rives</span>
+</div>
+</div>
+</section>
+<!-- Account Settings & Actions -->
+<section class="space-y-4">
+<h3 class="text-xs font-bold text-emerald-800/60 uppercase tracking-widest px-1">Paramètres du compte</h3>
+<div class="bg-white rounded-3xl shadow-sm border border-emerald-50 overflow-hidden">
+<button class="w-full flex items-center justify-between p-4 hover:bg-emerald-50 transition-colors border-b border-emerald-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-600" data-icon="person">person</span>
+<span class="font-medium text-emerald-900">Modifier le profil</span>
+</div>
+<span class="material-symbols-outlined text-slate-300" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-emerald-50 transition-colors border-b border-emerald-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-600" data-icon="notifications">notifications</span>
+<span class="font-medium text-emerald-900">Notifications</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-xs font-bold text-emerald-500">Activé</span>
+<span class="material-symbols-outlined text-slate-300" data-icon="chevron_right">chevron_right</span>
+</div>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-emerald-50 transition-colors border-b border-emerald-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-emerald-600" data-icon="lock">lock</span>
+<span class="font-medium text-emerald-900">Confidentialité</span>
+</div>
+<span class="material-symbols-outlined text-slate-300" data-icon="chevron_right">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 hover:bg-red-50 transition-colors text-red-600">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+<span class="font-bold">Déconnexion</span>
+</div>
+</button>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-6 pb-safe bg-white dark:bg-slate-950 border-t border-emerald-100 dark:border-slate-800 shadow-[0_-2px_10px_rgba(0,0,0,0.05)] z-50">
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="center_focus_strong">center_focus_strong</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Scanner</span>
+</button>
+<button class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-3 py-1.5 hover:text-emerald-600 dark:hover:text-emerald-300 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">History</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-emerald-100 dark:bg-emerald-900/40 text-emerald-800 dark:text-emerald-200 rounded-xl px-3 py-1.5 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="person" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="text-[11px] font-medium uppercase tracking-wider mt-1">Profile</span>
+</button>
+</nav>
+</body></html>

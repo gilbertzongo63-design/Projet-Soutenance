@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>EcoRecycle - Login &amp; Registration</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display">
+<!-- Top Navigation Bar -->
+<header class="w-full flex items-center justify-between px-6 lg:px-20 py-4 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 z-10">
+<div class="flex items-center gap-2 text-primary">
+<div class="size-8">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+</svg>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-xl font-bold tracking-tight">EcoRecycle</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium hover:text-primary" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium hover:text-primary" href="#">About</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium hover:text-primary" href="#">Impact</a>
+<a class="text-slate-600 dark:text-slate-400 text-sm font-medium hover:text-primary" href="#">Contact</a>
+</nav>
+</header>
+<main class="flex-grow flex items-stretch overflow-hidden">
+<!-- Left Side: Visual -->
+<div class="hidden lg:flex lg:w-1/2 relative">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Lush green forest and recycling symbol concept" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCq5a9qe7m5aKTRZ0c1cbs_OTCctFt4dGF-Xh0BGtJKQYmuCekk_g1yaBASpnVDLSXyqfIk6RJqkEEmiboQJE4ApYpVEizw69rpXrxQkLBrP7MKCVeMKuDIlKyRT2y3nvPNRWtmOTkL8Cf241zsYAtNonMq-UjrdIo8DizBJ7Vk4A2SleB5q58BPaZcPZKfd0ddlsL_rqFqOndNXOoNoeEVKNG5TFY4H65A_O2nenhhIrU7esKsbKB9xmY-eDMGZdVFTQoINnX3hms');">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/40 to-slate-900/60 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 p-16 flex flex-col justify-end text-white">
+<h2 class="text-5xl font-bold mb-6">Join the Green Revolution</h2>
+<p class="text-xl max-w-lg opacity-90 leading-relaxed">EcoRecycle helps you manage waste better, track your environmental impact, and contribute to a sustainable future.</p>
+</div>
+</div>
+<!-- Right Side: Form -->
+<div class="w-full lg:w-1/2 flex items-center justify-center p-6 sm:p-12 md:p-20 bg-background-light dark:bg-background-dark">
+<div class="w-full max-w-md">
+<!-- Toggle Tab -->
+<div class="mb-10">
+<div class="flex border-b border-slate-200 dark:border-slate-800 gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-primary text-slate-900 dark:text-white pb-3" href="#">
+<p class="text-sm font-bold leading-normal">Login</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-transparent text-slate-400 dark:text-slate-500 pb-3 hover:text-primary" href="#">
+<p class="text-sm font-bold leading-normal">Sign Up</p>
+</a>
+</div>
+</div>
+<!-- Role Selector -->
+<div class="mb-8">
+<p class="text-slate-700 dark:text-slate-300 text-sm font-medium mb-3">I am logging in as:</p>
+<div class="flex h-11 w-full items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">Standard User</span>
+<input checked="" class="invisible w-0" name="role" type="radio" value="user"/>
+</label>
+<label class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-slate-700 has-[:checked]:shadow-sm has-[:checked]:text-primary text-slate-500 dark:text-slate-400 text-sm font-semibold transition-all">
+<span class="truncate">Administrator</span>
+<input class="invisible w-0" name="role" type="radio" value="admin"/>
+</label>
+</div>
+</div>
+<!-- Login Form -->
+<form class="space-y-5">
+<div>
+<label class="block text-slate-700 dark:text-slate-300 text-sm font-medium mb-2">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">mail</span>
+<input class="w-full pl-11 pr-4 py-3.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all text-slate-900 dark:text-slate-100" placeholder="name@company.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-slate-700 dark:text-slate-300 text-sm font-medium mb-2">Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">lock</span>
+<input class="w-full pl-11 pr-4 py-3.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all text-slate-900 dark:text-slate-100" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-4 h-4 rounded border-slate-300 text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-sm text-slate-600 dark:text-slate-400 group-hover:text-slate-900 dark:group-hover:text-slate-200">Remember me</span>
+</label>
+<a class="text-sm font-semibold text-primary hover:underline" href="#">Forgot password?</a>
+</div>
+<button class="w-full py-4 bg-primary text-white font-bold rounded-xl hover:opacity-90 transition-all shadow-lg shadow-primary/20" type="submit">
+                        Sign In
+                    </button>
+</form>
+<div class="mt-8 flex items-center gap-4">
+<div class="h-px bg-slate-200 dark:bg-slate-800 flex-grow"></div>
+<span class="text-slate-400 text-sm font-medium">Or continue with</span>
+<div class="h-px bg-slate-200 dark:bg-slate-800 flex-grow"></div>
+</div>
+<!-- Social Logins -->
+<div class="mt-8 flex flex-col sm:flex-row gap-4">
+<button class="flex-1 flex items-center justify-center gap-2 py-3 px-4 border border-slate-200 dark:border-slate-700 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+<svg class="w-5 h-5" viewbox="0 0 24 24">
+<path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"></path>
+<path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"></path>
+<path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"></path>
+<path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"></path>
+</svg>
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Google</span>
+</button>
+<button class="flex-1 flex items-center justify-center gap-2 py-3 px-4 border border-slate-200 dark:border-slate-700 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+<svg class="w-5 h-5 fill-slate-900 dark:fill-white" viewbox="0 0 24 24">
+<path d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C4.3 16.92 3.5 11.2 5.6 7.6c1.1-1.87 2.9-3.04 4.86-3.04 1.15 0 2.1.42 2.8.42.74 0 2.04-.54 3.45-.4 1.48.14 2.6.7 3.34 1.78-3.06 1.85-2.58 5.9.46 7.15-1.03 2.5-2.4 4.83-3.46 6.77zM15.42 1c0 2.53-2.1 4.53-4.5 4.4.15-2.4 2.22-4.5 4.5-4.4z"></path>
+</svg>
+<span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Apple</span>
+</button>
+</div>
+<p class="mt-10 text-center text-slate-500 dark:text-slate-500 text-xs">
+                    By joining, you agree to EcoRecycle's <a class="underline" href="#">Terms of Service</a> and <a class="underline" href="#">Privacy Policy</a>.
+                </p>
+</div>
+</div>
+</main>
+<footer class="p-6 text-center text-slate-500 dark:text-slate-500 text-sm border-t border-slate-200 dark:border-slate-800">
+        © 2024 EcoRecycle. All rights reserved.
+    </footer>
+</body></html>

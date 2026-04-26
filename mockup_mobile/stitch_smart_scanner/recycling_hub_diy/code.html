@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Recycling Hub</title>
+<!-- BEGIN: Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- END: Tailwind CDN -->
+<style data-purpose="custom-typography">
+    @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
+    body {
+      font-family: 'Lexend', sans-serif;
+    }
+  </style>
+<style data-purpose="ui-helpers">
+    /* Custom scrollbar for horizontal lists */
+    .hide-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .hide-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-emerald-50 text-slate-800 min-h-screen pb-20">
+<!-- BEGIN: Header -->
+<header class="bg-white border-b border-emerald-100 sticky top-0 z-50 px-4 py-4 flex items-center justify-between shadow-sm">
+<div class="flex flex-col">
+<h1 class="text-xl font-bold text-emerald-700">Recycling Hub</h1>
+<p class="text-xs text-emerald-500 font-medium">Your local eco-companion</p>
+</div>
+<button aria-label="Search location" class="bg-emerald-100 p-2 rounded-full text-emerald-700">
+<svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+</button>
+</header>
+<!-- END: Header -->
+<main class="max-w-md mx-auto">
+<!-- BEGIN: Map Section -->
+<section class="p-4" data-purpose="map-view-container">
+<div class="flex justify-between items-center mb-3">
+<h2 class="text-lg font-semibold flex items-center gap-2">
+<svg class="text-emerald-600" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          Nearby Centers
+        </h2>
+<span class="text-sm text-emerald-600 font-medium">View All</span>
+</div>
+<!-- Mock Map Representation -->
+<div class="relative w-full h-64 bg-slate-200 rounded-3xl overflow-hidden border-4 border-white shadow-lg shadow-emerald-900/5">
+<img alt="Local Map" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGMhRoUqD0sRWgceSUqJ9NLrJk4medmGFHJbgdRMvvdvPo0uqIwW62A_gNprI4y-g_eH6fBq_CDvgb3JraIMJmF4ECO7vC6B3y9SuX9bFPRAjQnJgS9eFtGUhrBaAfJTqhhdihOBaEjsZ_LlRHO-VU8zcmul3_i6_ZleyqdHx5U0s87J1E4I6bv497_5eQao8hrV4FOZAy25VVVoLCAiUIz72Tlxow_w67493rpgFEsHQW3hkXB3gTqih0ez2cHoBqn5yTMUZ_LtU"/>
+<!-- Mock Map Pins -->
+<div class="absolute top-1/4 left-1/3 group">
+<div class="bg-white px-2 py-1 rounded-lg text-[10px] font-bold shadow-md mb-1 -ml-6 opacity-90">Eco Center A</div>
+<div class="w-8 h-8 bg-emerald-600 text-white rounded-full flex items-center justify-center border-2 border-white shadow-lg animate-bounce">
+<svg fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path></svg>
+</div>
+</div>
+<div class="absolute bottom-1/3 right-1/4">
+<div class="w-6 h-6 bg-blue-500 text-white rounded-full flex items-center justify-center border-2 border-white shadow-lg">
+<svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18M19 6v14c0-1 1-2 2-2H7c-1 0-2-1-2-2V6M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path></svg>
+</div>
+</div>
+<!-- Floating Location Info Card -->
+<div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm p-3 rounded-2xl flex items-center gap-3 shadow-xl">
+<div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center shrink-0">
+<svg fill="none" height="24" stroke="#059669" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold">Green Way Recycling</h4>
+<p class="text-xs text-slate-500">0.8 miles away • Open until 6 PM</p>
+</div>
+<button class="bg-emerald-600 text-white p-2 rounded-lg">
+<svg fill="none" height="20" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="m9 18 6-6-6-6"></path></svg>
+</button>
+</div>
+</div>
+</section>
+<!-- END: Map Section -->
+<!-- BEGIN: Quick Filters -->
+<section class="px-4 pb-6 overflow-x-auto flex gap-3 hide-scrollbar" data-purpose="material-filters">
+<button class="whitespace-nowrap bg-emerald-600 text-white px-4 py-2 rounded-full text-sm font-medium shadow-sm">All Materials</button>
+<button class="whitespace-nowrap bg-white border border-emerald-100 text-slate-600 px-4 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-emerald-50">Plastic</button>
+<button class="whitespace-nowrap bg-white border border-emerald-100 text-slate-600 px-4 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-emerald-50">Glass</button>
+<button class="whitespace-nowrap bg-white border border-emerald-100 text-slate-600 px-4 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-emerald-50">Paper</button>
+<button class="whitespace-nowrap bg-white border border-emerald-100 text-slate-600 px-4 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-emerald-50">E-Waste</button>
+</section>
+<!-- END: Quick Filters -->
+<!-- BEGIN: DIY Projects -->
+<section class="px-4 pb-8" data-purpose="upcycling-projects-container">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-lg font-semibold flex items-center gap-2">
+<svg class="text-amber-500" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="m12 3 1.912 5.886h6.19l-5.007 3.638 1.912 5.886L12 14.772l-5.007 3.638 1.912-5.886-5.007-3.638h6.19L12 3z"></path></svg>
+          DIY Upcycling Projects
+        </h2>
+</div>
+<div class="space-y-4">
+<!-- Project Card 1 -->
+<div class="bg-white p-3 rounded-3xl flex items-center gap-4 shadow-sm border border-slate-100 active:scale-[0.98] transition-transform">
+<div class="w-24 h-24 bg-orange-100 rounded-2xl overflow-hidden shrink-0">
+<img alt="Bottle Planter Project" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAtSJTkpvsG0gu3O9oPorLMlfOrA_B79-I9uZ_NJOrgWwvyHyq0IdV5coJ0bQW1DAzT08uVqnBHceaGyk7vOYa42n8nIcpHM88WKcq6D8PHLnpHj8T9nFlnKYp5IUP8ppURbCIrrZkTkPKYUPuUiSE3If9ln7r-QvzxLb3IHebKFNAvHQpLW-7q7XkA4ciSluv--cXIyV78OwZZxzhrsuKZWdIC6t3GbwHU02LBSFXNIKxL5TAk9dmUpZiZj64zYpXCET4aYspIJM"/>
+</div>
+<div class="flex-1">
+<span class="text-[10px] font-bold text-orange-600 uppercase tracking-wider">Plastic Reuse</span>
+<h3 class="font-bold text-slate-800">Bottle into a Planter</h3>
+<p class="text-xs text-slate-500 mt-1 line-clamp-1">Transform soda bottles into cute hanging gardens.</p>
+<div class="flex items-center gap-3 mt-2">
+<span class="text-[10px] flex items-center gap-1 text-slate-400">
+<svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 15 min
+              </span>
+<span class="text-[10px] flex items-center gap-1 text-slate-400">
+<svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12" xmlns="http://www.w3.org/2000/svg"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg> Easy
+              </span>
+</div>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="bg-white p-3 rounded-3xl flex items-center gap-4 shadow-sm border border-slate-100 active:scale-[0.98] transition-transform">
+<div class="w-24 h-24 bg-blue-100 rounded-2xl overflow-hidden shrink-0">
+<img alt="Cardboard Organizer Project" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqau-KjXGDNlAVu_lMQ1WvUsWXGj09B2slsdRGVOwzohqS-MuifrJJnQBFZoU_ognxJA2KnLVew5fSzLaUf_-5ESdjgsWniex5-Pkvljiuoqs9FIQsCODgVfk6xTeQIgTVviDtEG-SX0smaDjmDilOzRVT6VPf301aKz9COQstD6oM2EROYaZEy5dlW_zY8AFpbPTt3tKvYi5u4vVybndvbsID40YdPac1R8aw8VMOCdfwwJnNn3Dy4ih5npf4wINqJ8j59Ymn9Ps"/>
+</div>
+<div class="flex-1">
+<span class="text-[10px] font-bold text-blue-600 uppercase tracking-wider">Cardboard Hack</span>
+<h3 class="font-bold text-slate-800">Cardboard Organizer</h3>
+<p class="text-xs text-slate-500 mt-1 line-clamp-1">Declutter your desk with shipping box dividers.</p>
+<div class="flex items-center gap-3 mt-2">
+<span class="text-[10px] flex items-center gap-1 text-slate-400">
+<svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 30 min
+              </span>
+<span class="text-[10px] flex items-center gap-1 text-slate-400">
+<svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12" xmlns="http://www.w3.org/2000/svg"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg> Medium
+              </span>
+</div>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="bg-white p-3 rounded-3xl flex items-center gap-4 shadow-sm border border-slate-100 active:scale-[0.98] transition-transform">
+<div class="w-24 h-24 bg-purple-100 rounded-2xl overflow-hidden shrink-0">
+<img alt="Fabric Bags Project" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADsY2FizOkjBnXU67Xzj2Sci0OmJmgMjch-IvWt8ATt-vVi9fRlr6rN99vwhLZT0TtIQHneCiFQ5zSvIstxM1Y4syGhkIJ69l3Q_Iu7WutoeEmCP2D1UeQ6yplApl2t_4JIjcaaTYsiDxwU-JYSUm3LXh1_TZXiDv9bLUHPfVgu8rtfRthDNn746HgAUBip4ftzmW5i7KVzJ4xzBWgcCnHzb5WI8xx95vVhhs_hcbuIzoqjRs9pVj89vy6xjUyWDkBAvuWN1rcfmY"/>
+</div>
+<div class="flex-1">
+<span class="text-[10px] font-bold text-purple-600 uppercase tracking-wider">Textile Upcycle</span>
+<h3 class="font-bold text-slate-800">T-Shirt Produce Bags</h3>
+<p class="text-xs text-slate-500 mt-1 line-clamp-1">No-sew bags for your next grocery run.</p>
+<div class="flex items-center gap-3 mt-2">
+<span class="text-[10px] flex items-center gap-1 text-slate-400">
+<svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg> 10 min
+              </span>
+<span class="text-[10px] flex items-center gap-1 text-slate-400">
+<svg fill="none" height="12" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="12" xmlns="http://www.w3.org/2000/svg"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg> Easy
+              </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- END: DIY Projects -->
+</main>
+<!-- BEGIN: Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-emerald-100 flex justify-around items-center py-3 z-50">
+<button class="flex flex-col items-center gap-1 text-emerald-600">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+<span class="text-[10px] font-bold">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" x2="12.01" y1="17" y2="17"></line></svg>
+<span class="text-[10px] font-bold">Guide</span>
+</button>
+<div class="relative -top-6">
+<button class="bg-emerald-600 text-white w-14 h-14 rounded-full shadow-lg shadow-emerald-200 flex items-center justify-center border-4 border-emerald-50">
+<svg fill="none" height="28" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+</button>
+</div>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+<span class="text-[10px] font-bold">Impact</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+<span class="text-[10px] font-bold">Profile</span>
+</button>
+</nav>
+<!-- END: Bottom Navigation -->
+</body></html>

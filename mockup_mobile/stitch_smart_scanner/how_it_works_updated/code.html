@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#18512c",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#99d4a4",
+              "surface-container-highest": "#e1e3e1",
+              "surface": "#f8faf8",
+              "on-surface-variant": "#414941",
+              "on-tertiary-container": "#faa5b2",
+              "surface-container-low": "#f2f4f2",
+              "primary-fixed-dim": "#99d4a4",
+              "surface-container": "#eceeec",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#217128",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "outline-variant": "#c0c9be",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#eff1ef",
+              "on-primary-container": "#8fca9b",
+              "primary-fixed": "#b5f1bf",
+              "on-secondary-fixed-variant": "#005312",
+              "on-error-container": "#93000a",
+              "on-background": "#191c1b",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#1b6d24",
+              "tertiary-container": "#773844",
+              "tertiary-fixed": "#ffd9dd",
+              "background": "#f8faf8",
+              "surface-container-high": "#e6e9e7",
+              "outline": "#717970",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#a3f69c",
+              "inverse-surface": "#2e3130",
+              "tertiary": "#5b222e",
+              "surface-bright": "#f8faf8",
+              "on-surface": "#191c1b",
+              "on-primary-fixed": "#00210c",
+              "on-tertiary-fixed-variant": "#71333f",
+              "surface-tint": "#326942",
+              "on-tertiary-fixed": "#3a0815",
+              "primary-container": "#1e5631",
+              "secondary-fixed-dim": "#88d982",
+              "tertiary-fixed-dim": "#ffb2bd",
+              "on-secondary-fixed": "#002204",
+              "secondary-container": "#a0f399",
+              "primary": "#003e1c",
+              "surface-variant": "#e1e3e1",
+              "surface-dim": "#d8dad9"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f8faf8]/80 backdrop-blur-md flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#003e1c]">menu_open</span>
+<h1 class="font-['Manrope'] font-extrabold text-xl text-[#003e1c] tracking-tighter">EcoRecognize</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Portrait of a user for profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClQDW9-bSe5N4o5oz8SAfXGLRMxcIBFo_nt97WuycqZsY9ntxDAffwhZb0CzdrOqIE9zObcxz-Rl3PZQJdAD-ES8PFfVkUTR5gFUGFTXnGa6Zz2w7NHLWd6f0l9DVpuIB91sNYk4JPOCig0Et62astyjEkEYXGGXAHyr60QXi3qIljIL2tBcAaF7fKCbrtXki_UGIhKTIorNnTHlQ6jGnEtnBFUkCanC_nHNxGatmbVxfhLaaPrSKQOQEPLtnUYBKtro8vd4aJ9Xc"/>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-12">
+<h2 class="font-headline font-extrabold text-4xl text-primary tracking-tight mb-4 leading-tight">
+                The Science of <br/>Simple Recycling.
+            </h2>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-2xl">
+                EcoRecognize leverages proprietary computer vision and neural networks to bridge the gap between waste and recovery.
+            </p>
+</section>
+<!-- Bento Grid: How It Works -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Step 1: Scan -->
+<div class="md:col-span-8 bg-surface-container-low rounded-[2rem] p-8 relative overflow-hidden group">
+<div class="relative z-10">
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold">1</span>
+<span class="font-headline font-bold text-xl text-primary uppercase tracking-widest text-sm">Phase: Identification</span>
+</div>
+<h3 class="font-headline font-extrabold text-3xl mb-4 text-primary">Scan</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6 max-w-md">
+                        Our high-speed OCR and Computer Vision engine identifies packaging, labels, and local recycling codes in real-time. Simply point your camera.
+                    </p>
+<div class="flex gap-4">
+<div class="bg-surface-container-highest/50 px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span>
+<span class="text-xs font-bold uppercase tracking-tighter">Vision AI</span>
+</div>
+<div class="bg-surface-container-highest/50 px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">document_scanner</span>
+<span class="text-xs font-bold uppercase tracking-tighter">OCR 2.0</span>
+</div>
+</div>
+</div>
+<!-- Visual Element -->
+<div class="absolute -right-12 -bottom-12 w-64 h-64 bg-gradient-to-br from-primary/10 to-transparent rounded-full blur-3xl group-hover:scale-110 transition-transform duration-700"></div>
+<span class="material-symbols-outlined absolute right-8 top-8 text-primary/10 text-9xl select-none" style="font-variation-settings: 'wght' 200;">center_focus_strong</span>
+</div>
+<!-- Step 2: Analyze -->
+<div class="md:col-span-4 bg-primary text-white rounded-[2rem] p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-white text-primary w-8 h-8 rounded-full flex items-center justify-center font-bold">2</span>
+</div>
+<h3 class="font-headline font-extrabold text-3xl mb-4 text-white">Analyze</h3>
+<p class="text-on-primary-container text-sm leading-relaxed mb-8">
+                        Our multi-modal AI classifies materials into specific streams with 98% accuracy.
+                    </p>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-3 bg-white/10 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-[#a3f69c]">layers</span>
+<span class="text-xs font-bold uppercase tracking-widest">Plastic Stream</span>
+</div>
+<div class="flex items-center gap-3 bg-white/10 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-[#a3f69c]">description</span>
+<span class="text-xs font-bold uppercase tracking-widest">Paper &amp; Pulp</span>
+</div>
+<div class="flex items-center gap-3 bg-white/10 p-3 rounded-2xl">
+<span class="material-symbols-outlined text-[#a3f69c]">wine_bar</span>
+<span class="text-xs font-bold uppercase tracking-widest">Cullet Glass</span>
+</div>
+</div>
+</div>
+<!-- Step 3: Impact -->
+<div class="md:col-span-12 bg-surface-container rounded-[2rem] p-8 flex flex-col md:flex-row items-center gap-12">
+<div class="md:w-1/2">
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-primary text-white w-8 h-8 rounded-full flex items-center justify-center font-bold">3</span>
+<span class="font-headline font-bold text-primary uppercase tracking-widest text-sm">Phase: Quantification</span>
+</div>
+<h3 class="font-headline font-extrabold text-3xl mb-4 text-primary">Impact</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">
+                        Every scan is converted into environmental currency. We track CO2 avoidance and landfill diversion, providing you with a real-time digital ledger of your ecological footprint.
+                    </p>
+<button class="bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white px-8 py-4 rounded-full font-bold shadow-lg hover:shadow-xl transition-all flex items-center gap-3 group">
+                        Learn More about our AI
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="md:w-1/2 grid grid-cols-2 gap-4 w-full">
+<div class="bg-surface-container-lowest p-6 rounded-3xl text-center border-l-4 border-secondary">
+<p class="text-xs font-bold uppercase text-on-surface-variant mb-2">CO2 Offset</p>
+<p class="font-headline font-extrabold text-4xl text-primary">-1.2kg</p>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-3xl text-center border-l-4 border-secondary">
+<p class="text-xs font-bold uppercase text-on-surface-variant mb-2">Diversion</p>
+<p class="font-headline font-extrabold text-4xl text-primary">100%</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Footnote / Editorial Quote -->
+<div class="mt-16 text-center border-t border-outline-variant/15 pt-8">
+<p class="font-headline italic text-on-surface-variant/70 text-lg">
+                "Modern conservation requires modern precision. We provide the vision."
+            </p>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-end pb-6 pt-3 px-4 bg-[#f8faf8]/80 backdrop-blur-md z-50 rounded-t-[2rem] shadow-[0px_-12px_32px_rgba(25,28,27,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">home_max</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#003e1c] to-[#1e5631] text-white rounded-2xl px-5 py-2.5 mb-1 scale-100 active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">center_focus_strong</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Scanner</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">group</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Community</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#414941] px-4 py-2 hover:text-[#003e1c] transition-all" href="#">
+<span class="material-symbols-outlined mb-1">person_pin</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider">Profile</span>
+</a>
+</nav>
+</body></html>

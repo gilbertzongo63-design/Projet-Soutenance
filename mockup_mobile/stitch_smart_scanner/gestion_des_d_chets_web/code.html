@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tri Intelligent - Gestion des Déchets</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-on-surface": "#eff1ef",
+                        "primary-fixed": "#b5f1bf",
+                        "on-primary-container": "#8fca9b",
+                        "on-secondary-container": "#217128",
+                        "outline-variant": "#c0c9be",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffd9dd",
+                        "background": "#f8faf8",
+                        "surface-container-high": "#e6e9e7",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#191c1b",
+                        "on-secondary-fixed-variant": "#005312",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#773844",
+                        "secondary": "#1b6d24",
+                        "surface-container-highest": "#e1e3e1",
+                        "surface": "#f8faf8",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#18512c",
+                        "inverse-primary": "#99d4a4",
+                        "surface-container": "#eceeec",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#faa5b2",
+                        "on-surface-variant": "#414941",
+                        "surface-container-low": "#f2f4f2",
+                        "primary-fixed-dim": "#99d4a4",
+                        "secondary-container": "#a0f399",
+                        "primary": "#003e1c",
+                        "tertiary-fixed-dim": "#ffb2bd",
+                        "secondary-fixed-dim": "#88d982",
+                        "on-secondary-fixed": "#002204",
+                        "surface-dim": "#d8dad9",
+                        "surface-variant": "#e1e3e1",
+                        "inverse-surface": "#2e3130",
+                        "surface-bright": "#f8faf8",
+                        "tertiary": "#5b222e",
+                        "error": "#ba1a1a",
+                        "outline": "#717970",
+                        "secondary-fixed": "#a3f69c",
+                        "surface-tint": "#326942",
+                        "on-tertiary-fixed": "#3a0815",
+                        "primary-container": "#1e5631",
+                        "on-tertiary-fixed-variant": "#71333f",
+                        "on-primary-fixed": "#00210c",
+                        "on-surface": "#191c1b"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Manrope', sans-serif; }
+        .glass-header {
+            background: rgba(248, 250, 248, 0.8);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- SideNavBar Shell -->
+<aside class="fixed left-0 top-0 h-full w-64 z-50 bg-stone-50 dark:bg-stone-900 flex flex-col h-screen py-8 px-4">
+<div class="mb-10 px-2">
+<h1 class="text-2xl font-black text-emerald-950 dark:text-emerald-50 tracking-tight">Admin Tri</h1>
+<p class="text-xs font-manrope font-semibold text-stone-500 uppercase tracking-widest mt-1">Système Intelligent</p>
+</div>
+<nav class="flex-1 space-y-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all font-manrope font-semibold text-sm text-stone-500 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span>Vue d'ensemble</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all font-manrope font-semibold text-sm text-stone-500 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined">group</span>
+<span>Utilisateurs</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all font-manrope font-semibold text-sm text-stone-500 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span>Statistiques IA</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all font-manrope font-semibold text-sm text-emerald-900 dark:text-emerald-100 border-r-4 border-emerald-800 dark:border-emerald-500 bg-emerald-50/50 dark:bg-emerald-900/20 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined">delete_sweep</span>
+<span>Gestion des Déchets</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl transition-all font-manrope font-semibold text-sm text-stone-500 dark:text-stone-400 hover:bg-stone-100 dark:hover:bg-stone-800 active:scale-95 duration-150" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span>Paramètres</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 border-t border-outline-variant/10">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-white font-manrope font-bold py-3 rounded-xl mb-6 shadow-sm hover:shadow-md transition-all active:scale-95">
+                Nouveau Rapport
+            </button>
+<div class="space-y-1">
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-stone-500 font-manrope font-semibold text-xs hover:bg-stone-100 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">help</span>
+<span>Aide</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-2 rounded-lg text-stone-500 font-manrope font-semibold text-xs hover:bg-stone-100 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">logout</span>
+<span>Déconnexion</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="ml-64 min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 left-64 h-16 glass-header z-40 flex justify-between items-center px-8 shadow-sm dark:shadow-none">
+<h2 class="text-xl font-bold text-emerald-900 dark:text-emerald-100 tracking-tight font-headline">Gestion des Déchets</h2>
+<div class="flex items-center gap-6">
+<div class="relative group">
+<span class="absolute inset-y-0 left-3 flex items-center text-on-surface-variant">
+<span class="material-symbols-outlined text-lg">search</span>
+</span>
+<input class="bg-surface-container-highest/50 border-none rounded-full py-2 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/20 w-64 transition-all focus:w-80 font-body" placeholder="Rechercher un point..." type="text"/>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 rounded-full hover:bg-stone-100 transition-colors text-stone-600">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 rounded-full hover:bg-stone-100 transition-colors text-stone-600">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+</header>
+<div class="pt-24 px-8 pb-12">
+<!-- Hero Stats / Bento Grid -->
+<div class="grid grid-cols-12 gap-6 mb-12">
+<!-- Main KPI Card -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-low rounded-3xl p-8 flex flex-col justify-between relative overflow-hidden">
+<div class="relative z-10">
+<span class="text-primary font-manrope font-bold text-xs uppercase tracking-widest mb-2 block">Statut Global</span>
+<h3 class="text-4xl font-headline font-extrabold text-on-background mb-4">Optimisation des Flux</h3>
+<p class="text-on-surface-variant max-w-md font-body leading-relaxed">Le taux de recyclage actuel est de 74%, en hausse de 12% par rapport au mois dernier. 3 zones nécessitent une intervention immédiate.</p>
+</div>
+<div class="mt-8 flex gap-4 relative z-10">
+<button class="bg-primary text-white px-6 py-3 rounded-full font-manrope font-bold text-sm flex items-center gap-2 hover:shadow-lg transition-all active:scale-95">
+<span class="material-symbols-outlined text-lg">event_repeat</span>
+                            Planifier une collecte
+                        </button>
+<button class="bg-surface-container-highest text-primary px-6 py-3 rounded-full font-manrope font-bold text-sm hover:bg-surface-container transition-all">
+                            Voir le calendrier
+                        </button>
+</div>
+<!-- Abstract Background Shape -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full -mr-20 -mt-20 blur-3xl"></div>
+</div>
+<!-- Live Map Preview / Small Context -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-highest rounded-3xl overflow-hidden relative">
+<img class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="Carte minimaliste montrant des points de collecte en ville" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYVdV5QbAy5ZmQIrkpZeq3J6doVNWJ0NAtRwHvv02xLKKbKjQMHJua8FvRwCnRas3wQsis83tTOU6eWNDuxHFAxx7qc7A1OnjjfcdIw_XmM9KD8mijK58O2X_qrok4SIutY4G-ph7svumjw34kh0_QqIDk4ZWDfV7D0v18SowcdzC6U8LOd7T2MgkPSUlXGPFqtS9eDbxDcYZDwuS8zPIPrqVt1p63YWTiSLjzX9sB0TYcnmi3QciuExFN7yKlSk85hnfPvlOw-xk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6">
+<div class="bg-white/90 backdrop-blur-md p-4 rounded-2xl flex items-center justify-between">
+<div>
+<p class="text-[10px] font-bold text-primary uppercase">Zone Active</p>
+<p class="text-sm font-headline font-bold text-on-background">Secteur Centre-Ville</p>
+</div>
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Categories & Fill Levels -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Plastic Card -->
+<div class="bg-surface-container rounded-3xl p-6 relative border-l-4 border-emerald-700">
+<div class="flex justify-between items-start mb-8">
+<div>
+<h4 class="font-headline font-bold text-lg">Plastique</h4>
+<p class="text-xs text-on-surface-variant font-medium">Bacs : 42 unités</p>
+</div>
+<span class="bg-emerald-100 text-emerald-800 text-[10px] font-bold px-2 py-1 rounded-full">FLUX ÉLEVÉ</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between text-sm font-headline font-semibold">
+<span>Remplissage moyen</span>
+<span class="text-primary">82%</span>
+</div>
+<div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 82%"></div>
+</div>
+</div>
+</div>
+<!-- Glass Card -->
+<div class="bg-surface-container rounded-3xl p-6 relative border-l-4 border-on-secondary-container">
+<div class="flex justify-between items-start mb-8">
+<div>
+<h4 class="font-headline font-bold text-lg">Verre</h4>
+<p class="text-xs text-on-surface-variant font-medium">Bacs : 18 unités</p>
+</div>
+<span class="bg-surface-container-highest text-on-surface-variant text-[10px] font-bold px-2 py-1 rounded-full">FLUX NORMAL</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between text-sm font-headline font-semibold">
+<span>Remplissage moyen</span>
+<span class="text-primary">45%</span>
+</div>
+<div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 45%"></div>
+</div>
+</div>
+</div>
+<!-- Paper Card -->
+<div class="bg-surface-container rounded-3xl p-6 relative border-l-4 border-outline">
+<div class="flex justify-between items-start mb-8">
+<div>
+<h4 class="font-headline font-bold text-lg">Papier &amp; Carton</h4>
+<p class="text-xs text-on-surface-variant font-medium">Bacs : 35 unités</p>
+</div>
+<span class="bg-surface-container-highest text-on-surface-variant text-[10px] font-bold px-2 py-1 rounded-full">FLUX NORMAL</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between text-sm font-headline font-semibold">
+<span>Remplissage moyen</span>
+<span class="text-primary">61%</span>
+</div>
+<div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 61%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Management Section -->
+<div class="bg-surface-container-lowest rounded-3xl p-8 shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10">
+<div>
+<h3 class="text-2xl font-headline font-extrabold text-on-background">Points de Collecte</h3>
+<p class="text-sm text-on-surface-variant font-body mt-1">Surveillance en temps réel des terminaux municipaux</p>
+</div>
+<div class="flex flex-wrap gap-3">
+<div class="flex bg-surface-container rounded-xl p-1">
+<button class="px-4 py-2 text-xs font-bold bg-white rounded-lg shadow-sm text-primary">Tous</button>
+<button class="px-4 py-2 text-xs font-bold text-on-surface-variant hover:text-primary transition-colors">Plein</button>
+<button class="px-4 py-2 text-xs font-bold text-on-surface-variant hover:text-primary transition-colors">Maintenance</button>
+</div>
+<button class="bg-surface-container px-4 py-2 rounded-xl flex items-center gap-2 text-xs font-bold text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+                            Zones Géo
+                        </button>
+<button class="bg-surface-container px-4 py-2 rounded-xl flex items-center gap-2 text-xs font-bold text-on-surface-variant hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm">category</span>
+                            Type Déchet
+                        </button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="text-[10px] font-bold text-on-surface-variant uppercase tracking-[0.15em] border-b border-outline-variant/20">
+<th class="pb-4 font-bold">ID Point</th>
+<th class="pb-4 font-bold">Localisation</th>
+<th class="pb-4 font-bold">Catégories</th>
+<th class="pb-4 font-bold">Status</th>
+<th class="pb-4 font-bold">Dernier Ramassage</th>
+<th class="pb-4"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/10">
+<!-- Row 1 -->
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-6 font-manrope font-bold text-sm text-on-background">#CP-9402</td>
+<td class="py-6">
+<div class="font-headline font-bold text-sm">Place de la Libération</div>
+<div class="text-xs text-on-surface-variant font-body">Secteur Nord</div>
+</td>
+<td class="py-6">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-emerald-700" title="Plastique"></span>
+<span class="w-2 h-2 rounded-full bg-amber-600" title="Papier"></span>
+<span class="w-2 h-2 rounded-full bg-blue-500" title="Verre"></span>
+</div>
+</td>
+<td class="py-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-error text-[10px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-error"></span>
+                                        PLEIN
+                                    </span>
+</td>
+<td class="py-6 text-xs text-on-surface-variant font-medium">Il y a 2 jours</td>
+<td class="py-6 text-right">
+<button class="p-2 rounded-lg hover:bg-surface-container-highest transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-sm text-primary">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-6 font-manrope font-bold text-sm text-on-background">#CP-9405</td>
+<td class="py-6">
+<div class="font-headline font-bold text-sm">Rue de la Gare</div>
+<div class="text-xs text-on-surface-variant font-body">Secteur Centre</div>
+</td>
+<td class="py-6">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-emerald-700"></span>
+<span class="w-2 h-2 rounded-full bg-blue-500"></span>
+</div>
+</td>
+<td class="py-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container text-secondary text-[10px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                                        OUVERT
+                                    </span>
+</td>
+<td class="py-6 text-xs text-on-surface-variant font-medium">Ce matin, 08:30</td>
+<td class="py-6 text-right">
+<button class="p-2 rounded-lg hover:bg-surface-container-highest transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-sm text-primary">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="group hover:bg-surface-container-low transition-colors">
+<td class="py-6 font-manrope font-bold text-sm text-on-background">#CP-8821</td>
+<td class="py-6">
+<div class="font-headline font-bold text-sm">Avenue Verte</div>
+<div class="text-xs text-on-surface-variant font-body">Secteur Est</div>
+</td>
+<td class="py-6">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-emerald-700"></span>
+</div>
+</td>
+<td class="py-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-primary text-[10px] font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+                                        RAMASSAGE EN COURS
+                                    </span>
+</td>
+<td class="py-6 text-xs text-on-surface-variant font-medium">En cours...</td>
+<td class="py-6 text-right">
+<button class="p-2 rounded-lg hover:bg-surface-container-highest transition-colors opacity-0 group-hover:opacity-100">
+<span class="material-symbols-outlined text-sm text-primary">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="mt-8 pt-8 border-t border-outline-variant/10 flex justify-between items-center">
+<p class="text-xs text-on-surface-variant font-medium">Affichage de 3 sur 124 points de collecte</p>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-xl border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-xl border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- FAB Overlay for Quick Action -->
+<div class="fixed bottom-10 right-10">
+<button class="w-16 h-16 rounded-full bg-primary text-white shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+</div>
+</body></html>
